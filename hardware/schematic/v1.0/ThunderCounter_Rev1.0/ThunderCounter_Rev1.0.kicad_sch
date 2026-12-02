@@ -742,6 +742,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 194.31) (xy 66.04 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003484aa-3601-5709-bb95-d5d5c3e39a9f")
+	)
+	(wire
+		(pts
 			(xy 165.1 134.62) (xy 185.42 134.62)
 		)
 		(stroke
@@ -1342,6 +1352,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 191.77) (xy 101.6 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76221445-65bb-582d-9856-c1b6b5891a37")
+	)
+	(wire
+		(pts
 			(xy 45.72 157.48) (xy 66.04 157.48)
 		)
 		(stroke
@@ -1539,6 +1559,16 @@
 			(type default)
 		)
 		(uuid "95862573-5fe7-461c-9e35-289bd7757172")
+	)
+	(wire
+		(pts
+			(xy 93.98 189.23) (xy 101.6 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d91693e-2354-575a-afb3-ac9550b1aa61")
 	)
 	(wire
 		(pts
@@ -2689,6 +2719,28 @@
 			(justify right bottom)
 		)
 		(uuid "fc8e2eab-a09e-4285-9338-7a6707f601c6")
+	)
+	(hierarchical_label "CH1_HVC_LVDS_N"
+		(shape output)
+		(at 101.6 191.77 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "09a4a0c1-cc24-528c-9cee-8cee3e88c35e")
+	)
+	(hierarchical_label "CH1_HVC_LVDS_P"
+		(shape output)
+		(at 101.6 189.23 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "10e9145c-6d1e-5907-95a3-99c56befbac8")
 	)
 	(symbol
 		(lib_id "ThunderCounter:TP KEYSTONE 5019")
@@ -6141,6 +6193,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "AUX_VCM" output
+			(at 66.04 194.31 180)
+			(uuid "c5289459-2eb5-58a0-a8b6-5eccb258f984")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LVDS_P" output
+			(at 93.98 189.23 0)
+			(uuid "a26e7478-8ad5-588a-88b7-28fe932627d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LVDS_N" output
+			(at 93.98 191.77 0)
+			(uuid "17848ffb-9b32-5724-8ba2-257d578c8040")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
