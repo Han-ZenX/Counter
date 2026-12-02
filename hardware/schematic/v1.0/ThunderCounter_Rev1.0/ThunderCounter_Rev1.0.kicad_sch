@@ -872,6 +872,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 189.23) (xy 66.04 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19a1bcb5-70a5-4f23-aae3-2757fef07ebd")
+	)
+	(wire
+		(pts
 			(xy 58.42 81.28) (xy 45.72 81.28)
 		)
 		(stroke
@@ -1209,6 +1219,16 @@
 			(type default)
 		)
 		(uuid "58a9172b-a7fa-45ed-b90b-a846faef3a29")
+	)
+	(wire
+		(pts
+			(xy 45.72 191.77) (xy 66.04 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "594d705f-702c-4fe1-b0ed-9c21294a0743")
 	)
 	(wire
 		(pts
@@ -2090,6 +2110,16 @@
 		)
 		(uuid "38e5dcc2-4dcf-4051-80bc-381cfdcc1d6f")
 	)
+	(label "CH1_AUX_N"
+		(at 58.42 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4033b8ba-a083-4a0a-8e59-157860e8bc49")
+	)
 	(label "SYNC"
 		(at 231.14 76.2 0)
 		(effects
@@ -2559,6 +2589,16 @@
 			(justify left bottom)
 		)
 		(uuid "d60c573d-237e-4611-9170-a0c2114544cc")
+	)
+	(label "CH1_AUX_P"
+		(at 58.42 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d9a05fc6-3b77-480c-8f01-85885fe1ec1b")
 	)
 	(label "TRIM_1"
 		(at 58.42 185.42 180)
@@ -6046,7 +6086,7 @@
 		)
 	)
 	(sheet
-		(at 66.04 171.45)
+		(at 66.04 186.69)
 		(size 27.94 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6062,7 +6102,7 @@
 		)
 		(uuid "4fadf572-67fb-4524-9a1a-30f8f1830174")
 		(property "Sheetname" "HVC Driver 1"
-			(at 66.04 170.7384 0)
+			(at 66.04 185.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6073,7 +6113,7 @@
 			)
 		)
 		(property "Sheetfile" "HVC_Driver.kicad_sch"
-			(at 66.04 180.9246 0)
+			(at 66.04 196.1646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6081,6 +6121,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "AUX_N" input
+			(at 66.04 191.77 180)
+			(uuid "131bc475-ebda-4ac6-aab2-b6686861c156")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX_P" input
+			(at 66.04 189.23 180)
+			(uuid "dfb3d294-1af7-4802-96f7-b3019a13d749")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -7384,7 +7444,7 @@
 	)
 	(sheet
 		(at 27.94 152.4)
-		(size 17.78 35.56)
+		(size 17.78 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7411,7 +7471,7 @@
 			)
 		)
 		(property "Sheetfile" "FE_Channel.kicad_sch"
-			(at 27.94 188.5446 0)
+			(at 27.94 197.4346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7514,6 +7574,36 @@
 		(pin "TERM" input
 			(at 45.72 175.26 0)
 			(uuid "f8f8ddbe-079d-4e05-b12f-ae827a444781")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_VCM" input
+			(at 45.72 194.31 0)
+			(uuid "c7d51937-be13-4052-bc7a-3f471f6d8bfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_P" output
+			(at 45.72 189.23 0)
+			(uuid "2fdbcc73-f7b5-41e6-81b1-ce599b3a1416")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_N" output
+			(at 45.72 191.77 0)
+			(uuid "93eea926-28bc-432c-a212-a14831cf9486")
 			(effects
 				(font
 					(size 1.27 1.27)

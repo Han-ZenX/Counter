@@ -446,6 +446,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "AUX_P"
+		(shape input)
+		(at 91.44 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "083ef520-bf3c-4799-b41e-81fb63662f2d")
+	)
+	(hierarchical_label "AUX_N"
+		(shape input)
+		(at 91.44 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "55fa2f90-03a5-4779-93f5-04f9774d3180")
+	)
 	(symbol
 		(lib_id "ThunderCounter:ADCMP573BCPZ-RL7")
 		(at 142.24 96.52 0)
