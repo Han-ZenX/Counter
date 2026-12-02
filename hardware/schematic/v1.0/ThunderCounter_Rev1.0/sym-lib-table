@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ThunderCounter")(type "KiCad")(uri "${KIPRJMOD}/ThunderCounter.kicad_sym")(options "")(descr ""))
+)
