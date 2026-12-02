@@ -932,7 +932,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "ThunderCounter"
+    ],
     "pinned_symbol_libs": [
       "ThunderCounter"
     ]
@@ -1550,7 +1552,7 @@
         "uuid": "031d3e2c-42e0-4016-8c32-579d45c83e09"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U12",
     "variants": []
   },
   "sheets": [
@@ -1633,6 +1635,10 @@
     [
       "1740d22d-1854-48db-a246-157789f9c7e2",
       "TS-USB4 Components"
+    ],
+    [
+      "4fadf572-67fb-4524-9a1a-30f8f1830174",
+      "HVC Driver 1"
     ]
   ],
   "text_variables": {

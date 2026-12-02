@@ -6046,6 +6046,52 @@
 		)
 	)
 	(sheet
+		(at 66.04 171.45)
+		(size 27.94 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4fadf572-67fb-4524-9a1a-30f8f1830174")
+		(property "Sheetname" "HVC Driver 1"
+			(at 66.04 170.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HVC_Driver.kicad_sch"
+			(at 66.04 180.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 137.16 127)
 		(size 27.94 17.78)
 		(exclude_from_sim no)
