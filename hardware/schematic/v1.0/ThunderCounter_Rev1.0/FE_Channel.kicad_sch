@@ -12203,6 +12203,18 @@
 		(at 55.88 208.28)
 		(uuid "4c855f01-f57c-4540-b47c-a03d86da486c")
 	)
+	(no_connect
+		(at 365.76 182.88)
+		(uuid "b714da3d-11f2-4bd7-bd75-4a17fd8d9e7f")
+	)
+	(no_connect
+		(at 365.76 187.96)
+		(uuid "bc9bab12-a9e7-4041-b8b4-5b8e3083c6e7")
+	)
+	(no_connect
+		(at 365.76 180.34)
+		(uuid "feae0636-d809-411d-8037-1e6487b9524f")
+	)
 	(wire
 		(pts
 			(xy 20.32 40.64) (xy 20.32 45.72)
@@ -12283,16 +12295,6 @@
 			(type default)
 		)
 		(uuid "078a5a84-de65-4e5c-8d2f-27a844aaf087")
-	)
-	(wire
-		(pts
-			(xy 370.84 195.58) (xy 386.08 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09a95603-ecce-4944-ab7b-92f8f9530ab7")
 	)
 	(wire
 		(pts
@@ -12646,16 +12648,6 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 198.12) (xy 398.78 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28a7addc-d38c-4049-912b-bc3309c03472")
-	)
-	(wire
-		(pts
 			(xy 152.4 190.5) (xy 152.4 177.8)
 		)
 		(stroke
@@ -12906,16 +12898,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 182.88) (xy 368.3 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "351ffe63-4757-462c-bbc4-e1a10081e64a")
-	)
-	(wire
-		(pts
 			(xy 38.1 231.14) (xy 40.64 231.14)
 		)
 		(stroke
@@ -12984,16 +12966,6 @@
 			(type default)
 		)
 		(uuid "399c0d59-dc56-4fb1-9f94-3df33b5f26e5")
-	)
-	(wire
-		(pts
-			(xy 396.24 195.58) (xy 398.78 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39d51b6a-293c-45e7-8745-75afe378f2a0")
 	)
 	(wire
 		(pts
@@ -13977,16 +13949,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 182.88) (xy 368.3 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81219ec2-05ef-462e-a58c-61e3583e11de")
-	)
-	(wire
-		(pts
 			(xy 205.74 182.88) (xy 210.82 182.88)
 		)
 		(stroke
@@ -14318,16 +14280,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 201.93) (xy 373.38 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92e6f60a-5528-43fe-8a56-2ef49b4c57d6")
-	)
-	(wire
-		(pts
 			(xy 243.84 48.26) (xy 251.46 48.26)
 		)
 		(stroke
@@ -14395,16 +14347,6 @@
 			(type default)
 		)
 		(uuid "97b42af7-e86d-497c-be4f-89d6c73c92f9")
-	)
-	(wire
-		(pts
-			(xy 368.3 198.12) (xy 386.08 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97ce53b8-d925-4663-98a8-fd87e05d9f30")
 	)
 	(wire
 		(pts
@@ -14646,16 +14588,6 @@
 			(type default)
 		)
 		(uuid "aa7f6129-27cb-4f0a-a334-b2965ca8ea06")
-	)
-	(wire
-		(pts
-			(xy 365.76 180.34) (xy 370.84 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aacec8c6-e4cd-4eb2-9344-2ed7d5ffc7a2")
 	)
 	(wire
 		(pts
@@ -15228,16 +15160,6 @@
 		)
 		(uuid "d7ba0138-9d35-437b-81fc-a5dd3922e6a1")
 	)
-	(wire
-		(pts
-			(xy 370.84 180.34) (xy 370.84 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7df1235-cd14-4ae8-a745-97217f08ed8c")
-	)
 	(polyline
 		(pts
 			(xy 266.7 287.02) (xy 266.7 127)
@@ -15287,16 +15209,6 @@
 			(type default)
 		)
 		(uuid "db073b3f-da14-47b5-b0a0-d051bb0b918e")
-	)
-	(wire
-		(pts
-			(xy 365.76 187.96) (xy 365.76 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de77e721-7072-4b7f-acbb-0a357048a711")
 	)
 	(wire
 		(pts
@@ -19070,16 +18982,6 @@
 		)
 		(uuid "d6ffaa87-32d9-4515-9c18-7c51d80ffd15")
 	)
-	(label "AUX_R_P"
-		(at 382.27 195.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ea5ac75b-25e0-453d-ad57-b11100508472")
-	)
 	(label "TERM_1M"
 		(at 76.2 38.1 0)
 		(effects
@@ -19099,16 +19001,6 @@
 			(justify left bottom)
 		)
 		(uuid "f00b5bbb-7642-4a2c-bfa0-e3387c972c33")
-	)
-	(label "AUX_R_N"
-		(at 382.27 198.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f24ab90e-d0ef-4162-ab84-7ca27ab8c87c")
 	)
 	(label "BUF_OUT_R"
 		(at 269.24 167.64 0)
@@ -19151,17 +19043,6 @@
 			(justify right)
 		)
 		(uuid "2b64be69-7e9c-4fbe-890a-b146d2c0cd90")
-	)
-	(hierarchical_label "AUX_VCM"
-		(shape input)
-		(at 373.38 201.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "47beffae-9443-4485-af9f-03f6f8f50d07")
 	)
 	(hierarchical_label "PGA_CSn"
 		(shape input)
@@ -19207,17 +19088,6 @@
 		)
 		(uuid "94a7bc49-1109-4f19-875a-ee5cbf008e67")
 	)
-	(hierarchical_label "AUX_P"
-		(shape output)
-		(at 398.78 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "95dda191-a4c1-43ac-8e76-ba22d3143c48")
-	)
 	(hierarchical_label "VCM"
 		(shape input)
 		(at 368.3 175.26 0)
@@ -19250,17 +19120,6 @@
 			(justify left)
 		)
 		(uuid "ea6b348d-a3ff-4917-a328-22927d448c6a")
-	)
-	(hierarchical_label "AUX_N"
-		(shape output)
-		(at 398.78 198.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f4b27163-c291-465f-961e-f223ea56e6df")
 	)
 	(hierarchical_label "ATTEN"
 		(shape input)
@@ -25143,190 +25002,6 @@
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/f35774a1-d397-4f7e-9c64-3142469f9c73"
 					(reference "C1027_1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:RES 0 OHM 1/16W 0402")
-		(at 391.16 198.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b6de43f-b6fc-4a74-8299-bcb4a40a8be9")
-		(property "Reference" "R97_5"
-			(at 391.16 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 391.16 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 391.16 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 391.16 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 385.572 197.144 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 385.572 197.144 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "603-RC0402JR-070RL"
-			(at 385.572 197.144 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 385.572 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 385.572 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "RC0402JR-070RL"
-			(at 385.572 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 391.16 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 391.16 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6252200-2868-4fbd-bc06-6bd73792d8c4")
-		)
-		(pin "2"
-			(uuid "10f5507b-9322-4979-91e0-fe6412ce5372")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/02e7ff63-3631-4d05-9bcb-1390e77ff703"
-					(reference "R97_6")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d4ceb53c-d7d3-49f3-84e4-450b713426dc"
-					(reference "R97_5")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/da233e23-d1b0-4723-86d8-4ec9b143e851"
-					(reference "R97_7")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/f35774a1-d397-4f7e-9c64-3142469f9c73"
-					(reference "R97_8")
 					(unit 1)
 				)
 			)
@@ -41173,190 +40848,6 @@
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/f35774a1-d397-4f7e-9c64-3142469f9c73"
 					(reference "#PWR0179")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:RES 0 OHM 1/16W 0402")
-		(at 391.16 195.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dab9a131-6904-447b-8985-72632bbb10ca")
-		(property "Reference" "R52_5"
-			(at 391.16 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 391.16 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 391.16 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 Ohms Jumper Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 391.16 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 385.572 194.604 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 385.572 194.604 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "603-RC0402JR-070RL"
-			(at 385.572 194.604 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 385.572 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 385.572 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "RC0402JR-070RL"
-			(at 385.572 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 391.16 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 391.16 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f8605869-8446-41e4-8d5f-3a9bb5b76591")
-		)
-		(pin "1"
-			(uuid "b2a3f434-ca15-4082-9a16-45790cee0f98")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/02e7ff63-3631-4d05-9bcb-1390e77ff703"
-					(reference "R52_6")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d4ceb53c-d7d3-49f3-84e4-450b713426dc"
-					(reference "R52_5")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/da233e23-d1b0-4723-86d8-4ec9b143e851"
-					(reference "R52_7")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/f35774a1-d397-4f7e-9c64-3142469f9c73"
-					(reference "R52_8")
 					(unit 1)
 				)
 			)

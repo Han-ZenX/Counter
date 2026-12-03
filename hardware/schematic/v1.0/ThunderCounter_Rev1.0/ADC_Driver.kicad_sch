@@ -2494,7 +2494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e59432c-32d5-4313-b1cc-7e824cd23bc0")
-		(property "Reference" "R137_4"
+		(property "Reference" "R137_2"
 			(at 177.8 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2653,20 +2653,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R137_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R137_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R137_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R137_4")
 					(unit 1)
 				)
 			)
@@ -2683,7 +2671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fabc6ec-0954-45bf-8db8-7fb4bc96e3f1")
-		(property "Reference" "C69_4"
+		(property "Reference" "C69_2"
 			(at 111.76 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,20 +2829,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "C69_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "C69_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "C69_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "C69_4")
 					(unit 1)
 				)
 			)
@@ -2871,7 +2847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1feb6357-7ec5-417d-afaf-a7bfc26adf78")
-		(property "Reference" "U12_4"
+		(property "Reference" "U12_2"
 			(at 154.94 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3043,20 +3019,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "U12_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "U12_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "U12_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "U12_4")
 					(unit 1)
 				)
 			)
@@ -3073,7 +3037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2239bc5e-3bff-488b-b3bc-db54791a7718")
-		(property "Reference" "#PWR0320"
+		(property "Reference" "#PWR0500"
 			(at 147.32 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3132,20 +3096,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0520")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0500")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0484")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0320")
 					(unit 1)
 				)
 			)
@@ -3162,7 +3114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ad3b981-8be5-49d3-949b-01265524035b")
-		(property "Reference" "C70_4"
+		(property "Reference" "C70_2"
 			(at 136.874 86.106 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3320,20 +3272,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "C70_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "C70_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "C70_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "C70_4")
 					(unit 1)
 				)
 			)
@@ -3350,7 +3290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b01ef7c-3417-4b05-98b5-d988f40ec1da")
-		(property "Reference" "#PWR0396"
+		(property "Reference" "#PWR0501"
 			(at 172.72 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3409,20 +3349,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0522")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0501")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0485")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0396")
 					(unit 1)
 				)
 			)
@@ -3439,7 +3367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5bd5177e-ec2f-4565-8b25-9331c6a41ef4")
-		(property "Reference" "#PWR0474"
+		(property "Reference" "#PWR0502"
 			(at 180.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3498,20 +3426,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0523")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0502")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0488")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0474")
 					(unit 1)
 				)
 			)
@@ -3528,7 +3444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d19739e-98b4-4461-a648-7acdeef13c71")
-		(property "Reference" "R131_4"
+		(property "Reference" "R131_2"
 			(at 119.38 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3677,20 +3593,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R131_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R131_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R131_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R131_4")
 					(unit 1)
 				)
 			)
@@ -3707,7 +3611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67ee7796-4861-4ec7-93f4-55c198b06a5d")
-		(property "Reference" "R136_4"
+		(property "Reference" "R136_2"
 			(at 177.8 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,20 +3770,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R136_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R136_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R136_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R136_4")
 					(unit 1)
 				)
 			)
@@ -3896,7 +3788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a49e2fa-e3f6-4530-a6b1-7b33b5912ea4")
-		(property "Reference" "R133_4"
+		(property "Reference" "R133_2"
 			(at 127 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4055,20 +3947,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R133_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R133_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R133_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R133_4")
 					(unit 1)
 				)
 			)
@@ -4085,7 +3965,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e1edf58-24e8-44ad-8a4c-eb94f339d849")
-		(property "Reference" "#PWR0524"
+		(property "Reference" "#PWR0526"
 			(at 121.92 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4144,20 +4024,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0527")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0526")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0525")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0524")
 					(unit 1)
 				)
 			)
@@ -4174,7 +4042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "868bcb78-f8ed-4b5a-a2f4-a04fb024a17d")
-		(property "Reference" "C104_4"
+		(property "Reference" "C104_2"
 			(at 182.594 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,20 +4200,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "C104_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "C104_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "C104_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "C104_4")
 					(unit 1)
 				)
 			)
@@ -4362,7 +4218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98347f8e-a150-4e0c-948a-3cb537a9a047")
-		(property "Reference" "R135_4"
+		(property "Reference" "R135_2"
 			(at 142.24 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,20 +4377,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R135_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R135_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R135_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R135_4")
 					(unit 1)
 				)
 			)
@@ -4551,7 +4395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cb16b8c-4127-49b6-aa22-6bc0ab576159")
-		(property "Reference" "R132_4"
+		(property "Reference" "R132_2"
 			(at 127 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4710,20 +4554,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R132_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R132_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R132_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R132_4")
 					(unit 1)
 				)
 			)
@@ -4740,7 +4572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6e89409-c31a-48d4-aabe-8b1fbdc7f9c4")
-		(property "Reference" "#PWR0397"
+		(property "Reference" "#PWR0498"
 			(at 109.22 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4799,20 +4631,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0516")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0498")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0476")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0397")
 					(unit 1)
 				)
 			)
@@ -4829,7 +4649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adc979fd-d5cc-4d5b-9990-7ad164e8960a")
-		(property "Reference" "R134_4"
+		(property "Reference" "R134_2"
 			(at 142.24 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,20 +4808,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "R134_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "R134_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "R134_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "R134_4")
 					(unit 1)
 				)
 			)
@@ -5018,7 +4826,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae3b9b5b-54e0-4c2c-8ae5-45be114b082b")
-		(property "Reference" "C105_4"
+		(property "Reference" "C105_2"
 			(at 124.174 86.106 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5176,20 +4984,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "C105_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "C105_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "C105_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "C105_4")
 					(unit 1)
 				)
 			)
@@ -5206,7 +5002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b35da163-59ba-4d3b-bd6b-1c471671e0fa")
-		(property "Reference" "#PWR0469"
+		(property "Reference" "#PWR0499"
 			(at 134.62 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5265,20 +5061,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0519")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0499")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0477")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0469")
 					(unit 1)
 				)
 			)
@@ -5295,7 +5079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba035c26-d6b6-423e-ae20-655c5ccbe7ce")
-		(property "Reference" "#PWR0470"
+		(property "Reference" "#PWR0497"
 			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5354,20 +5138,8 @@
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/6f265469-f192-4572-9c82-34d6b1e96d25"
-					(reference "#PWR0514")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/7d41741e-7d90-4486-8295-d9494a84cedd"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/d626bb28-3dce-4b4d-8de9-4e9c8ff952f9"
 					(reference "#PWR0497")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/c7f58233-3c29-49e0-9a4c-c204dafe4d83"
-					(reference "#PWR0475")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e"
-					(reference "#PWR0470")
 					(unit 1)
 				)
 			)

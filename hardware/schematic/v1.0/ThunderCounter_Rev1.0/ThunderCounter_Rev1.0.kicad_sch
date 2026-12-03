@@ -742,16 +742,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 194.31) (xy 66.04 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "003484aa-3601-5709-bb95-d5d5c3e39a9f")
-	)
-	(wire
-		(pts
 			(xy 165.1 134.62) (xy 185.42 134.62)
 		)
 		(stroke
@@ -842,16 +832,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 73.66) (xy 101.6 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13a72f4b-0590-4221-972f-1bbaa7945acf")
-	)
-	(wire
-		(pts
 			(xy 243.84 78.74) (xy 231.14 78.74)
 		)
 		(stroke
@@ -879,16 +859,6 @@
 			(type default)
 		)
 		(uuid "17cff6f2-0632-4304-b3c7-cbac45e1a9bb")
-	)
-	(wire
-		(pts
-			(xy 45.72 189.23) (xy 66.04 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a1bcb5-70a5-4f23-aae3-2757fef07ebd")
 	)
 	(wire
 		(pts
@@ -932,6 +902,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 160.02) (xy 58.42 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24da7a57-70bf-45ff-a0fe-296ea185f57c")
+	)
+	(wire
+		(pts
 			(xy 231.14 63.5) (xy 243.84 63.5)
 		)
 		(stroke
@@ -942,16 +922,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 116.84) (xy 58.42 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c8c437f-8e3b-4cd2-b3fb-709bb7a15b35")
-	)
-	(wire
-		(pts
 			(xy 45.72 121.92) (xy 58.42 121.92)
 		)
 		(stroke
@@ -959,16 +929,6 @@
 			(type default)
 		)
 		(uuid "2d9d956a-fc0c-4583-a392-7cf9e24772e8")
-	)
-	(wire
-		(pts
-			(xy 45.72 30.48) (xy 58.42 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fa8aa34-0d90-4547-9638-70f16f385192")
 	)
 	(wire
 		(pts
@@ -989,16 +949,6 @@
 			(type default)
 		)
 		(uuid "31df8f67-4c87-46f6-9fe4-2154b266e071")
-	)
-	(wire
-		(pts
-			(xy 45.72 73.66) (xy 58.42 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32dbb3f2-7fa8-4a63-ba72-7eed148f746b")
 	)
 	(wire
 		(pts
@@ -1092,6 +1042,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 30.48) (xy 58.42 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ca7fad-9669-46ec-986d-f72ec50aa857")
+	)
+	(wire
+		(pts
 			(xy 58.42 167.64) (xy 45.72 167.64)
 		)
 		(stroke
@@ -1102,16 +1062,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 160.02) (xy 101.6 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44e64a79-34c1-4489-96f3-1c9f647fd1c7")
-	)
-	(wire
-		(pts
 			(xy 231.14 71.12) (xy 243.84 71.12)
 		)
 		(stroke
@@ -1119,6 +1069,16 @@
 			(type default)
 		)
 		(uuid "466f91bd-e3d0-434b-9296-eedf2b990446")
+	)
+	(wire
+		(pts
+			(xy 129.54 49.53) (xy 137.16 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "498e0943-e221-492c-8c14-79b061cefc62")
 	)
 	(wire
 		(pts
@@ -1232,16 +1192,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 191.77) (xy 66.04 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "594d705f-702c-4fe1-b0ed-9c21294a0743")
-	)
-	(wire
-		(pts
 			(xy 165.1 157.48) (xy 185.42 157.48)
 		)
 		(stroke
@@ -1269,6 +1219,16 @@
 			(type default)
 		)
 		(uuid "5d70f467-eef8-489c-bf7e-61375eb58ec2")
+	)
+	(wire
+		(pts
+			(xy 45.72 116.84) (xy 58.42 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe44f5e-564e-49e1-b652-355bddb5fe46")
 	)
 	(bus
 		(pts
@@ -1352,16 +1312,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 191.77) (xy 101.6 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76221445-65bb-582d-9856-c1b6b5891a37")
-	)
-	(wire
-		(pts
 			(xy 45.72 157.48) (xy 66.04 157.48)
 		)
 		(stroke
@@ -1369,16 +1319,6 @@
 			(type default)
 		)
 		(uuid "762b6984-fef0-4f3d-b0e6-878daf740ad3")
-	)
-	(wire
-		(pts
-			(xy 93.98 116.84) (xy 101.6 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "766dac30-488c-498d-ac69-9c253e130c0f")
 	)
 	(wire
 		(pts
@@ -1562,13 +1502,13 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 189.23) (xy 101.6 189.23)
+			(xy 45.72 73.66) (xy 58.42 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d91693e-2354-575a-afb3-ac9550b1aa61")
+		(uuid "9ccf976c-0150-4547-b699-8195d2a46309")
 	)
 	(wire
 		(pts
@@ -1772,16 +1712,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 160.02) (xy 58.42 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ccebe324-59ba-4ad8-bd12-2e054ae74b16")
-	)
-	(wire
-		(pts
 			(xy 45.72 68.58) (xy 66.04 68.58)
 		)
 		(stroke
@@ -1839,16 +1769,6 @@
 			(type default)
 		)
 		(uuid "db2edf1b-31cc-43cf-a763-7f6640eb1f3b")
-	)
-	(wire
-		(pts
-			(xy 93.98 30.48) (xy 101.6 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1db4ccd-b07d-439f-a779-7ad5fed5a406")
 	)
 	(wire
 		(pts
@@ -2140,16 +2060,6 @@
 		)
 		(uuid "38e5dcc2-4dcf-4051-80bc-381cfdcc1d6f")
 	)
-	(label "CH1_AUX_N"
-		(at 58.42 191.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4033b8ba-a083-4a0a-8e59-157860e8bc49")
-	)
 	(label "SYNC"
 		(at 231.14 76.2 0)
 		(effects
@@ -2230,16 +2140,6 @@
 		)
 		(uuid "62456554-2a9d-43ab-8ca5-a3518f02c169")
 	)
-	(label "VCM"
-		(at 101.6 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a255b1e-47b7-48e0-893d-00df009656cd")
-	)
 	(label "ATTEN_1"
 		(at 58.42 177.8 180)
 		(effects
@@ -2299,16 +2199,6 @@
 			(justify left bottom)
 		)
 		(uuid "7d1def9c-e5d2-4de7-9c4f-3e45e022293c")
-	)
-	(label "VCM"
-		(at 101.6 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7e3860d5-9505-40e4-867d-e6d873d2e3e9")
 	)
 	(label "COMP"
 		(at 231.14 66.04 0)
@@ -2370,16 +2260,6 @@
 		)
 		(uuid "921516bc-4a3a-416c-a1d3-981c46d3e3cc")
 	)
-	(label "VCM"
-		(at 101.6 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "93048916-ccb2-4550-8b08-6eb041704424")
-	)
 	(label "TERM_1"
 		(at 58.42 175.26 180)
 		(effects
@@ -2399,6 +2279,16 @@
 			(justify left bottom)
 		)
 		(uuid "98c236ed-ebe9-4fd5-ad8d-29ae402e6567")
+	)
+	(label "VCM"
+		(at 129.54 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f96cddd-eb14-4501-96b9-73d58206597b")
 	)
 	(label "CH3_N"
 		(at 58.42 71.12 180)
@@ -2620,16 +2510,6 @@
 		)
 		(uuid "d60c573d-237e-4611-9170-a0c2114544cc")
 	)
-	(label "CH1_AUX_P"
-		(at 58.42 189.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d9a05fc6-3b77-480c-8f01-85885fe1ec1b")
-	)
 	(label "TRIM_1"
 		(at 58.42 185.42 180)
 		(effects
@@ -2649,16 +2529,6 @@
 			(justify right bottom)
 		)
 		(uuid "e0d0f93c-a65d-437f-8975-60f600191899")
-	)
-	(label "VCM"
-		(at 101.6 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e357205a-1b6c-4959-b748-3eb6d194c8ed")
 	)
 	(label "PGA_SCLK"
 		(at 58.42 78.74 180)
@@ -2719,28 +2589,6 @@
 			(justify right bottom)
 		)
 		(uuid "fc8e2eab-a09e-4285-9338-7a6707f601c6")
-	)
-	(hierarchical_label "CH1_HVC_LVDS_N"
-		(shape output)
-		(at 101.6 191.77 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "09a4a0c1-cc24-528c-9cee-8cee3e88c35e")
-	)
-	(hierarchical_label "CH1_HVC_LVDS_P"
-		(shape output)
-		(at 101.6 189.23 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "10e9145c-6d1e-5907-95a3-99c56befbac8")
 	)
 	(symbol
 		(lib_id "ThunderCounter:TP KEYSTONE 5019")
@@ -5555,36 +5403,6 @@
 				(justify left top)
 			)
 		)
-		(pin "OUT_P" output
-			(at 45.72 68.58 0)
-			(uuid "175c3915-4a28-49d3-bee4-46f9c7d83f88")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VCM" input
-			(at 45.72 73.66 0)
-			(uuid "c5eea905-dc09-42cc-876c-a38d2cfb1d40")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 45.72 71.12 0)
-			(uuid "57c76be2-1309-49c7-8a60-0b5f0412ce36")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "TRIM" input
 			(at 45.72 99.06 0)
 			(uuid "c5cd1835-c2e2-461b-b7a7-e1d755837aa5")
@@ -5655,10 +5473,126 @@
 				(justify right)
 			)
 		)
+		(pin "VCM" input
+			(at 45.72 73.66 0)
+			(uuid "f5901001-13e7-4f53-9aaf-5f25a921b960")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_N" output
+			(at 45.72 71.12 0)
+			(uuid "ecba99af-6250-4c1d-9d3c-c5693204e23d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_P" output
+			(at 45.72 68.58 0)
+			(uuid "9c9a0f9c-8461-4148-9bec-554870da9faf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 66.04 109.22)
+		(size 27.94 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ea470cd-c90f-4412-a126-eb25b5d7fb7c")
+		(property "Sheetname" "HVC Driver 2"
+			(at 66.04 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HVC_Driver.kicad_sch"
+			(at 66.04 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LVDS_P" output
+			(at 93.98 111.76 0)
+			(uuid "bbbf3142-e6fa-4115-bd1c-7695d8744818")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LVDS_N" output
+			(at 93.98 114.3 0)
+			(uuid "fa76db48-3a8d-4f23-850b-99391f7b32a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN_N" input
+			(at 66.04 114.3 180)
+			(uuid "61b12fce-4842-46e4-a931-8ec4797374a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN_P" input
+			(at 66.04 111.76 180)
+			(uuid "df34983c-d659-4ca4-9753-388a7376980e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "17")
 				)
 			)
 		)
@@ -6138,7 +6072,7 @@
 		)
 	)
 	(sheet
-		(at 125.73 177.8)
+		(at 109.22 171.45)
 		(size 22.86 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6154,7 +6088,7 @@
 		)
 		(uuid "1aa98eeb-d231-49fb-b012-aec10c47318d")
 		(property "Sheetname" "Clock Generator1"
-			(at 125.73 177.0884 0)
+			(at 109.22 170.7384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6165,7 +6099,7 @@
 			)
 		)
 		(property "Sheetfile" "PLL1.kicad_sch"
-			(at 125.73 197.4346 0)
+			(at 109.22 191.0846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6173,6 +6107,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PLL_SDA" input
+			(at 132.08 180.34 0)
+			(uuid "db2908ea-c276-4e15-8c9a-8f76ad3982ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PLL_SCL" output
+			(at 132.08 177.8 0)
+			(uuid "d5ef3708-1826-4ec3-b6e7-349164904cc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PLL_RSTn" input
+			(at 132.08 182.88 0)
+			(uuid "397020ab-eb55-4bdb-800f-21457629ecf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -6184,8 +6148,94 @@
 		)
 	)
 	(sheet
-		(at 66.04 186.69)
-		(size 27.94 8.89)
+		(at 66.04 66.04)
+		(size 27.94 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c")
+		(property "Sheetname" "HVC Driver 3"
+			(at 66.04 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HVC_Driver.kicad_sch"
+			(at 66.04 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LVDS_P" output
+			(at 93.98 68.58 0)
+			(uuid "4af5e4c5-def7-4add-a236-17f16d3d87ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LVDS_N" output
+			(at 93.98 71.12 0)
+			(uuid "64537e35-e777-4edf-8647-3c5ff9969977")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN_N" input
+			(at 66.04 71.12 180)
+			(uuid "8cfec36a-0fb5-493b-b49a-0e57ddedd2b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN_P" input
+			(at 66.04 68.58 180)
+			(uuid "e2b30cf5-0fcc-4065-aa3d-750c1675fec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 66.04 152.4)
+		(size 27.94 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6200,7 +6250,7 @@
 		)
 		(uuid "4fadf572-67fb-4524-9a1a-30f8f1830174")
 		(property "Sheetname" "HVC Driver 1"
-			(at 66.04 185.9784 0)
+			(at 66.04 151.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6211,7 +6261,7 @@
 			)
 		)
 		(property "Sheetfile" "HVC_Driver.kicad_sch"
-			(at 66.04 196.1646 0)
+			(at 66.04 160.6046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6221,38 +6271,8 @@
 				(justify left top)
 			)
 		)
-		(pin "AUX_N" input
-			(at 66.04 191.77 180)
-			(uuid "131bc475-ebda-4ac6-aab2-b6686861c156")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AUX_P" input
-			(at 66.04 189.23 180)
-			(uuid "dfb3d294-1af7-4802-96f7-b3019a13d749")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AUX_VCM" output
-			(at 66.04 194.31 180)
-			(uuid "c5289459-2eb5-58a0-a8b6-5eccb258f984")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "LVDS_P" output
-			(at 93.98 189.23 0)
+			(at 93.98 154.94 0)
 			(uuid "a26e7478-8ad5-588a-88b7-28fe932627d9")
 			(effects
 				(font
@@ -6262,13 +6282,33 @@
 			)
 		)
 		(pin "LVDS_N" output
-			(at 93.98 191.77 0)
+			(at 93.98 157.48 0)
 			(uuid "17848ffb-9b32-5724-8ba2-257d578c8040")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "IN_N" input
+			(at 66.04 157.48 180)
+			(uuid "822bf011-c93e-4f84-a56d-9f1653fa29bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN_P" input
+			(at 66.04 154.94 180)
+			(uuid "c171080d-b6dc-41fd-83cc-95cf443fcfd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -6382,198 +6422,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
 					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 66.04 152.4)
-		(size 27.94 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "6f265469-f192-4572-9c82-34d6b1e96d25")
-		(property "Sheetname" "ADC Driver 1"
-			(at 66.04 151.6884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ADC_Driver.kicad_sch"
-			(at 66.04 163.1446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VCM" input
-			(at 93.98 160.02 0)
-			(uuid "c14bbb22-458a-4f1c-bc94-935549ff1e7a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 93.98 154.94 0)
-			(uuid "50a6de28-cb25-4d0c-8d9f-4a355b719f7b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_P" output
-			(at 93.98 157.48 0)
-			(uuid "db1f5ec1-2d1b-458b-842b-76ac032f30ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IN_N" input
-			(at 66.04 157.48 180)
-			(uuid "be39920e-8e65-44d9-aea7-0122602c6164")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IN_P" input
-			(at 66.04 154.94 180)
-			(uuid "1d77f377-17d0-4b9c-9e03-2d8f4de8a344")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 66.04 109.22)
-		(size 27.94 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "7d41741e-7d90-4486-8295-d9494a84cedd")
-		(property "Sheetname" "ADC Driver 2"
-			(at 66.04 108.5084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ADC_Driver.kicad_sch"
-			(at 66.04 119.9646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VCM" input
-			(at 93.98 116.84 0)
-			(uuid "fe8ef6aa-5f20-44a3-aad5-a9aeb3f5c62d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 93.98 111.76 0)
-			(uuid "b8c8b2bc-0100-455c-a0ef-c6ca712e1c66")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_P" output
-			(at 93.98 114.3 0)
-			(uuid "512a31df-d25b-4289-a0b0-0d59505ad199")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IN_N" input
-			(at 66.04 114.3 180)
-			(uuid "4c9923e9-8535-41e8-a989-555a375d6361")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IN_P" input
-			(at 66.04 111.76 180)
-			(uuid "352d4f72-6257-48ff-b55e-78331822df4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "3")
 				)
 			)
 		)
@@ -6998,102 +6846,6 @@
 		)
 	)
 	(sheet
-		(at 66.04 66.04)
-		(size 27.94 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c7f58233-3c29-49e0-9a4c-c204dafe4d83")
-		(property "Sheetname" "ADC Driver 3"
-			(at 66.04 65.3284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ADC_Driver.kicad_sch"
-			(at 66.04 76.7846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VCM" input
-			(at 93.98 73.66 0)
-			(uuid "b6aed846-f733-444b-a39e-d1082cd77d70")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 93.98 68.58 0)
-			(uuid "0aa46b41-c925-457f-9db1-6aa36e4ac92a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_P" output
-			(at 93.98 71.12 0)
-			(uuid "030da98d-a8e1-4ff2-813c-8cfb5551bc2a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IN_N" input
-			(at 66.04 71.12 180)
-			(uuid "b93734bd-d3ea-4211-901c-6a8c3682167d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IN_P" input
-			(at 66.04 68.58 180)
-			(uuid "1a209b7b-c8ec-4a91-b9c3-75849f4f089a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 27.94 22.86)
 		(size 17.78 35.56)
 		(exclude_from_sim no)
@@ -7130,36 +6882,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "OUT_P" output
-			(at 45.72 25.4 0)
-			(uuid "0b88ae9c-6f4f-4d74-89ff-1d0eb7418810")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VCM" input
-			(at 45.72 30.48 0)
-			(uuid "ab46db06-77d5-455f-830e-7b474d9271ba")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 45.72 27.94 0)
-			(uuid "fcc45809-0a7c-41d4-bb28-743901cfa7a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "TRIM" input
@@ -7232,10 +6954,86 @@
 				(justify right)
 			)
 		)
+		(pin "VCM" input
+			(at 45.72 30.48 0)
+			(uuid "dc20be62-0035-407c-b3b5-89f929e2a397")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_N" output
+			(at 45.72 27.94 0)
+			(uuid "31f43b74-0476-487d-bcf7-f927035269a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_P" output
+			(at 45.72 25.4 0)
+			(uuid "f0332a5a-7260-4512-b114-7774c2fe701f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 177.8)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d626bb28-3dce-4b4d-8de9-4e9c8ff952f9")
+		(property "Sheetname" "1"
+			(at 77.47 177.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ADC_Driver.kicad_sch"
+			(at 77.47 189.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "19")
 				)
 			)
 		)
@@ -7277,36 +7075,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "OUT_P" output
-			(at 45.72 111.76 0)
-			(uuid "a82ea225-208b-4a6b-a791-58f73e0ab22c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VCM" input
-			(at 45.72 116.84 0)
-			(uuid "8e315a7a-ddab-4b47-b7ff-b29a99fe656e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 45.72 114.3 0)
-			(uuid "25808acf-0ca0-4d0c-b227-bbc5150044c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "TRIM" input
@@ -7379,6 +7147,36 @@
 				(justify right)
 			)
 		)
+		(pin "VCM" input
+			(at 45.72 116.84 0)
+			(uuid "fb1aa1bc-26e2-497d-b041-a9fa85261e79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_N" output
+			(at 45.72 114.3 0)
+			(uuid "44bd1794-aa47-4af1-8ef2-2a4f42185ca3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_P" output
+			(at 45.72 111.76 0)
+			(uuid "7f6c3a47-9c99-4cf8-a55d-80ad84f7c330")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
@@ -7388,8 +7186,8 @@
 		)
 	)
 	(sheet
-		(at 66.04 22.86)
-		(size 27.94 10.16)
+		(at 137.16 16.51)
+		(size 27.94 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7402,9 +7200,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "ec32750b-72c2-4ac8-8b3c-81e6c22d7f0e")
-		(property "Sheetname" "ADC Driver 4"
-			(at 66.04 22.1484 0)
+		(uuid "e45b9419-6788-44f3-9ce7-148dfd6ca6d6")
+		(property "Sheetname" "HVC"
+			(at 137.16 15.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7414,8 +7212,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ADC_Driver.kicad_sch"
-			(at 66.04 33.6046 0)
+		(property "Sheetfile" "HVC.kicad_sch"
+			(at 137.16 53.9246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7425,39 +7223,9 @@
 				(justify left top)
 			)
 		)
-		(pin "VCM" input
-			(at 93.98 30.48 0)
-			(uuid "821be8eb-bd4e-4027-9a7c-50adae5b44d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 93.98 25.4 0)
-			(uuid "54fbc77c-43af-4e8a-8cb1-6e1643c98644")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_P" output
-			(at 93.98 27.94 0)
-			(uuid "73ef316a-b7e5-4827-aa30-605eb5ff673f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IN_N" input
-			(at 66.04 27.94 180)
-			(uuid "f454591b-d3aa-4f3b-8f68-df0d56da684d")
+		(pin "IN4_N" input
+			(at 137.16 44.45 180)
+			(uuid "fe66b92b-4808-4040-81e3-35ac6a949245")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7465,9 +7233,79 @@
 				(justify left)
 			)
 		)
-		(pin "IN_P" input
-			(at 66.04 25.4 180)
-			(uuid "944d1246-08a0-4f22-9fba-5f8505689dcf")
+		(pin "IN1_N" input
+			(at 137.16 21.59 180)
+			(uuid "5c39d73e-846b-4da2-8950-6cf895f82ecc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN3_P" input
+			(at 137.16 34.29 180)
+			(uuid "d9016f5b-89b8-4855-9579-f463d3aab3a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2_N" input
+			(at 137.16 29.21 180)
+			(uuid "03439e92-4a2a-42d0-bfcf-c81cb3e841c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2_P" input
+			(at 137.16 26.67 180)
+			(uuid "82bb7bea-f190-4945-9c27-b24c93e11c11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN1_P" input
+			(at 137.16 19.05 180)
+			(uuid "c8505114-dce7-4dc0-a750-d876ab489085")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN3_N" input
+			(at 137.16 36.83 180)
+			(uuid "c453126a-0f7f-49a1-bd84-1a03ec811010")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN4_P" input
+			(at 137.16 41.91 180)
+			(uuid "fe7df6c4-ba1f-4126-a30a-427d22fc8355")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCM" output
+			(at 137.16 49.53 180)
+			(uuid "7f43d633-a7fb-4fe7-bb61-9bb6b3e118c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7478,7 +7316,7 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "3")
+					(page "20")
 				)
 			)
 		)
@@ -7572,7 +7410,7 @@
 	)
 	(sheet
 		(at 27.94 152.4)
-		(size 17.78 44.45)
+		(size 17.78 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7599,7 +7437,7 @@
 			)
 		)
 		(property "Sheetfile" "FE_Channel.kicad_sch"
-			(at 27.94 197.4346 0)
+			(at 27.94 188.5446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7607,36 +7445,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "OUT_P" output
-			(at 45.72 154.94 0)
-			(uuid "0a3e7ee0-e708-48b1-bbb5-0bb26759e813")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VCM" input
-			(at 45.72 160.02 0)
-			(uuid "d2d20c81-60ba-44cb-9236-8b5e2714c568")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_N" output
-			(at 45.72 157.48 0)
-			(uuid "ed19fd4c-202c-4eb1-a642-0a5fb5a53cee")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "TRIM" input
@@ -7709,9 +7517,9 @@
 				(justify right)
 			)
 		)
-		(pin "AUX_VCM" input
-			(at 45.72 194.31 0)
-			(uuid "c7d51937-be13-4052-bc7a-3f471f6d8bfd")
+		(pin "VCM" input
+			(at 45.72 160.02 0)
+			(uuid "501c411d-e53f-410c-b4d2-d8d0a324816f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7719,9 +7527,9 @@
 				(justify right)
 			)
 		)
-		(pin "AUX_P" output
-			(at 45.72 189.23 0)
-			(uuid "2fdbcc73-f7b5-41e6-81b1-ce599b3a1416")
+		(pin "OUT_N" output
+			(at 45.72 157.48 0)
+			(uuid "289b37ed-f20b-4baa-a7e2-55ea2b78efea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7729,9 +7537,9 @@
 				(justify right)
 			)
 		)
-		(pin "AUX_N" output
-			(at 45.72 191.77 0)
-			(uuid "93eea926-28bc-432c-a212-a14831cf9486")
+		(pin "OUT_P" output
+			(at 45.72 154.94 0)
+			(uuid "fcee0990-1a08-4987-8c3c-1a3fba8f41bb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7743,6 +7551,92 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 66.04 22.86)
+		(size 27.94 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9")
+		(property "Sheetname" "HVC Driver 4"
+			(at 66.04 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HVC_Driver.kicad_sch"
+			(at 66.04 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LVDS_P" output
+			(at 93.98 25.4 0)
+			(uuid "4aaa1c3b-8de6-4faf-b993-dda14aad1edd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LVDS_N" output
+			(at 93.98 27.94 0)
+			(uuid "c494307e-858d-4ccc-8953-351cd81032d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN_N" input
+			(at 66.04 27.94 180)
+			(uuid "78fe370a-d5f7-43f2-9357-635651ab43bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN_P" input
+			(at 66.04 25.4 180)
+			(uuid "bf5e75bf-68cd-42b5-a557-b185eeedcfb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "3")
 				)
 			)
 		)
