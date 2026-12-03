@@ -1552,7 +1552,7 @@
         "uuid": "031d3e2c-42e0-4016-8c32-579d45c83e09"
       }
     ],
-    "used_designators": "U12,R52_5-8,R97_5-8",
+    "used_designators": "U12,U24,D6-7,#PWR541,#PWR547,#PWR555,#PWR557,#PWR560,#PWR562-600,#PWR618-619,R52_5-8,C69-70,C104-105,C113,C131-137,C192-209,R97_5-8,FB4-10,H1,R131-137",
     "variants": []
   },
   "sheets": [
@@ -1639,6 +1639,10 @@
     [
       "4fadf572-67fb-4524-9a1a-30f8f1830174",
       "HVC Driver 1"
+    ],
+    [
+      "1aa98eeb-d231-49fb-b012-aec10c47318d",
+      "Clock Generator1"
     ]
   ],
   "text_variables": {

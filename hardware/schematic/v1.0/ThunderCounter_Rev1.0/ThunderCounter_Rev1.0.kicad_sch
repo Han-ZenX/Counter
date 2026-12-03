@@ -6138,6 +6138,52 @@
 		)
 	)
 	(sheet
+		(at 125.73 177.8)
+		(size 22.86 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1aa98eeb-d231-49fb-b012-aec10c47318d")
+		(property "Sheetname" "Clock Generator1"
+			(at 125.73 177.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PLL1.kicad_sch"
+			(at 125.73 197.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 66.04 186.69)
 		(size 27.94 8.89)
 		(exclude_from_sim no)
