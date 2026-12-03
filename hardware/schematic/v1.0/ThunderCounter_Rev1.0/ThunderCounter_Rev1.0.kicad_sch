@@ -6072,82 +6072,6 @@
 		)
 	)
 	(sheet
-		(at 109.22 171.45)
-		(size 22.86 19.05)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "1aa98eeb-d231-49fb-b012-aec10c47318d")
-		(property "Sheetname" "Clock Generator1"
-			(at 109.22 170.7384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "PLL1.kicad_sch"
-			(at 109.22 191.0846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "PLL_SDA" input
-			(at 132.08 180.34 0)
-			(uuid "db2908ea-c276-4e15-8c9a-8f76ad3982ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PLL_SCL" output
-			(at 132.08 177.8 0)
-			(uuid "d5ef3708-1826-4ec3-b6e7-349164904cc5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PLL_RSTn" input
-			(at 132.08 182.88 0)
-			(uuid "397020ab-eb55-4bdb-800f-21457629ecf6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "16")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 66.04 66.04)
 		(size 27.94 7.62)
 		(exclude_from_sim no)
@@ -6988,52 +6912,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 77.47 177.8)
-		(size 12.7 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d626bb28-3dce-4b4d-8de9-4e9c8ff952f9")
-		(property "Sheetname" "1"
-			(at 77.47 177.0884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ADC_Driver.kicad_sch"
-			(at 77.47 189.8146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "19")
 				)
 			)
 		)
