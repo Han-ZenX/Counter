@@ -1898,12 +1898,6 @@
 		(color 0 0 0 0)
 		(uuid "d45d4242-a809-46a4-8b57-6c84d2b91d55")
 	)
-	(junction
-		(at 147.32 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f585af5f-f5ec-44fc-b28f-fa440193830f")
-	)
 	(wire
 		(pts
 			(xy 63.5 96.52) (xy 80.01 96.52)
@@ -1913,16 +1907,6 @@
 			(type default)
 		)
 		(uuid "03432f1d-6501-4394-bfa3-d4624f3568b8")
-	)
-	(wire
-		(pts
-			(xy 147.32 106.68) (xy 149.86 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "108443b1-61e0-47df-82ac-5199e7736744")
 	)
 	(wire
 		(pts
@@ -1936,16 +1920,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 101.6) (xy 149.86 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2019196f-cb2d-4b3b-86f1-c37df28b9cf3")
-	)
-	(wire
-		(pts
 			(xy 180.34 71.12) (xy 198.12 71.12)
 		)
 		(stroke
@@ -1953,6 +1927,16 @@
 			(type default)
 		)
 		(uuid "2432db3b-7445-4800-a60e-ea651a7c6b7d")
+	)
+	(wire
+		(pts
+			(xy 138.43 110.49) (xy 147.32 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34d9780d-3c06-4f0b-8214-aa353ea02bf6")
 	)
 	(wire
 		(pts
@@ -1983,6 +1967,16 @@
 			(type default)
 		)
 		(uuid "4752c265-063a-4eaa-ab73-25b0c7dd6e86")
+	)
+	(wire
+		(pts
+			(xy 147.32 101.6) (xy 147.32 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504dfa47-50ab-4298-9745-0390b16e9146")
 	)
 	(wire
 		(pts
@@ -2106,36 +2100,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 101.6) (xy 147.32 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d461454c-036e-44ed-96a6-bfddf3de4086")
-	)
-	(wire
-		(pts
-			(xy 144.78 106.68) (xy 147.32 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6fa807d-54ef-43ac-95cc-17590d6596b6")
-	)
-	(wire
-		(pts
-			(xy 144.78 101.6) (xy 144.78 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7fe177b-d199-4dfb-9285-8c2fdd9b37f6")
-	)
-	(wire
-		(pts
 			(xy 147.32 71.12) (xy 147.32 81.28)
 		)
 		(stroke
@@ -2217,6 +2181,95 @@
 			(justify right)
 		)
 		(uuid "c59e88e3-f1ef-4392-ae5e-63687777e090")
+	)
+	(symbol
+		(lib_id "ThunderCounter:+3V3_ACQ_BAR")
+		(at 138.43 110.49 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18a6c150-7043-4f60-9d27-c39262ce0e08")
+		(property "Reference" "#PWR0469"
+			(at 138.43 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-1V5"
+			(at 138.43 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name '+3V3_ACQ'"
+			(at 138.43 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "5b4b4045-512e-420a-be00-6149f42a9318")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "#PWR0470")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "#PWR0474")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "#PWR0469")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "#PWR0475")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
@@ -3011,106 +3064,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:GND")
-		(at 147.32 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81d96568-18a6-4074-8083-ee6ae9ed4dde")
-		(property "Reference" "#PWR0610"
-			(at 147.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 147.32 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 147.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "df84a722-0a9d-45cf-a5ed-94ecc69bdd4f")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "#PWR0641")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "#PWR0658")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "#PWR0610")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "#PWR0675")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ThunderCounter:RES 300 OHM 0.1% 1/16W 0402")
 		(at 105.41 93.98 0)
 		(unit 1)
@@ -3273,6 +3226,106 @@
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
 					(reference "R132_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ThunderCounter:GND")
+		(at 149.86 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "965d78e4-dff3-4346-8fa0-bd19230764ef")
+		(property "Reference" "#PWR0614"
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.86 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e65e9ff-9c60-4c37-84ad-28371bd4117d")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "#PWR0615")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "#PWR0616")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "#PWR0614")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "#PWR0617")
 					(unit 1)
 				)
 			)
@@ -4277,6 +4330,106 @@
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
 					(reference "C70_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ThunderCounter:GND")
+		(at 144.78 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec7fbafc-220f-4dd4-852d-c8195f64838c")
+		(property "Reference" "#PWR0610"
+			(at 144.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 144.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3d9528d-e1b3-4256-8d8b-3648505f02c1")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "#PWR0611")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "#PWR0612")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "#PWR0610")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "#PWR0613")
 					(unit 1)
 				)
 			)
