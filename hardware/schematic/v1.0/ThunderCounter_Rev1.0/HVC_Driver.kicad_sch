@@ -2442,6 +2442,7 @@
 	(symbol
 		(lib_id "Thunderscope_Rev5:RES 4.99 OHM 1% 1/16W 0402")
 		(at 177.8 88.9 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)

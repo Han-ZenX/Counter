@@ -1072,16 +1072,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 49.53) (xy 137.16 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "498e0943-e221-492c-8c14-79b061cefc62")
-	)
-	(wire
-		(pts
 			(xy 165.1 142.24) (xy 177.8 142.24)
 		)
 		(stroke
@@ -2279,16 +2269,6 @@
 			(justify left bottom)
 		)
 		(uuid "98c236ed-ebe9-4fd5-ad8d-29ae402e6567")
-	)
-	(label "VCM"
-		(at 129.54 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f96cddd-eb14-4501-96b9-73d58206597b")
 	)
 	(label "CH3_N"
 		(at 58.42 71.12 180)
@@ -6913,7 +6893,7 @@
 		)
 	)
 	(sheet
-		(at 137.16 16.51)
+		(at 137.16 76.2)
 		(size 27.94 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6929,7 +6909,7 @@
 		)
 		(uuid "e45b9419-6788-44f3-9ce7-148dfd6ca6d6")
 		(property "Sheetname" "HVC"
-			(at 137.16 15.7984 0)
+			(at 137.16 75.4884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6940,7 +6920,7 @@
 			)
 		)
 		(property "Sheetfile" "HVC.kicad_sch"
-			(at 137.16 53.9246 0)
+			(at 137.16 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6951,7 +6931,7 @@
 			)
 		)
 		(pin "IN4_N" input
-			(at 137.16 44.45 180)
+			(at 137.16 104.14 180)
 			(uuid "fe66b92b-4808-4040-81e3-35ac6a949245")
 			(effects
 				(font
@@ -6961,7 +6941,7 @@
 			)
 		)
 		(pin "IN1_N" input
-			(at 137.16 21.59 180)
+			(at 137.16 81.28 180)
 			(uuid "5c39d73e-846b-4da2-8950-6cf895f82ecc")
 			(effects
 				(font
@@ -6971,7 +6951,7 @@
 			)
 		)
 		(pin "IN3_P" input
-			(at 137.16 34.29 180)
+			(at 137.16 93.98 180)
 			(uuid "d9016f5b-89b8-4855-9579-f463d3aab3a8")
 			(effects
 				(font
@@ -6981,7 +6961,7 @@
 			)
 		)
 		(pin "IN2_N" input
-			(at 137.16 29.21 180)
+			(at 137.16 88.9 180)
 			(uuid "03439e92-4a2a-42d0-bfcf-c81cb3e841c7")
 			(effects
 				(font
@@ -6991,7 +6971,7 @@
 			)
 		)
 		(pin "IN2_P" input
-			(at 137.16 26.67 180)
+			(at 137.16 86.36 180)
 			(uuid "82bb7bea-f190-4945-9c27-b24c93e11c11")
 			(effects
 				(font
@@ -7001,7 +6981,7 @@
 			)
 		)
 		(pin "IN1_P" input
-			(at 137.16 19.05 180)
+			(at 137.16 78.74 180)
 			(uuid "c8505114-dce7-4dc0-a750-d876ab489085")
 			(effects
 				(font
@@ -7011,7 +6991,7 @@
 			)
 		)
 		(pin "IN3_N" input
-			(at 137.16 36.83 180)
+			(at 137.16 96.52 180)
 			(uuid "c453126a-0f7f-49a1-bd84-1a03ec811010")
 			(effects
 				(font
@@ -7021,7 +7001,7 @@
 			)
 		)
 		(pin "IN4_P" input
-			(at 137.16 41.91 180)
+			(at 137.16 101.6 180)
 			(uuid "fe7df6c4-ba1f-4126-a30a-427d22fc8355")
 			(effects
 				(font
@@ -7031,13 +7011,33 @@
 			)
 		)
 		(pin "VCM" output
-			(at 137.16 49.53 180)
+			(at 137.16 109.22 180)
 			(uuid "7f43d633-a7fb-4fe7-bb61-9bb6b3e118c2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "{ADC_LVDS}" output
+			(at 165.1 91.44 0)
+			(uuid "a1711a6d-50fa-4ea3-8cdf-7418dafb5227")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PGOOD" output
+			(at 165.1 104.14 0)
+			(uuid "da3a0c5a-8065-456d-a926-ab0b87ca1d3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
