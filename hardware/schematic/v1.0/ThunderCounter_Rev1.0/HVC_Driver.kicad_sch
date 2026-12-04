@@ -1611,10 +1611,203 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Thunderscope_Rev5:RES 4.99 OHM 1% 1/16W 0402"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "4.99"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Thunderscope_Rev5:GEN_R_0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4.99 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PACKAGE" "0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER PART NUMBER 1" "603-RC0402FR-074R99L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" "Yageo"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "HOUSE PART NUMBER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER PART NUMBER" "RC0402FR-074R99L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TOLERANCE" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES 4.99 OHM 1% 1/16W 0402_1_0"
+				(rectangle
+					(start 3 0.976)
+					(end -3 -1.056)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "TLV3801 LVDS output (VOCM 1.25V, VOD 350 mV):\n100R differential termination at the FPGA\nreceiver (DIFF_TERM)."
 		(exclude_from_sim no)
-		(at 190.5 99.06 0)
+		(at 197.612 113.284 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1733,6 +1926,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 93.98) (xy 218.44 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "122441fc-1deb-4845-b74a-8399b5b428d8")
+	)
+	(wire
+		(pts
 			(xy 149.86 101.6) (xy 149.86 106.68)
 		)
 		(stroke
@@ -1753,13 +1956,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 88.9) (xy 228.6 88.9)
+			(xy 157.48 88.9) (xy 172.72 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3d3faea6-7324-4513-a40a-e8043d2ed4be")
+		(uuid "3bcbb42e-e1f4-4616-a9d4-da8623ac7f59")
 	)
 	(wire
 		(pts
@@ -1843,16 +2046,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 228.6 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0dee71d-e46f-4f7b-b80e-bebf245aa2f5")
-	)
-	(wire
-		(pts
 			(xy 93.98 86.36) (xy 93.98 88.9)
 		)
 		(stroke
@@ -1870,6 +2063,26 @@
 			(type default)
 		)
 		(uuid "ab0f215b-616e-41d8-a50a-d4a024b01b45")
+	)
+	(wire
+		(pts
+			(xy 157.48 93.98) (xy 172.72 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2ab2a0-8ea3-4277-9fcb-a0619ad87ddd")
+	)
+	(wire
+		(pts
+			(xy 182.88 88.9) (xy 218.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b40669de-1e74-4b19-a9e1-6f5087bfa50d")
 	)
 	(wire
 		(pts
@@ -1963,7 +2176,7 @@
 	)
 	(hierarchical_label "LVDS_N"
 		(shape output)
-		(at 228.6 93.98 0)
+		(at 218.44 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1974,7 +2187,7 @@
 	)
 	(hierarchical_label "LVDS_P"
 		(shape output)
-		(at 228.6 88.9 0)
+		(at 218.44 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2006,174 +2219,6 @@
 		(uuid "c59e88e3-f1ef-4392-ae5e-63687777e090")
 	)
 	(symbol
-		(lib_id "ThunderCounter:RES 300 OHM 0.1% 1/16W 0402")
-		(at 105.41 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0235031c-da1c-42d0-98fd-5548734543bf")
-		(property "Reference" "R132_4"
-			(at 105.41 86.106 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "300"
-			(at 105.41 89.154 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300 Ohms ±0.1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thin Film"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "667-ERA-2AEB301X"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Panasonic"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "ERA-2AEB301X"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TOLERANCE" "0.1%"
-			(at 105.41 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a35fc9b-dd52-4a2b-873d-e38e8228a28e")
-		)
-		(pin "2"
-			(uuid "f765024d-3ed7-40fd-9d2a-8082fc444d6a")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "R132_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "R132_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "R132_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "R132_4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
 		(at 180.34 76.2 0)
 		(unit 1)
@@ -2184,7 +2229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2be90304-a21e-4eff-af1a-87bfe9ac8c5b")
-		(property "Reference" "C309_4"
+		(property "Reference" "C105_1"
 			(at 184.404 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2323,19 +2368,208 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "C309_2")
+					(reference "C105_2")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "C309_3")
+					(reference "C105_3")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "C309_1")
+					(reference "C105_1")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "C309_4")
+					(reference "C105_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Thunderscope_Rev5:RES 4.99 OHM 1% 1/16W 0402")
+		(at 177.8 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b6d4f7d-2762-4c1a-8736-644d7013afa0")
+		(property "Reference" "R137_1"
+			(at 177.8 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.99"
+			(at 177.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_R_0402"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.99 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" "0402"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "603-RC0402FR-074R99L"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Yageo"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" ""
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "RC0402FR-074R99L"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TOLERANCE" "1%"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 177.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" "Any Parametric Equivalent"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7f6226e-e132-410e-9091-84bb946accc7")
+		)
+		(pin "2"
+			(uuid "7903cc3c-ee74-45cd-bbb9-259fc58aafcf")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "R137_2")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "R137_3")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "R137_1")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "R137_4")
 					(unit 1)
 				)
 			)
@@ -2352,7 +2586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61b41023-3e86-4b5d-b6f7-f5a1168c5ae6")
-		(property "Reference" "C310_4"
+		(property "Reference" "C69_1"
 			(at 202.438 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2491,19 +2725,19 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "C310_2")
+					(reference "C69_2")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "C310_3")
+					(reference "C69_3")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "C310_1")
+					(reference "C69_1")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "C310_4")
+					(reference "C69_4")
 					(unit 1)
 				)
 			)
@@ -2520,7 +2754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6763055f-4b65-401f-941a-70bb60aa9b54")
-		(property "Reference" "#PWR0484"
+		(property "Reference" "#PWR0485"
 			(at 144.78 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2610,174 +2844,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:RES 300 OHM 0.1% 1/16W 0402")
-		(at 105.41 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6835f33f-5040-40bb-bfa2-2b1bc7e53a94")
-		(property "Reference" "R133_4"
-			(at 105.41 97.028 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "300"
-			(at 105.41 94.234 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300 Ohms ±0.1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thin Film"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "667-ERA-2AEB301X"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Panasonic"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "ERA-2AEB301X"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TOLERANCE" "0.1%"
-			(at 105.41 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e254be1-91ea-4c12-b913-347cbd91f85e")
-		)
-		(pin "2"
-			(uuid "33325a1a-75df-491e-a45f-894dae18b66b")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "R133_2")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "R133_3")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "R133_1")
-					(unit 1)
-				)
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "R133_4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ThunderCounter:IC COMP LVDS TLV3801DSGR")
 		(at 147.32 91.44 0)
 		(unit 1)
@@ -2788,7 +2854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8106a5ce-1485-4896-9df1-9afc8057c43a")
-		(property "Reference" "U12_4"
+		(property "Reference" "U12_1"
 			(at 151.13 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2955,7 +3021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81d96568-18a6-4074-8083-ee6ae9ed4dde")
-		(property "Reference" "#PWR0675"
+		(property "Reference" "#PWR0610"
 			(at 147.32 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3045,6 +3111,363 @@
 		)
 	)
 	(symbol
+		(lib_id "ThunderCounter:RES 300 OHM 0.1% 1/16W 0402")
+		(at 105.41 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87318936-c931-49e9-b6f9-47f6803fbbb9")
+		(property "Reference" "R132_1"
+			(at 105.41 97.028 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "300"
+			(at 105.41 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_R_0402"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "300 Ohms ±0.1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thin Film"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" "0402"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "667-ERA-2AEB301X"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Panasonic"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" ""
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "ERA-2AEB301X"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TOLERANCE" "0.1%"
+			(at 105.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0f65f96-a2c4-4229-871d-7caf8526d7e6")
+		)
+		(pin "2"
+			(uuid "641bcc2c-cb1f-4eea-8da2-05c22cdc9ba6")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "R132_2")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "R132_3")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "R132_1")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "R132_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Thunderscope_Rev5:RES 4.99 OHM 1% 1/16W 0402")
+		(at 177.8 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99a261f1-88a0-4ce5-9187-938312d7c3ba")
+		(property "Reference" "R136_1"
+			(at 177.8 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.99"
+			(at 177.8 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_R_0402"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.99 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" "0402"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "603-RC0402FR-074R99L"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Yageo"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" ""
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "RC0402FR-074R99L"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TOLERANCE" "1%"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 177.8 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" "Any Parametric Equivalent"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54d2e041-1832-4eb4-b95e-6b2af11ded6c")
+		)
+		(pin "2"
+			(uuid "6117bde3-332b-4170-bf15-82d35beba3c2")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "R136_2")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "R136_3")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "R136_1")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "R136_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ThunderCounter:GND")
 		(at 162.56 81.28 0)
 		(unit 1)
@@ -3055,7 +3478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b37ee0e3-b62f-4f91-b22e-b019e74ba879")
-		(property "Reference" "#PWR0665"
+		(property "Reference" "#PWR0603"
 			(at 162.56 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3155,7 +3578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c21fc8c0-e575-4c36-aa25-a4b979d1a45b")
-		(property "Reference" "#PWR0662"
+		(property "Reference" "#PWR0601"
 			(at 180.34 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3255,7 +3678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c65c96d9-2394-4161-a6b2-7cc7d1466f5f")
-		(property "Reference" "R131_4"
+		(property "Reference" "R131_1"
 			(at 82.55 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3424,6 +3847,174 @@
 		)
 	)
 	(symbol
+		(lib_id "ThunderCounter:RES 300 OHM 0.1% 1/16W 0402")
+		(at 105.41 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca480576-bb4a-4f90-93c6-54adf739e30a")
+		(property "Reference" "R133_1"
+			(at 105.41 91.948 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "300"
+			(at 105.41 89.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_R_0402"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "300 Ohms ±0.1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thin Film"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" "0402"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "667-ERA-2AEB301X"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Panasonic"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" ""
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "ERA-2AEB301X"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TOLERANCE" "0.1%"
+			(at 105.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "442f849f-d707-4e1c-89bd-8de4f75be80e")
+		)
+		(pin "2"
+			(uuid "f7173e22-eea4-4324-886b-d865d3decff4")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
+					(reference "R133_2")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
+					(reference "R133_3")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
+					(reference "R133_1")
+					(unit 1)
+				)
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
+					(reference "R133_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ThunderCounter:GND")
 		(at 198.12 81.28 0)
 		(unit 1)
@@ -3434,7 +4025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db6224bb-d8f3-41f8-ae89-bc4e8892d2f0")
-		(property "Reference" "#PWR0519"
+		(property "Reference" "#PWR0523"
 			(at 198.12 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3534,7 +4125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e77ff70f-a2f5-4ace-8414-345b87537a60")
-		(property "Reference" "C306_4"
+		(property "Reference" "C70_1"
 			(at 166.37 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3673,19 +4264,19 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/0ea470cd-c90f-4412-a126-eb25b5d7fb7c"
-					(reference "C306_2")
+					(reference "C70_2")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/24ae1bda-0bff-45b5-bdd4-6fe5a0ea5d6c"
-					(reference "C306_3")
+					(reference "C70_3")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/4fadf572-67fb-4524-9a1a-30f8f1830174"
-					(reference "C306_1")
+					(reference "C70_1")
 					(unit 1)
 				)
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/fcceb8c4-eb1a-4472-a5dc-1955b2ad09a9"
-					(reference "C306_4")
+					(reference "C70_4")
 					(unit 1)
 				)
 			)
