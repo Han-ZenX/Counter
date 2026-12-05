@@ -92295,12 +92295,13 @@
 	(footprint "ThunderCounter:LMK5B12204RGZR"
 		(layer "F.Cu")
 		(uuid "8049d659-e88f-4a71-b583-589b7aa3d9f4")
-		(at 147.136829 30.8336)
+		(at 148.328505 29.7636 90)
 		(descr "-40℃~+85℃ 1 1.25GHz 3.135V~3.465V LVCMOS、LVDS、LVPECL、CML、HCSL VQFN-48(7x7) Jitter Attenuators ROHS")
 		(tags "C3611975 LMK5B12204RGZR Texas Instruments VQFN-48_L7.0-W7.0-P0.50-TL-EP5.2")
 		(property "Reference" "U12"
-			(at 0 -4.802532 0)
+			(at 0 -4.802532 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9f57be73-6ba5-4bb5-8e6c-82cc82efe985")
 			(effects
 				(font
@@ -92310,8 +92311,9 @@
 			)
 		)
 		(property "Value" "LMK5B12204"
-			(at 0 4.802532 0)
+			(at 0 4.802532 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "81358425-b265-474a-a7c9-acf46e3ad642")
 			(effects
 				(font
@@ -92321,7 +92323,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/lmk5b12204"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf136569-ddd4-4ad9-900a-d089cb9d7094")
@@ -92333,7 +92335,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 1 1.25GHz 3.135V~3.465V LVCMOS、LVDS、LVPECL、CML、HCSL VQFN-48(7x7) Jitter Attenuators ROHS"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "22dc2464-1d59-4cb1-9cbb-7d372de534c8")
@@ -92345,7 +92347,7 @@
 			)
 		)
 		(property "LCSC" "C3611975"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3eea32bf-6e37-4b69-9614-badd01190fad")
@@ -92372,6 +92374,16 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 3.576193 -3.576193)
+			(end 3.042387 -3.576193)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "23a86f51-e639-4444-be06-a566de7b22b6")
+		)
+		(fp_line
 			(start -3.576193 -3.576193)
 			(end -3.042387 -3.576193)
 			(stroke
@@ -92380,36 +92392,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "5f5c274a-7f5b-4c4c-8087-6cbbda17b83b")
-		)
-		(fp_line
-			(start -3.576193 -3.042387)
-			(end -3.576193 -3.576193)
-			(stroke
-				(width 0.1524)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c1037ad9-2def-4289-a98a-f65425d1dfb0")
-		)
-		(fp_line
-			(start -3.576193 3.042387)
-			(end -3.576193 3.576193)
-			(stroke
-				(width 0.1524)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "76a99219-359f-4a8e-beab-f2e9f902b436")
-		)
-		(fp_line
-			(start -3.576193 3.576193)
-			(end -3.042387 3.576193)
-			(stroke
-				(width 0.1524)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1f59a7f4-3aba-4eb8-9ef4-a0ef26588489")
 		)
 		(fp_line
 			(start -3.069463 -3.549)
@@ -92422,16 +92404,6 @@
 			(uuid "b6b5ab6c-f39f-46f6-8ff9-ad0e903d9090")
 		)
 		(fp_line
-			(start 3.576193 -3.576193)
-			(end 3.042387 -3.576193)
-			(stroke
-				(width 0.1524)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "23a86f51-e639-4444-be06-a566de7b22b6")
-		)
-		(fp_line
 			(start 3.576193 -3.042387)
 			(end 3.576193 -3.576193)
 			(stroke
@@ -92440,6 +92412,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3abbe52e-7061-4651-89e2-a6e01a173bf2")
+		)
+		(fp_line
+			(start -3.576193 -3.042387)
+			(end -3.576193 -3.576193)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c1037ad9-2def-4289-a98a-f65425d1dfb0")
 		)
 		(fp_line
 			(start 3.576193 3.042387)
@@ -92452,6 +92434,16 @@
 			(uuid "65efcc18-66d2-4d60-af34-867d5832cf14")
 		)
 		(fp_line
+			(start -3.576193 3.042387)
+			(end -3.576193 3.576193)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "76a99219-359f-4a8e-beab-f2e9f902b436")
+		)
+		(fp_line
 			(start 3.576193 3.576193)
 			(end 3.042387 3.576193)
 			(stroke
@@ -92461,8 +92453,18 @@
 			(layer "F.SilkS")
 			(uuid "571ba068-424c-49a0-bd6d-011d9c291f94")
 		)
+		(fp_line
+			(start -3.576193 3.576193)
+			(end -3.042387 3.576193)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1f59a7f4-3aba-4eb8-9ef4-a0ef26588489")
+		)
 		(fp_circle
-			(center -4.064 -3.302)
+			(center -4.064 -3.302001)
 			(end -3.939 -3.302)
 			(stroke
 				(width 0.25)
@@ -92485,7 +92487,7 @@
 			(uuid "600b2ee1-8809-42e6-8bca-91e5dc52351f")
 		)
 		(fp_circle
-			(center -4.064 -3.302)
+			(center -4.064 -3.302001)
 			(end -3.939 -3.302)
 			(stroke
 				(width 0.25)
@@ -92508,7 +92510,7 @@
 			(uuid "0bf4f8dc-24e7-4845-a340-f0b27d2f8ef0")
 		)
 		(pad "1" smd oval
-			(at -3.40741 -2.75)
+			(at -3.40741 -2.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/STATUS0")
@@ -92517,7 +92519,7 @@
 			(uuid "9ec10c4a-7554-49a4-80d1-5daaaf23f975")
 		)
 		(pad "2" smd oval
-			(at -3.40741 -2.25)
+			(at -3.40741 -2.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/STATUS1")
@@ -92526,7 +92528,7 @@
 			(uuid "6e439bae-1570-41c3-8068-ea722b250c3b")
 		)
 		(pad "3" smd oval
-			(at -3.40741 -1.75006)
+			(at -3.40741 -1.75006 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CAP_DIG")
@@ -92535,7 +92537,7 @@
 			(uuid "01829d92-51e0-4a5e-b520-f59196526308")
 		)
 		(pad "4" smd oval
-			(at -3.40741 -1.25)
+			(at -3.40741 -1.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDDIG")
@@ -92544,7 +92546,7 @@
 			(uuid "615fb4b6-3f80-4623-94ca-b90d44018837")
 		)
 		(pad "5" smd oval
-			(at -3.40741 -0.75)
+			(at -3.40741 -0.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDIN")
@@ -92553,7 +92555,7 @@
 			(uuid "fbace8b1-d466-4ea8-b14c-ffd5ffe417c3")
 		)
 		(pad "6" smd oval
-			(at -3.40741 -0.25)
+			(at -3.40741 -0.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/REFINOUT")
@@ -92562,7 +92564,7 @@
 			(uuid "cee9a681-c1c5-473e-b145-89d4c6f2b26c")
 		)
 		(pad "7" smd oval
-			(at -3.40741 0.25)
+			(at -3.40741 0.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -92571,7 +92573,7 @@
 			(uuid "80f109a6-08c4-498b-b2da-22e112666797")
 		)
 		(pad "8" smd oval
-			(at -3.40741 0.75)
+			(at -3.40741 0.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -92580,7 +92582,7 @@
 			(uuid "4a546201-75dd-4afd-93ec-f21939a0e1b0")
 		)
 		(pad "9" smd oval
-			(at -3.40741 1.25)
+			(at -3.40741 1.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U12-HW_SW_CTRL)")
@@ -92589,7 +92591,7 @@
 			(uuid "e5baae09-bd9c-4635-969d-c99eb69e6246")
 		)
 		(pad "10" smd oval
-			(at -3.40741 1.75006)
+			(at -3.40741 1.75006 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-SECREF_P-Pad10)")
@@ -92598,7 +92600,7 @@
 			(uuid "03882162-3e54-4ab6-9245-1d73e2d1c3af")
 		)
 		(pad "11" smd oval
-			(at -3.40741 2.25)
+			(at -3.40741 2.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-SECREF_N-Pad11)")
@@ -92607,7 +92609,7 @@
 			(uuid "69642a60-7f2f-42e9-9bc8-bf1ef96eb2db")
 		)
 		(pad "12" smd oval
-			(at -3.40741 2.75)
+			(at -3.40741 2.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/SYNCN")
@@ -92616,7 +92618,7 @@
 			(uuid "5ae5937b-41e6-422f-93c8-ed46915d6a16")
 		)
 		(pad "13" smd oval
-			(at -2.75 3.40741)
+			(at -2.75 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/PLL_RSTn")
@@ -92625,7 +92627,7 @@
 			(uuid "7ac2a568-c048-4f8a-98d6-fc062d586852")
 		)
 		(pad "14" smd oval
-			(at -2.25 3.40741)
+			(at -2.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad14)")
@@ -92634,7 +92636,7 @@
 			(uuid "c270a1cf-429f-45cf-9df5-6b0f670b1115")
 		)
 		(pad "15" smd oval
-			(at -1.75006 3.40741)
+			(at -1.75006 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad15)")
@@ -92643,7 +92645,7 @@
 			(uuid "9a7bb643-c556-4592-acc8-ff10b3c54389")
 		)
 		(pad "16" smd oval
-			(at -1.25 3.40741)
+			(at -1.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT0_N")
@@ -92652,7 +92654,7 @@
 			(uuid "0c8ab0b4-2ee3-490b-bdf8-34f1ef58c96b")
 		)
 		(pad "17" smd oval
-			(at -0.75 3.40741)
+			(at -0.75 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT0_P")
@@ -92661,7 +92663,7 @@
 			(uuid "9463ad86-c7f4-43a3-8066-25541b710899")
 		)
 		(pad "18" smd oval
-			(at -0.25 3.40741)
+			(at -0.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO0_1")
@@ -92670,7 +92672,7 @@
 			(uuid "50dc0a5d-5fdb-4805-aec3-ae8e86278034")
 		)
 		(pad "19" smd oval
-			(at 0.25 3.40741)
+			(at 0.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO0_1")
@@ -92679,7 +92681,7 @@
 			(uuid "3176503a-8f43-4612-a17f-5887b717df83")
 		)
 		(pad "20" smd oval
-			(at 0.75 3.40741)
+			(at 0.75 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT1_P")
@@ -92688,7 +92690,7 @@
 			(uuid "578347e0-7662-484d-8bd1-0aefa7d0210b")
 		)
 		(pad "21" smd oval
-			(at 1.25 3.40741)
+			(at 1.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT1_N")
@@ -92697,7 +92699,7 @@
 			(uuid "6b6d337e-3cfd-4119-83ec-236ec7d5ef9f")
 		)
 		(pad "22" smd oval
-			(at 1.75006 3.40741)
+			(at 1.75006 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad22)")
@@ -92706,7 +92708,7 @@
 			(uuid "ec822d5f-9731-4b9b-b98d-0ba170253a1a")
 		)
 		(pad "23" smd oval
-			(at 2.25 3.40741)
+			(at 2.25 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad23)")
@@ -92715,7 +92717,7 @@
 			(uuid "463c14e9-2f4e-4d81-ac0c-ccae0817879e")
 		)
 		(pad "24" smd oval
-			(at 2.75 3.40741)
+			(at 2.75 3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -92724,7 +92726,7 @@
 			(uuid "f857430c-d1ad-4f92-a94d-700028c5871a")
 		)
 		(pad "25" smd oval
-			(at 3.40741 2.75)
+			(at 3.40741 2.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/PLL_SDA")
@@ -92733,7 +92735,7 @@
 			(uuid "b56a4fda-f28a-4419-be28-206c53debf05")
 		)
 		(pad "26" smd oval
-			(at 3.40741 2.25)
+			(at 3.40741 2.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/PLL_SCL")
@@ -92742,7 +92744,7 @@
 			(uuid "907b4185-101e-463f-b5eb-9d076e8a02ad")
 		)
 		(pad "27" smd oval
-			(at 3.40741 1.75006)
+			(at 3.40741 1.75006 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDPLL1")
@@ -92751,7 +92753,7 @@
 			(uuid "ea18d8f9-94e7-4860-807c-a19a528ed7a7")
 		)
 		(pad "28" smd oval
-			(at 3.40741 1.25)
+			(at 3.40741 1.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CAP_PLL1")
@@ -92760,7 +92762,7 @@
 			(uuid "b8136b85-fee0-4648-b639-e214934aed30")
 		)
 		(pad "29" smd oval
-			(at 3.40741 0.75)
+			(at 3.40741 0.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "LF1")
@@ -92769,7 +92771,7 @@
 			(uuid "108df24c-7785-4ab1-8bd6-818b1d4f48fa")
 		)
 		(pad "30" smd oval
-			(at 3.40741 0.25)
+			(at 3.40741 0.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-GPIO2{slash}SDO{slash}_FINC-Pad30)")
@@ -92778,7 +92780,7 @@
 			(uuid "a4922ab8-0cfa-491f-b7f8-e670cd826222")
 		)
 		(pad "31" smd oval
-			(at 3.40741 -0.25)
+			(at 3.40741 -0.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OCXO_OUT")
@@ -92787,7 +92789,7 @@
 			(uuid "a8831094-67e1-44ae-9b46-18a51aa3ef07")
 		)
 		(pad "32" smd oval
-			(at 3.40741 -0.75)
+			(at 3.40741 -0.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -92796,7 +92798,7 @@
 			(uuid "10e558db-8445-44df-b5eb-b1fc851398af")
 		)
 		(pad "33" smd oval
-			(at 3.40741 -1.25)
+			(at 3.40741 -1.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDXO")
@@ -92805,7 +92807,7 @@
 			(uuid "a52d0e2a-5289-4c29-a83f-01d47cd4d8bf")
 		)
 		(pad "34" smd oval
-			(at 3.40741 -1.75006)
+			(at 3.40741 -1.75006 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "LF2")
@@ -92814,7 +92816,7 @@
 			(uuid "9db24d18-6455-471a-a1e8-a0fd8e1409fd")
 		)
 		(pad "35" smd oval
-			(at 3.40741 -2.25)
+			(at 3.40741 -2.25 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CAP_PLL2")
@@ -92823,7 +92825,7 @@
 			(uuid "e3b2ef16-e154-4323-ac9b-4377d8d73c3e")
 		)
 		(pad "36" smd oval
-			(at 3.40741 -2.75)
+			(at 3.40741 -2.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDPLL2")
@@ -92832,7 +92834,7 @@
 			(uuid "5fcf1d6b-5e53-41d2-b091-e980a1069805")
 		)
 		(pad "37" smd oval
-			(at 2.75 -3.40741)
+			(at 2.75 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO2_3")
@@ -92841,7 +92843,7 @@
 			(uuid "e81dbb87-c59c-4dd4-a89c-9149baf461b2")
 		)
 		(pad "38" smd oval
-			(at 2.25 -3.40741)
+			(at 2.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad38)")
@@ -92850,7 +92852,7 @@
 			(uuid "ac6b6d44-00be-45c4-a191-8270fde4fa3c")
 		)
 		(pad "39" smd oval
-			(at 1.75006 -3.40741)
+			(at 1.75006 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad39)")
@@ -92859,7 +92861,7 @@
 			(uuid "0b4167a5-696b-45a9-8835-982577f77e2d")
 		)
 		(pad "40" smd oval
-			(at 1.25 -3.40741)
+			(at 1.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO2_3")
@@ -92868,7 +92870,7 @@
 			(uuid "0b5630bd-2d01-4569-83c0-71a287851ade")
 		)
 		(pad "41" smd oval
-			(at 0.75 -3.40741)
+			(at 0.75 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT2_N")
@@ -92877,7 +92879,7 @@
 			(uuid "5a124ee8-0f53-49bb-a522-c278fed52dbb")
 		)
 		(pad "42" smd oval
-			(at 0.25 -3.40741)
+			(at 0.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT2_P")
@@ -92886,7 +92888,7 @@
 			(uuid "123fe416-6ee0-468a-b6b6-910272f64b31")
 		)
 		(pad "43" smd oval
-			(at -0.25 -3.40741)
+			(at -0.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO2_3")
@@ -92895,7 +92897,7 @@
 			(uuid "e5e7eb39-f556-4100-a1a9-9bb174e52348")
 		)
 		(pad "44" smd oval
-			(at -0.75 -3.40741)
+			(at -0.75 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT3_N")
@@ -92904,7 +92906,7 @@
 			(uuid "000d7f41-7913-4930-9d72-3b1cb64f337e")
 		)
 		(pad "45" smd oval
-			(at -1.25 -3.40741)
+			(at -1.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator1/OUT3_P")
@@ -92913,7 +92915,7 @@
 			(uuid "5a532554-654e-4123-a3dc-6687c71aa55b")
 		)
 		(pad "46" smd oval
-			(at -1.75006 -3.40741)
+			(at -1.75006 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VDDO2_3")
@@ -92922,7 +92924,7 @@
 			(uuid "9758efb4-3735-4da6-80da-1baa434abe80")
 		)
 		(pad "47" smd oval
-			(at -2.25 -3.40741)
+			(at -2.25 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad47)")
@@ -92931,7 +92933,7 @@
 			(uuid "e6622719-9d5f-494d-9397-9dd48530416d")
 		)
 		(pad "48" smd oval
-			(at -2.75 -3.40741)
+			(at -2.75 -3.40741 90)
 			(size 0.28 0.790245)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad48)")
@@ -92940,7 +92942,7 @@
 			(uuid "d5ae09a8-d2d6-4dd9-aead-a5bdc9379d4e")
 		)
 		(pad "49" smd rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 5.15 5.15)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")

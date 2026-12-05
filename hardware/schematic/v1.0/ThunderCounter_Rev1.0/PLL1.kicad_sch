@@ -3801,12 +3801,24 @@
 		(uuid "08a41ed1-7f15-44ac-a962-f117b42c8e44")
 	)
 	(no_connect
+		(at 135.89 120.65)
+		(uuid "199a136b-f081-4da0-83a3-79d8ccd89e1f")
+	)
+	(no_connect
 		(at 129.54 64.77)
 		(uuid "521acf15-f200-4283-b5de-20934bb999b7")
 	)
 	(no_connect
 		(at 148.59 120.65)
 		(uuid "5d2c320f-62b3-490b-8cb2-aa45c58b9e29")
+	)
+	(no_connect
+		(at 133.35 120.65)
+		(uuid "5e0d85c4-0927-4c5b-a995-e7ef21770dde")
+	)
+	(no_connect
+		(at 134.62 64.77)
+		(uuid "70a04e24-c0d6-4e10-a2be-d25c5749e76c")
 	)
 	(no_connect
 		(at 168.91 93.98)
@@ -3817,8 +3829,16 @@
 		(uuid "93411b97-df3d-47d2-9ed4-14b5eb1de0d9")
 	)
 	(no_connect
+		(at 146.05 120.65)
+		(uuid "9d7f0ee0-34bf-4780-8db6-612ff120029e")
+	)
+	(no_connect
 		(at 111.76 104.14)
 		(uuid "b109fc9d-7f49-449f-839c-66565016c2b9")
+	)
+	(no_connect
+		(at 143.51 120.65)
+		(uuid "b2edece1-09f5-4212-8415-f41839935cc9")
 	)
 	(no_connect
 		(at 149.86 64.77)
@@ -3827,6 +3847,10 @@
 	(no_connect
 		(at 127 64.77)
 		(uuid "d7e8cd17-5b5f-45ff-b9aa-0f9ccbf8e825")
+	)
+	(no_connect
+		(at 137.16 64.77)
+		(uuid "e32b4e00-8e9e-41f0-80c4-b87b971a4550")
 	)
 	(no_connect
 		(at 130.81 120.65)
@@ -3849,16 +3873,6 @@
 			(type default)
 		)
 		(uuid "0123f6a6-e8b1-409c-ad3a-13e6cf8fa844")
-	)
-	(wire
-		(pts
-			(xy 135.89 121.92) (xy 135.89 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01728f12-324d-4664-b6d4-0f9e00387ef2")
 	)
 	(wire
 		(pts
@@ -4332,16 +4346,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 121.92) (xy 133.35 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64271bb0-0b78-45f0-9d73-df0b045ab83f")
-	)
-	(wire
-		(pts
 			(xy 125.73 125.73) (xy 125.73 137.16)
 		)
 		(stroke
@@ -4662,16 +4666,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 120.65) (xy 143.51 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "baaf2c59-4938-429c-bd5a-f2de6ae2a87a")
-	)
-	(wire
-		(pts
 			(xy 78.74 97.79) (xy 78.74 104.14)
 		)
 		(stroke
@@ -4699,16 +4693,6 @@
 			(type default)
 		)
 		(uuid "bd09e5f4-7136-4e45-8c2f-d35150ba966f")
-	)
-	(wire
-		(pts
-			(xy 146.05 120.65) (xy 146.05 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c06388e0-f596-41a9-9d44-9690e9d3bb10")
 	)
 	(wire
 		(pts
@@ -6290,17 +6274,6 @@
 			)
 		)
 	)
-	(hierarchical_label "OUT2_N"
-		(shape output)
-		(at 144.78 64.77 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0db930db-9ed1-417e-a1eb-8dbe791e7b82")
-	)
 	(hierarchical_label "PLL_RSTn"
 		(shape input)
 		(at 191.77 137.16 0)
@@ -6323,16 +6296,16 @@
 		)
 		(uuid "491dd5b9-692f-455a-9e70-67f9c4831cb2")
 	)
-	(hierarchical_label "OUT0_P"
+	(hierarchical_label "CLK_P"
 		(shape output)
-		(at 135.89 121.92 270)
+		(at 142.24 64.77 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "67d5286b-7b11-4405-a8d2-65acefc9ae6f")
+		(uuid "54f7ddda-2bb6-4a16-9f01-55a45489e8a1")
 	)
 	(hierarchical_label "STATUS1"
 		(shape output)
@@ -6345,27 +6318,16 @@
 		)
 		(uuid "816a4a68-32f8-41ec-9f07-ff5ee59c62ab")
 	)
-	(hierarchical_label "OUT3_P"
+	(hierarchical_label "CLK_N"
 		(shape output)
-		(at 134.62 64.77 90)
+		(at 144.78 64.77 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "8fc03f77-4a53-4a38-af11-c5d499a32a83")
-	)
-	(hierarchical_label "OUT1_N"
-		(shape output)
-		(at 146.05 121.92 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "94c7702d-9741-48fb-b9c5-736d3ea220d1")
+		(uuid "a6478927-bf16-4956-ba7f-85789c70ef07")
 	)
 	(hierarchical_label "PLL_SDA"
 		(shape input)
@@ -6389,17 +6351,6 @@
 		)
 		(uuid "dac32c9c-4eee-467c-9e2e-c24a36c668a8")
 	)
-	(hierarchical_label "OUT1_P"
-		(shape output)
-		(at 143.51 121.92 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "db94b6e2-26a2-4754-9eb6-da530c18c44b")
-	)
 	(hierarchical_label "STATUS0"
 		(shape output)
 		(at 95.25 78.74 180)
@@ -6410,39 +6361,6 @@
 			(justify right)
 		)
 		(uuid "e517995a-35ca-457a-b0f5-2e74dc70130e")
-	)
-	(hierarchical_label "OUT2_P"
-		(shape output)
-		(at 142.24 64.77 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ef93e249-b8d7-49dc-b484-1c4177aa0410")
-	)
-	(hierarchical_label "OUT3_N"
-		(shape output)
-		(at 137.16 64.77 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f36e0050-301f-4ab6-9caf-947723f07beb")
-	)
-	(hierarchical_label "OUT0_N"
-		(shape output)
-		(at 133.35 121.92 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f3c12cca-bd5d-4dc0-a757-bd4bb382a665")
 	)
 	(symbol
 		(lib_id "CLOCK_CORE:R")
