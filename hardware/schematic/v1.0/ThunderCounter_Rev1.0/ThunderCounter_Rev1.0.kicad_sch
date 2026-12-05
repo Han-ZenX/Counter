@@ -992,7 +992,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 187.96) (xy 138.43 187.96)
+			(xy 165.1 144.78) (xy 177.8 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1079,16 +1079,6 @@
 			(type default)
 		)
 		(uuid "466f91bd-e3d0-434b-9296-eedf2b990446")
-	)
-	(wire
-		(pts
-			(xy 165.1 148.59) (xy 177.8 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "498e717f-1a09-499b-80f1-464ca4c38c87")
 	)
 	(wire
 		(pts
@@ -2020,16 +2010,6 @@
 		)
 		(uuid "42650d7e-e7b5-40c3-a859-b9c8bc8a3406")
 	)
-	(label "REFINOUT"
-		(at 177.8 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "45f1529c-1eb3-45dc-b843-cc3fe9fad26b")
-	)
 	(label "TERM_[4..1]"
 		(at 167.64 48.26 0)
 		(effects
@@ -2471,7 +2451,7 @@
 		(uuid "e5318b7a-f0ce-4009-861b-e94a47a8b51f")
 	)
 	(label "REFINOUT"
-		(at 138.43 187.96 180)
+		(at 177.8 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6185,114 +6165,7 @@
 	)
 	(sheet
 		(at 137.16 133.35)
-		(size 27.94 17.78)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 128 0 0 1)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5b9d4801-a91b-4563-ba0d-f8916f550354")
-		(property "Sheetname" "Clock Generator"
-			(at 137.16 132.6384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "PLL.kicad_sch"
-			(at 137.16 151.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "ADC_CLK_P" output
-			(at 137.16 135.89 180)
-			(uuid "c649aa0e-3fdf-4e4c-bc96-4cc4634df5a2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ADC_CLK_N" output
-			(at 137.16 138.43 180)
-			(uuid "136c8fbd-5ff5-4de5-adf0-8c0b8824c9dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PLL_RSTn" input
-			(at 165.1 140.97 0)
-			(uuid "03def62d-8fe8-47ff-a2e3-3673c6af42f9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PLL_SDA" input
-			(at 165.1 138.43 0)
-			(uuid "b88412a5-6eac-48ad-a840-78ef6c28051e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PLL_SCL" input
-			(at 165.1 135.89 0)
-			(uuid "a0036382-0f19-40e7-9987-e055d0400ce2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "REFINOUT" bidirectional
-			(at 165.1 148.59 0)
-			(uuid "13c2bbd3-2219-48b8-a140-61302a19cd4f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 99.06 176.53)
-		(size 26.67 20.32)
+		(size 27.94 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6307,7 +6180,7 @@
 		)
 		(uuid "840770b7-7b6c-433c-bc10-57c31b17e892")
 		(property "Sheetname" "Clock Generator 1"
-			(at 99.06 175.8184 0)
+			(at 137.16 132.6384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6318,7 +6191,7 @@
 			)
 		)
 		(property "Sheetfile" "PLL1.kicad_sch"
-			(at 99.06 197.4346 0)
+			(at 137.16 154.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6329,7 +6202,7 @@
 			)
 		)
 		(pin "REFINOUT" bidirectional
-			(at 125.73 187.96 0)
+			(at 165.1 144.78 0)
 			(uuid "53653e6f-b666-4c26-bd03-5bcf681a122b")
 			(effects
 				(font
@@ -6339,7 +6212,7 @@
 			)
 		)
 		(pin "PLL_RSTn" input
-			(at 125.73 184.15 0)
+			(at 165.1 140.97 0)
 			(uuid "e58d4709-0f97-4515-b51d-3b9870a7e56c")
 			(effects
 				(font
@@ -6349,7 +6222,7 @@
 			)
 		)
 		(pin "PLL_SDA" input
-			(at 125.73 181.61 0)
+			(at 165.1 138.43 0)
 			(uuid "f304f3cb-62a7-4d78-b984-114260b1028b")
 			(effects
 				(font
@@ -6359,7 +6232,7 @@
 			)
 		)
 		(pin "PLL_SCL" output
-			(at 125.73 179.07 0)
+			(at 165.1 135.89 0)
 			(uuid "1e513198-d154-42b9-9268-ad9151ce27e1")
 			(effects
 				(font
@@ -6369,7 +6242,7 @@
 			)
 		)
 		(pin "CLK_N" output
-			(at 99.06 181.61 180)
+			(at 137.16 138.43 180)
 			(uuid "c3f2c7a7-e984-4bfc-b0e2-481329f82160")
 			(effects
 				(font
@@ -6379,7 +6252,7 @@
 			)
 		)
 		(pin "STATUS1" output
-			(at 125.73 194.31 0)
+			(at 165.1 151.13 0)
 			(uuid "2323af36-3f0a-442f-9358-3dec9d02a148")
 			(effects
 				(font
@@ -6389,7 +6262,7 @@
 			)
 		)
 		(pin "CLK_P" output
-			(at 99.06 179.07 180)
+			(at 137.16 135.89 180)
 			(uuid "6dc63dd7-39a5-4ca0-93b7-96e1eaea1da9")
 			(effects
 				(font
@@ -6399,7 +6272,7 @@
 			)
 		)
 		(pin "STATUS0" output
-			(at 125.73 191.77 0)
+			(at 165.1 148.59 0)
 			(uuid "3c0eac3f-1bf7-41c8-a7a2-a85345c333e9")
 			(effects
 				(font
@@ -6409,7 +6282,7 @@
 			)
 		)
 		(pin "CLK1_P" output
-			(at 99.06 187.96 180)
+			(at 137.16 144.78 180)
 			(uuid "f614860d-a9df-4c79-8814-dde3f21d71c0")
 			(effects
 				(font
@@ -6419,7 +6292,7 @@
 			)
 		)
 		(pin "CLK1_N" output
-			(at 99.06 190.5 180)
+			(at 137.16 147.32 180)
 			(uuid "f7ed171f-8d9b-4608-a5be-b64a19209733")
 			(effects
 				(font

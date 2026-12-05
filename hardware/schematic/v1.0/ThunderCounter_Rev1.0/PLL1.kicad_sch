@@ -965,7 +965,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ThunderCounter:CAP 10uF 25V X5R 0603"
+		(symbol "ThunderCounter:CAP 10uF 10V X5R 0402"
 			(pin_numbers
 				(hide yes)
 			)
@@ -997,7 +997,7 @@
 					)
 				)
 			)
-			(property "Footprint" "ThunderCounter:GEN_C_0603"
+			(property "Footprint" "ThunderCounter:GEN_C_0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1008,7 +1008,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1019,7 +1019,7 @@
 					)
 				)
 			)
-			(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+			(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1041,7 +1041,7 @@
 					)
 				)
 			)
-			(property "VOLTAGE RATING" "25V"
+			(property "VOLTAGE RATING" "10V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1052,7 +1052,7 @@
 					)
 				)
 			)
-			(property "SUPPLIER 1" "Mouser"
+			(property "SUPPLIER 1" "DigiKey"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1063,7 +1063,7 @@
 					)
 				)
 			)
-			(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+			(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1085,7 +1085,7 @@
 					)
 				)
 			)
-			(property "MANUFACTURER" "Murata"
+			(property "MANUFACTURER" "Samsung Electro-Mechanics"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1096,7 +1096,7 @@
 					)
 				)
 			)
-			(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+			(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1107,7 +1107,7 @@
 					)
 				)
 			)
-			(symbol "CAP 10uF 25V X5R 0603_1_0"
+			(symbol "CAP 10uF 10V X5R 0402_1_0"
 				(polyline
 					(pts
 						(xy -2 0.5) (xy 2 0.5)
@@ -8488,7 +8488,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 185.42 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -8520,7 +8520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8531,7 +8531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8542,7 +8542,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8564,7 +8564,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8575,7 +8575,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8586,7 +8586,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8608,7 +8608,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8629,7 +8629,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9002,7 +9002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 119.38 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -9034,7 +9034,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9045,7 +9045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9056,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9078,7 +9078,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9089,7 +9089,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9100,7 +9100,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9122,7 +9122,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9143,7 +9143,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10258,7 +10258,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 123.19 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -10290,7 +10290,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10301,7 +10301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10312,7 +10312,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10335,7 +10335,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -10347,7 +10347,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -10359,7 +10359,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -10383,7 +10383,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -10395,7 +10395,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -11044,7 +11044,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 97.79 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -11076,7 +11076,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11087,7 +11087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11098,7 +11098,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11121,7 +11121,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -11133,7 +11133,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -11145,7 +11145,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -11169,7 +11169,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -11181,7 +11181,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -12498,7 +12498,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 152.4 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -12530,7 +12530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12541,7 +12541,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12552,7 +12552,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12574,7 +12574,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12585,7 +12585,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12596,7 +12596,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12618,7 +12618,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12639,7 +12639,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12677,7 +12677,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 74.93 29.21 0)
 		(unit 1)
 		(body_style 1)
@@ -12709,7 +12709,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12720,7 +12720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12731,7 +12731,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12753,7 +12753,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12764,7 +12764,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12775,7 +12775,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12797,7 +12797,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12818,7 +12818,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13193,7 +13193,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
+		(lib_id "ThunderCounter:CAP 10uF 10V X5R 0402")
 		(at 146.05 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -13225,7 +13225,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0603"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13236,7 +13236,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A106MP6NUN.do"
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13247,7 +13247,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13270,7 +13270,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "VOLTAGE RATING" "25V"
+		(property "VOLTAGE RATING" "10V"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13282,7 +13282,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER 1" "Mouser"
+		(property "SUPPLIER 1" "DigiKey"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13294,7 +13294,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+		(property "SUPPLIER PART NUMBER 1" "1276-CL05A106MP6NUN8TR-ND"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13318,7 +13318,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Murata"
+		(property "MANUFACTURER" "Samsung Electro-Mechanics"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13330,7 +13330,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+		(property "MANUFACTURER PART NUMBER" "CL05A106MP6NUN8"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
