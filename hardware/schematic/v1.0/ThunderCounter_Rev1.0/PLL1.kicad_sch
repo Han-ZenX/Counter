@@ -144,161 +144,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CLOCK_CORE:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "CLOCK_CORE:GND"
 			(power global)
 			(pin_numbers
@@ -404,540 +249,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CLOCK_CORE:HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 7.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER"
-				(at 0 -7.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "CLOCK_CORE:HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/50265.html"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-40℃~+105℃ 1 1kV 1x3P 2.54mm 2.5mm 3A 3P 3mm 6mm Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C52016391"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "hanxia"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "HX PH254-01-03-Z-L11.5 pcb pin header"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C52016391 HDR-TH_3P-P2.54-V-M-1 HX PH254-01-03-Z-L11.5 pcb pin header hanxia"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER_0_1"
-				(circle
-					(center 0 3.81)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -5.08) (xy 3.4011 -5.0702) (xy 3.4964 -5.0413) (xy 3.5842 -4.9944) (xy 3.6612 -4.9312)
-						(xy 3.7244 -4.8542) (xy 3.7713 -4.7664) (xy 3.8002 -4.6711) (xy 3.81 -4.572) (xy 3.8002 4.6711)
-						(xy 3.7713 4.7664) (xy 3.7244 4.8542) (xy 3.6612 4.9312) (xy 3.5842 4.9944) (xy 3.4964 5.0413)
-						(xy 3.4011 5.0702) (xy 3.302 5.08) (xy -0.8611 5.0702) (xy -0.9564 5.0413) (xy -1.0442 4.9944)
-						(xy -1.1212 4.9312) (xy -1.1844 4.8542) (xy -1.2313 4.7664) (xy -1.2602 4.6711) (xy -1.27 4.572)
-						(xy -1.2602 -4.6711) (xy -1.2313 -4.7664) (xy -1.1844 -4.8542) (xy -1.1212 -4.9312) (xy -1.0442 -4.9944)
-						(xy -0.9564 -5.0413) (xy -0.8611 -5.0702) (xy -0.762 -5.08) (xy 3.302 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -3.81 2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CLOCK_CORE:LED"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Light emitting diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CLOCK_CORE:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1067,6 +378,125 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ThunderCounter:+1V8_ACQ_BAR"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+1V8_ACQ"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name '+1V8_ACQ'"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+1V8_ACQ_BAR_0_0"
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "+1V8_ACQ"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ThunderCounter:+3V3_ACQ_BAR"
 			(power global)
 			(exclude_from_sim no)
@@ -1169,6 +599,125 @@
 					(length 0)
 					(hide yes)
 					(name "+2V5_ACQ"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ThunderCounter:+3V3_BAR"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name '+3V3'"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_BAR_0_0"
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1329,6 +878,236 @@
 				)
 			)
 			(symbol "CAP 100nF 16V X7R 0402_1_0"
+				(polyline
+					(pts
+						(xy -2 0.5) (xy 2 0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2 -0.5) (xy 2 -0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ThunderCounter:CAP 10uF 25V X5R 0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10uF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ThunderCounter:GEN_C_0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PACKAGE" "0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "VOLTAGE RATING" "25V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "HOUSE PART NUMBER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP 10uF 25V X5R 0603_1_0"
 				(polyline
 					(pts
 						(xy -2 0.5) (xy 2 0.5)
@@ -1627,6 +1406,236 @@
 				)
 				(pin passive line
 					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ThunderCounter:CAP 470nF 6.3V X5R 0201"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "470nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ThunderCounter:GEN_C_0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "0.47 µF ±10% 6.3V Ceramic Capacitor X5R 0201 (0603 Metric)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PACKAGE" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "VOLTAGE RATING" "6.3V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SUPPLIER PART NUMBER 1" "81-GRM33R60J474KE90D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "HOUSE PART NUMBER" "C-470nF-0201-002"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER PART NUMBER" "GRM033R60J474KE90D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP 470nF 6.3V X5R 0201_1_0"
+				(polyline
+					(pts
+						(xy -2 0.5) (xy 2 0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2 -0.5) (xy 2 -0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -0.5)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -2797,7 +2806,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 5.08 26.67 270)
 					(length 2.54)
 					(name "OUT2_N"
@@ -2815,7 +2824,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 2.54 26.67 270)
 					(length 2.54)
 					(name "OUT2_P"
@@ -2851,7 +2860,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -2.54 26.67 270)
 					(length 2.54)
 					(name "OUT3_N"
@@ -2869,7 +2878,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -5.08 26.67 270)
 					(length 2.54)
 					(name "OUT3_P"
@@ -3561,6 +3570,286 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "PLL2 / pin 36"
+		(exclude_from_sim no)
+		(at 182 146 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "0098d1ae-2b6a-4a1c-be17-2c44d6bbd4b9")
+	)
+	(text "XO / pin 33"
+		(exclude_from_sim no)
+		(at 72 18 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "1534b432-d040-4f35-81c5-5d903c848c6a")
+	)
+	(text "OUT3   100 MHz   /   AC differential"
+		(exclude_from_sim no)
+		(at 235 102 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "160dbe95-ce19-45fd-8fef-01d9ad1017a5")
+	)
+	(text "OUT0, OUT1   /   disable both drivers in configuration."
+		(exclude_from_sim no)
+		(at 18 87 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "22fb28f1-fbf2-4f4b-882e-4d242a6ccb95")
+	)
+	(text "PLL1 / pin 27"
+		(exclude_from_sim no)
+		(at 149 146 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "2712bd0c-8a01-4c87-aa38-fb348880cf2b")
+	)
+	(text "Bias and terminate at the receivers."
+		(exclude_from_sim no)
+		(at 235 129 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "279fffeb-3e9f-4a64-b190-1bfa69adf7e2")
+	)
+	(text "OUT2   316.5 MHz   /   AC differential"
+		(exclude_from_sim no)
+		(at 235 69 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "30a3e2ec-d20a-40a8-9f72-df5cdcbbc010")
+	)
+	(text "IN / pin 5"
+		(exclude_from_sim no)
+		(at 116 146 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a13e4e4-2140-4ec6-a55f-3236fd9249f7")
+	)
+	(text "DIG / pin 4"
+		(exclude_from_sim no)
+		(at 86 146 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "68b88582-dd44-4760-a93b-eb918a58ef82")
+	)
+	(text "Pin 40"
+		(exclude_from_sim no)
+		(at 218 97 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "81578d4a-7531-4f3b-99b3-c47d02320899")
+	)
+	(text "OUT3: VCO1 2500 MHz / 25"
+		(exclude_from_sim no)
+		(at 235 141 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "a41f226c-e51d-4f96-9018-c2dae3c5672d")
+	)
+	(text "Pin 37"
+		(exclude_from_sim no)
+		(at 218 73 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb4d5d93-32c7-4d88-b292-243885c5cb3a")
+	)
+	(text "OUT2: VCO2 5697 MHz / 3 / 6"
+		(exclude_from_sim no)
+		(at 235 136 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "be73a66e-9f57-47cd-b786-4792e4e1a55b")
+	)
+	(text "Pin 43"
+		(exclude_from_sim no)
+		(at 218 122 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "bec4e6bb-4960-4791-845c-fad68f1593a2")
+	)
+	(text "Pin 46"
+		(exclude_from_sim no)
+		(at 218 146 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3dee6fc-1f54-4649-b4ce-8db1890d6d55")
 	)
 	(junction
 		(at 39.37 22.86)
@@ -3569,22 +3858,10 @@
 		(uuid "002de876-d3b0-48a0-bb8f-cf6e2eef3ed2")
 	)
 	(junction
-		(at 25.4 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01195533-04b4-4554-b5d3-2a9f8c3ec2f4")
-	)
-	(junction
 		(at 125.73 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "027e2f83-9c18-49e2-af05-f71ee25087bf")
-	)
-	(junction
-		(at 152.4 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0531b8b6-d1dd-488c-bcd3-dc18c74d9af1")
 	)
 	(junction
 		(at 25.4 128.27)
@@ -3599,52 +3876,10 @@
 		(uuid "17174efe-cc74-43ab-94c4-291af530b2f4")
 	)
 	(junction
-		(at 119.38 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f6e2053-bdc3-44a8-ab83-68a6f24ed388")
-	)
-	(junction
 		(at 176.53 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "27876350-e15b-4364-8edf-113493c3a44b")
-	)
-	(junction
-		(at 219.71 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ffc8d97-8f6b-4d98-9e96-d2f45eff4354")
-	)
-	(junction
-		(at 219.71 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30ba0251-1924-464e-8806-8798acb31b0c")
-	)
-	(junction
-		(at 25.4 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3109a388-e5e6-4191-8431-427168ce4573")
-	)
-	(junction
-		(at 185.42 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3191765e-5880-4bd7-bd76-2cc1209f309a")
-	)
-	(junction
-		(at 87.63 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d32f03f-cfa8-474b-9153-73c7dfbd772d")
-	)
-	(junction
-		(at 39.37 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d4534d2-5b37-4787-ac92-974a03d7c740")
 	)
 	(junction
 		(at 101.6 96.52)
@@ -3665,18 +3900,6 @@
 		(uuid "4e66abbf-7370-41e1-ad81-cf52aa900ad8")
 	)
 	(junction
-		(at 107.95 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f80c14e-3626-4979-a28f-ebdd368cd6c8")
-	)
-	(junction
-		(at 219.71 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57a88284-a0e0-4324-93ca-7ce8abb669b3")
-	)
-	(junction
 		(at 25.4 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3689,48 +3912,6 @@
 		(uuid "63f939eb-65ed-4e03-be49-61f3efb68c66")
 	)
 	(junction
-		(at 219.71 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a958ce9-8426-40fb-a17d-bdb11ebd003e")
-	)
-	(junction
-		(at 74.93 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "855de817-bb2b-4e6c-bfd4-27fc94c7efe9")
-	)
-	(junction
-		(at 219.71 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e2b6010-5008-416d-9b79-aa4134139754")
-	)
-	(junction
-		(at 99.06 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9159a36f-c454-49c2-a12e-c1978aee4d65")
-	)
-	(junction
-		(at 39.37 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "974be55c-d4d8-4fbf-9290-9e0cb44584f3")
-	)
-	(junction
-		(at 78.74 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ea3d312-6e15-41b3-b0e5-948c8d25bbb5")
-	)
-	(junction
-		(at 25.4 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0a1eaef-c4f1-4ed6-a371-c4b83280816f")
-	)
-	(junction
 		(at 35.56 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3741,12 +3922,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b08045c7-e7b0-4dd3-82e8-22eb16422924")
-	)
-	(junction
-		(at 39.37 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb33cab0-9ffb-4f8b-a934-5ffd45e20ca2")
 	)
 	(junction
 		(at 25.4 151.13)
@@ -3767,34 +3942,10 @@
 		(uuid "c51bd7e2-69e9-4135-9d89-361f8895686e")
 	)
 	(junction
-		(at 219.71 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d31fa145-0cc1-4547-ae99-cce3ff2ed10d")
-	)
-	(junction
 		(at 176.53 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb5f7e9f-b6f3-4a0d-8333-54d2adfdf4e5")
-	)
-	(junction
-		(at 25.4 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb91d57a-0937-455d-8904-d364af35ac5d")
-	)
-	(junction
-		(at 88.9 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efede48b-2886-4524-bf62-049de2d1cf37")
-	)
-	(junction
-		(at 102.87 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f709ba29-dde0-4cab-a336-6d474ea158d7")
 	)
 	(no_connect
 		(at 152.4 64.77)
@@ -3803,6 +3954,14 @@
 	(no_connect
 		(at 135.89 120.65)
 		(uuid "199a136b-f081-4da0-83a3-79d8ccd89e1f")
+	)
+	(no_connect
+		(at 138.43 120.65)
+		(uuid "21c3c123-b125-4849-ae08-bf1b6a943334")
+	)
+	(no_connect
+		(at 111.76 106.68)
+		(uuid "280a5ebf-f2af-4d52-b448-583548452471")
 	)
 	(no_connect
 		(at 129.54 64.77)
@@ -3817,10 +3976,6 @@
 		(uuid "5e0d85c4-0927-4c5b-a995-e7ef21770dde")
 	)
 	(no_connect
-		(at 134.62 64.77)
-		(uuid "70a04e24-c0d6-4e10-a2be-d25c5749e76c")
-	)
-	(no_connect
 		(at 168.91 93.98)
 		(uuid "929567a5-e9d6-4662-af37-6de650f045c0")
 	)
@@ -3831,6 +3986,10 @@
 	(no_connect
 		(at 146.05 120.65)
 		(uuid "9d7f0ee0-34bf-4780-8db6-612ff120029e")
+	)
+	(no_connect
+		(at 140.97 120.65)
+		(uuid "acbab588-4209-46d3-b1c4-45eccc59b127")
 	)
 	(no_connect
 		(at 111.76 104.14)
@@ -3849,10 +4008,6 @@
 		(uuid "d7e8cd17-5b5f-45ff-b9aa-0f9ccbf8e825")
 	)
 	(no_connect
-		(at 137.16 64.77)
-		(uuid "e32b4e00-8e9e-41f0-80c4-b87b971a4550")
-	)
-	(no_connect
 		(at 130.81 120.65)
 		(uuid "e37a7327-70cd-4054-a418-1d925f4d1db9")
 	)
@@ -3866,16 +4021,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 106.68) (xy 27.94 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0123f6a6-e8b1-409c-ad3a-13e6cf8fa844")
-	)
-	(wire
-		(pts
 			(xy 176.53 125.73) (xy 189.23 125.73)
 		)
 		(stroke
@@ -3886,23 +4031,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 101.6) (xy 219.71 101.6)
+			(xy 154.94 64.77) (xy 154.94 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05ca125a-9dd0-46eb-89d9-bfbafcc4688b")
-	)
-	(wire
-		(pts
-			(xy 99.06 78.74) (xy 111.76 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0907c334-4257-4b7b-ad80-294730c97eab")
+		(uuid "05d842d4-705f-4144-b72e-e25c5ea60f1c")
 	)
 	(wire
 		(pts
@@ -3936,16 +4071,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 106.68) (xy 87.63 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cec18fc-c977-4e60-a56e-07648c2f2c51")
-	)
-	(wire
-		(pts
 			(xy 171.45 125.73) (xy 176.53 125.73)
 		)
 		(stroke
@@ -3953,16 +4078,6 @@
 			(type default)
 		)
 		(uuid "0ea21db6-fa06-489a-bcc5-fd3119992f32")
-	)
-	(wire
-		(pts
-			(xy 38.1 106.68) (xy 46.99 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f1bfc94-1cb4-4910-800b-b6d86564f8f2")
 	)
 	(wire
 		(pts
@@ -4016,16 +4131,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 81.28) (xy 111.76 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14c5d240-a0b2-43e0-8e59-724546329f66")
-	)
-	(wire
-		(pts
 			(xy 99.06 96.52) (xy 101.6 96.52)
 		)
 		(stroke
@@ -4036,23 +4141,23 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 62.23) (xy 27.94 62.23)
+			(xy 111.76 86.36) (xy 106.68 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "179372c8-b5fb-4b51-a983-1e017fb7bc35")
+		(uuid "1ff7617e-6c13-451b-8616-217d96331133")
 	)
 	(wire
 		(pts
-			(xy 217.17 151.13) (xy 219.71 151.13)
+			(xy 167.64 101.6) (xy 172.72 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "18ff991c-f4a5-49dc-a2b7-f180c88ff951")
+		(uuid "223fcc8a-7d99-483c-bcaf-df25c644e269")
 	)
 	(wire
 		(pts
@@ -4086,26 +4191,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 99.06 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "271dc07b-9a69-4b18-9cd1-261ca02b9861")
-	)
-	(wire
-		(pts
-			(xy 217.17 127) (xy 219.71 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "285aefb7-1e89-405f-8b08-2c29dcfde6fd")
-	)
-	(wire
-		(pts
 			(xy 171.45 104.14) (xy 184.15 104.14)
 		)
 		(stroke
@@ -4113,16 +4198,6 @@
 			(type default)
 		)
 		(uuid "2b966eee-c7f4-46ee-bfca-981b0d66fced")
-	)
-	(wire
-		(pts
-			(xy 86.36 151.13) (xy 88.9 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ca2466f-4ef8-40a5-afce-121eae38dfb2")
 	)
 	(wire
 		(pts
@@ -4136,26 +4211,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 76.2) (xy 107.95 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2de266bf-43c3-46e2-a925-514a289b1989")
-	)
-	(wire
-		(pts
-			(xy 167.64 33.02) (xy 167.64 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e20076e-64d0-4e8d-9c51-b5ed783c4a47")
-	)
-	(wire
-		(pts
 			(xy 125.73 120.65) (xy 125.73 125.73)
 		)
 		(stroke
@@ -4166,13 +4221,13 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 83.82) (xy 25.4 83.82)
+			(xy 167.64 86.36) (xy 172.72 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3165b58f-f531-40f7-9382-508182eca612")
+		(uuid "30cc27be-d79e-4513-bcd2-c11730c24881")
 	)
 	(wire
 		(pts
@@ -4196,6 +4251,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 83.82) (xy 266.7 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39fb1da8-ec64-4cb8-a28d-f7877cacff48")
+	)
+	(wire
+		(pts
 			(xy 25.4 186.69) (xy 20.32 186.69)
 		)
 		(stroke
@@ -4206,26 +4271,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 43.18) (xy 46.99 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3da30fda-dacc-403b-9193-c7800e38fab9")
-	)
-	(wire
-		(pts
-			(xy 102.87 54.61) (xy 102.87 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e9752a9-5823-4eca-aa12-6c4f38401e0d")
-	)
-	(wire
-		(pts
 			(xy 182.88 22.86) (xy 185.42 22.86)
 		)
 		(stroke
@@ -4233,16 +4278,6 @@
 			(type default)
 		)
 		(uuid "3f64ebd2-0695-44c6-976b-40f6c14ebded")
-	)
-	(wire
-		(pts
-			(xy 87.63 106.68) (xy 111.76 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44a4a5a5-eec8-46d7-a003-99e2cbbed6a0")
 	)
 	(wire
 		(pts
@@ -4266,13 +4301,13 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 62.23) (xy 25.4 62.23)
+			(xy 144.78 64.77) (xy 144.78 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51abb451-ec6f-4715-92de-24e0f80c3dbc")
+		(uuid "50904edc-538b-4850-81bb-ec53a341d8c3")
 	)
 	(wire
 		(pts
@@ -4296,23 +4331,33 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 22.86) (xy 74.93 22.86)
+			(xy 132.08 64.77) (xy 132.08 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c08b4e1-d10f-4e9c-9e0d-4f3bdd625462")
+		(uuid "580b5e16-d8f9-4839-99d1-e42337191da1")
 	)
 	(wire
 		(pts
-			(xy 116.84 151.13) (xy 119.38 151.13)
+			(xy 167.64 99.06) (xy 172.72 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5e9dbcf2-dcaa-4576-b560-a2efb00ab2be")
+		(uuid "58bccaf7-3a58-4ac4-ad1f-0412f0be8e40")
+	)
+	(wire
+		(pts
+			(xy 236.22 116.84) (xy 246.38 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d96e180-7d9b-42b2-af06-03232674d59f")
 	)
 	(wire
 		(pts
@@ -4323,26 +4368,6 @@
 			(type default)
 		)
 		(uuid "5f9b6e09-aa1d-4069-9cde-39fd2b770631")
-	)
-	(wire
-		(pts
-			(xy 38.1 43.18) (xy 39.37 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "615413a0-2298-45b8-83e3-3271ed7eb3d2")
-	)
-	(wire
-		(pts
-			(xy 140.97 120.65) (xy 140.97 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "625e7d0d-31ea-40c0-8907-e97af8817439")
 	)
 	(wire
 		(pts
@@ -4366,6 +4391,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 96.52) (xy 172.72 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67eb1c86-b1a5-4bfc-aeb7-38252b2a6681")
+	)
+	(wire
+		(pts
 			(xy 167.64 106.68) (xy 176.53 106.68)
 		)
 		(stroke
@@ -4376,6 +4411,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 64.77) (xy 147.32 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d0bcae9-a4e8-4f9b-8885-a5743549405c")
+	)
+	(wire
+		(pts
 			(xy 148.59 22.86) (xy 146.05 22.86)
 		)
 		(stroke
@@ -4383,6 +4428,16 @@
 			(type default)
 		)
 		(uuid "6f430187-3d8e-4855-9a54-3504c01da6d2")
+	)
+	(wire
+		(pts
+			(xy 256.54 76.2) (xy 266.7 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7129855d-0d8b-4363-8574-221b2eb151ad")
 	)
 	(wire
 		(pts
@@ -4406,16 +4461,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 57.15) (xy 102.87 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c54f7a9-9473-4e14-a354-cb943d54815a")
-	)
-	(wire
-		(pts
 			(xy 119.38 151.13) (xy 121.92 151.13)
 		)
 		(stroke
@@ -4436,43 +4481,13 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 59.69) (xy 107.95 57.15)
+			(xy 167.64 78.74) (xy 172.72 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83387471-0baf-4e6b-8eb6-20b93098859a")
-	)
-	(wire
-		(pts
-			(xy 219.71 27.94) (xy 222.25 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83cd7631-0f04-4848-95c3-f555708e3485")
-	)
-	(wire
-		(pts
-			(xy 99.06 57.15) (xy 99.06 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84760692-0bf8-4c25-9544-05e2c88b05a9")
-	)
-	(wire
-		(pts
-			(xy 217.17 53.34) (xy 219.71 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86df644d-473b-4808-a39b-7ceb5558b7aa")
+		(uuid "83a7f749-9e24-4a33-b37a-52f53b24558d")
 	)
 	(wire
 		(pts
@@ -4506,16 +4521,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 57.15) (xy 99.06 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "887f1a81-7c9b-4f26-8720-848a62fd91cc")
-	)
-	(wire
-		(pts
 			(xy 167.64 91.44) (xy 182.88 91.44)
 		)
 		(stroke
@@ -4526,23 +4531,13 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 67.31) (xy 107.95 68.58)
+			(xy 139.7 64.77) (xy 139.7 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8e122a57-5b03-4d43-94b3-768c0c85db43")
-	)
-	(wire
-		(pts
-			(xy 39.37 83.82) (xy 46.99 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "966d3093-ffef-42b5-83fb-aeaf3da5c433")
+		(uuid "8bf03ce9-c421-4303-a1c7-cae841d35b68")
 	)
 	(wire
 		(pts
@@ -4556,13 +4551,13 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 62.23) (xy 46.99 62.23)
+			(xy 236.22 109.22) (xy 246.38 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9cb5c33b-3751-420d-b947-1931dd376d5d")
+		(uuid "9a74f067-161a-493c-a3d6-cc595650498f")
 	)
 	(wire
 		(pts
@@ -4576,6 +4571,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 88.9) (xy 106.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2571015-09ee-4adc-bd2d-d9b1ddafe561")
+	)
+	(wire
+		(pts
 			(xy 25.4 176.53) (xy 20.32 176.53)
 		)
 		(stroke
@@ -4583,6 +4588,16 @@
 			(type default)
 		)
 		(uuid "a4625596-97bb-4b7d-a309-bc1e68865ff2")
+	)
+	(wire
+		(pts
+			(xy 236.22 76.2) (xy 246.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5aac015-fba4-4a03-96b7-041481e2491d")
 	)
 	(wire
 		(pts
@@ -4603,16 +4618,6 @@
 			(type default)
 		)
 		(uuid "a6c1359c-11dd-4307-98f6-895c3bce9163")
-	)
-	(wire
-		(pts
-			(xy 217.17 27.94) (xy 219.71 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aababd4c-6045-4266-aadd-a1e2f15630e8")
 	)
 	(wire
 		(pts
@@ -4646,47 +4651,17 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 43.18) (xy 25.4 43.18)
+			(xy 167.64 83.82) (xy 172.72 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b03f0719-2a79-4484-9374-842ea0c2d41a")
+		(uuid "af1c3508-26c0-4c47-80a2-b8718f1aa8a7")
 	)
 	(wire
 		(pts
-			(xy 167.64 22.86) (xy 167.64 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7fc1ffe-0cfc-466b-98c6-12901244468e")
-	)
-	(wire
-		(pts
-			(xy 78.74 97.79) (xy 78.74 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb166e3f-1e4a-4d8f-a614-63117eea8c0a")
-	)
-	(wire
-		(pts
-			(xy 20.32 106.68) (xy 25.4 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb877c96-8513-46c5-a071-27599a39a7d8")
-	)
-	(wire
-		(pts
-			(xy 95.25 81.28) (xy 107.95 81.28)
+			(xy 99.06 81.28) (xy 111.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4696,23 +4671,13 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 105.41) (xy 87.63 106.68)
+			(xy 256.54 116.84) (xy 266.7 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1b78f8f-e9fa-4767-8023-ada69a88a78c")
-	)
-	(wire
-		(pts
-			(xy 149.86 151.13) (xy 152.4 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2e6ff0e-6267-4cfd-b5b8-ec0495721653")
+		(uuid "c054a9e1-32a7-45b0-a6b9-f4c804831e84")
 	)
 	(wire
 		(pts
@@ -4746,23 +4711,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 77.47) (xy 219.71 77.47)
+			(xy 134.62 64.77) (xy 134.62 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cd90eb5a-c077-4d5f-a85c-821790c2475d")
-	)
-	(wire
-		(pts
-			(xy 99.06 67.31) (xy 99.06 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfa6518f-296d-414f-805b-950c0b6ba8e2")
+		(uuid "ce6bccb2-db8a-4974-b10e-c72b51bb5fc2")
 	)
 	(wire
 		(pts
@@ -4776,17 +4731,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 97.79) (xy 87.63 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0ca3cb2-fe20-4973-b419-07cae6828990")
-	)
-	(wire
-		(pts
-			(xy 95.25 78.74) (xy 99.06 78.74)
+			(xy 99.06 78.74) (xy 111.76 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4806,16 +4751,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 151.13) (xy 185.42 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5c72ebf-cb45-48b9-9511-7dcf8ebd35bf")
-	)
-	(wire
-		(pts
 			(xy 35.56 181.61) (xy 35.56 176.53)
 		)
 		(stroke
@@ -4823,6 +4758,16 @@
 			(type default)
 		)
 		(uuid "d5c77feb-e7e0-423d-8992-888f78c88844")
+	)
+	(wire
+		(pts
+			(xy 106.68 83.82) (xy 111.76 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d850a895-d811-41c7-b9ea-07645682c07b")
 	)
 	(wire
 		(pts
@@ -4846,16 +4791,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 83.82) (xy 27.94 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de401c02-d273-4c0a-8368-255883f302f0")
-	)
-	(wire
-		(pts
 			(xy 219.71 77.47) (xy 222.25 77.47)
 		)
 		(stroke
@@ -4863,6 +4798,16 @@
 			(type default)
 		)
 		(uuid "df1f425d-3ced-487d-b809-ea396f8294f9")
+	)
+	(wire
+		(pts
+			(xy 256.54 109.22) (xy 266.7 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df5e97b5-24ae-4d5f-a399-0375890b40b6")
 	)
 	(wire
 		(pts
@@ -4886,23 +4831,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 120.65) (xy 138.43 121.92)
+			(xy 167.64 22.86) (xy 167.64 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2e70dfc-5ea9-4b9b-b132-8e657daf6f32")
-	)
-	(wire
-		(pts
-			(xy 219.71 53.34) (xy 222.25 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3897b03-db46-4e6a-93c0-bfc6fa8ef2d5")
+		(uuid "e3bc5691-8c94-4282-92bc-a354eec1c9e4")
 	)
 	(wire
 		(pts
@@ -4916,7 +4851,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 99.06) (xy 101.6 99.06)
+			(xy 101.6 99.06) (xy 111.76 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4936,6 +4871,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 64.77) (xy 137.16 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e79f8d05-1a89-4c85-be26-2e5e468f4135")
+	)
+	(wire
+		(pts
 			(xy 167.64 93.98) (xy 168.91 93.98)
 		)
 		(stroke
@@ -4946,13 +4891,13 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 43.18) (xy 27.94 43.18)
+			(xy 142.24 64.77) (xy 142.24 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea7b9a82-6258-4cff-b325-3f7c6fa2eb72")
+		(uuid "e9ca49f5-8536-4a73-8091-f55b20ca23c5")
 	)
 	(wire
 		(pts
@@ -4963,6 +4908,16 @@
 			(type default)
 		)
 		(uuid "ebd62ab4-b7a8-40e4-bb82-3f57cf18956a")
+	)
+	(wire
+		(pts
+			(xy 236.22 83.82) (xy 246.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0b3632f-4008-4b30-b4e6-0a6b8c55de3e")
 	)
 	(wire
 		(pts
@@ -5016,16 +4971,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 83.82) (xy 39.37 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa7fd995-4e73-4b35-a069-31c9d5b89392")
-	)
-	(wire
-		(pts
 			(xy 20.32 151.13) (xy 25.4 151.13)
 		)
 		(stroke
@@ -5036,13 +4981,123 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 62.23) (xy 39.37 62.23)
+			(xy 167.64 81.28) (xy 172.72 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fbe7285f-573c-452e-8ccf-722b3224fd90")
+		(uuid "fd354226-f81b-44e0-bd80-b9378d5616aa")
+	)
+	(label "LMK_OUT2_VDD"
+		(at 222.25 77.47 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "074d0230-099a-4b5e-8679-56baec1d5867")
+	)
+	(label "LMK_OUT2_VDD"
+		(at 154.94 59.69 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ecdfb89-4c49-4e64-8e00-21c38a4c4cd5")
+	)
+	(label "CAP_DIG"
+		(at 106.68 83.82 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0f5a3c71-3633-4fa7-b747-c9ea7661caff")
+	)
+	(label "LMK_CORE"
+		(at 172.72 101.6 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "10808bb7-8828-40b4-8501-58f5ce531937")
+	)
+	(label "LMK_OUT3_VDD"
+		(at 46.99 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "277629ff-cb3a-459a-811d-f232a3ed160e")
+	)
+	(label "LMK_OUT3_VDD"
+		(at 222.25 127 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "283371a7-6d9f-4451-baf1-4ec2f0bdc204")
+	)
+	(label "CAP_PLL1"
+		(at 125.73 22.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f96d23f-4ed4-4183-8d77-7fda488b0956")
+	)
+	(label "O3_N"
+		(at 236.22 116.84 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "42a5f7c4-cb36-4d8e-a023-e10c0ea3a577")
+	)
+	(label "CAP_PLL1"
+		(at 172.72 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "58458adb-e3a9-478d-8988-64dc43eda9e8")
+	)
+	(label "O3_P"
+		(at 236.22 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "590748f0-9bfd-4715-a7cd-b64b8a8c4977")
+	)
+	(label "LMK_CORE"
+		(at 154.94 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b767fad-9123-4ab2-a368-9346e6be61d4")
 	)
 	(label "INTREF"
 		(at 175.26 91.44 0)
@@ -5054,6 +5109,176 @@
 		)
 		(uuid "67151f0a-9916-4a1b-8d16-a565624bd97c")
 	)
+	(label "O2_N"
+		(at 236.22 83.82 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "729a6193-a31a-41a1-87dd-a1c33ee63be4")
+	)
+	(label "O2_P"
+		(at 236.22 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d3dd9df-d75d-4d3d-8833-921e8f015cd2")
+	)
+	(label "CAP_PLL2"
+		(at 148.59 22.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fdebc45-ea57-4370-938b-78c43c9358b7")
+	)
+	(label "LF2"
+		(at 172.72 83.82 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7feb9f21-8905-45e1-9655-1cddeaa274fb")
+	)
+	(label "LF1"
+		(at 172.72 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "82234276-ec56-42f5-b06f-85f839293106")
+	)
+	(label "LMK_CORE"
+		(at 77.47 22.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "965e2a1d-2c7b-47c5-93db-51e01b1f2924")
+	)
+	(label "LMK_OUT3_VDD"
+		(at 139.7 59.69 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ebc3ac6-247d-44a9-a357-8c7c69e9e4b1")
+	)
+	(label "LMK_OUT3_VDD"
+		(at 222.25 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f4e761b-7612-457f-b215-793153b39f38")
+	)
+	(label "O2_N"
+		(at 144.78 59.69 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a23f8a78-8cb4-442d-92b5-66bc8ebd78de")
+	)
+	(label "CAP_DIG"
+		(at 100.33 22.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a602af10-5dd6-4e65-911c-8087cd010b1a")
+	)
+	(label "LMK_OUT3_VDD"
+		(at 132.08 59.69 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a630d892-8c96-4dfc-8379-a082bdc30aeb")
+	)
+	(label "LMK_CORE"
+		(at 106.68 88.9 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa8a35c1-6e9a-49ce-a108-26a7026a4e04")
+	)
+	(label "LMK_CORE"
+		(at 172.72 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "aadb07bc-cf37-4328-b549-46bafc9927a3")
+	)
+	(label "LMK_CORE"
+		(at 121.92 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac237c66-5671-454d-9bae-3a2b6aeb0841")
+	)
+	(label "LMK_CORE"
+		(at 46.99 22.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad9fdecf-94e1-4e83-8fc3-3c770102f69c")
+	)
+	(label "LMK_OUT2_VDD"
+		(at 46.99 128.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae23cd1f-b0a2-4d81-81ca-04af5f4856ba")
+	)
+	(label "LMK_OUT2_VDD"
+		(at 222.25 101.6 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b080baed-9a5e-42dc-a8d8-f83e5f2ba6d0")
+	)
 	(label "INTREF"
 		(at 76.2 176.53 0)
 		(effects
@@ -5064,1215 +5289,115 @@
 		)
 		(uuid "bb8e01c6-f3be-4bea-9fbc-2675d922566c")
 	)
-	(label "SYNCN"
-		(at 99.06 106.68 0)
+	(label "O3_P"
+		(at 134.62 59.69 90)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
-		(uuid "c3788516-8fd2-4f51-bd0b-b70cb7e4c8cf")
+		(uuid "cdf6122e-fbed-48e1-8a04-3409cb25ccf3")
 	)
-	(global_label "LF2"
-		(shape input)
-		(at 167.64 83.82 0)
-		(fields_autoplaced yes)
+	(label "O3_N"
+		(at 137.16 59.69 90)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "003f2c72-56ac-4ffa-abe2-3041a45bccee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.9514 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "cf1d842a-4638-4148-8434-17e0a66a490b")
 	)
-	(global_label "VDD_IN"
-		(shape output)
-		(at 121.92 151.13 0)
-		(fields_autoplaced yes)
+	(label "LMK_CORE"
+		(at 106.68 86.36 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "0372c996-e090-4be8-965a-a6021d63b3c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.4367 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "d6fb843a-7716-45a9-a4d8-99e49f3ff308")
 	)
-	(global_label "VDDO2_3"
-		(shape input)
-		(at 217.17 151.13 180)
-		(fields_autoplaced yes)
+	(label "CAP_PLL2"
+		(at 172.72 81.28 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "09677cb9-8898-414c-a0df-6a8995e1900d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e0c82297-b174-44e6-873a-a7a9cb537bba")
 	)
-	(global_label "VDDO_1"
-		(shape input)
-		(at 140.97 121.92 270)
-		(fields_autoplaced yes)
+	(label "LMK_CORE"
+		(at 172.72 78.74 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "0a54925d-fa1d-47b3-816d-562391206fdf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 132.0414 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e4659ed8-f803-47cc-9525-683e791a6aed")
 	)
-	(global_label "CAP_DIG"
-		(shape output)
-		(at 100.33 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0ad8928f-1fc6-4581-9a18-d030d4f8e57d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.0562 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_PLL2"
-		(shape output)
-		(at 187.96 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0d7a747c-7134-461b-9bee-455ec8b6300b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.0771 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDPLL1"
-		(shape input)
-		(at 149.86 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1398d2da-7269-4145-b684-c8c18994edc3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.7105 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LF2"
-		(shape output)
-		(at 185.42 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "16a616dd-0c26-4780-91ab-256b34434feb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.7314 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_DIG"
-		(shape input)
-		(at 111.76 86.36 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f41d8ce-84f5-423b-bb3d-3936c10201bc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.0338 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDDIG"
-		(shape input)
-		(at 86.36 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22d00224-f2e3-40e8-b700-85ee5e18f06d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.6014 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDD_XO"
-		(shape input)
-		(at 167.64 86.36 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "25dbad78-700d-4b63-b783-177accfd0872")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.7614 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_0"
-		(shape input)
-		(at 138.43 121.92 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "338abee4-9e3e-4b64-8585-7990b48b6519")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 132.0414 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDO_0"
-		(shape output)
-		(at 222.25 27.94 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36ed949e-3f89-4c5e-a8e0-6af4c09464cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_2"
-		(shape input)
-		(at 147.32 64.77 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3a6bc511-34af-43cd-9fbd-cca348fa10ca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.32 54.6486 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDPLL2"
-		(shape output)
-		(at 46.99 83.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3f12456c-12a9-46bb-91b0-fadadabf124f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.1395 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDXO"
-		(shape input)
-		(at 72.39 22.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "40c979c0-f23d-439d-a653-cdfdb3d9a7c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.2362 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDO_3"
-		(shape output)
-		(at 222.25 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "40d88fe3-b08c-4847-a5e3-50f5372f4f99")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_3"
-		(shape output)
-		(at 222.25 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a29b1a6-ded7-460d-a31f-60e7ac9d5059")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_2"
-		(shape input)
-		(at 154.94 64.77 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4e5dd1b1-cc3e-40d0-b01c-d5d5ff730074")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.94 54.6486 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAP_PLL1"
-		(shape output)
-		(at 125.73 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5d448560-ccec-4fb2-85fd-7b8e607c070c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.8471 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_PLL1"
-		(shape output)
-		(at 154.94 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5f71a599-7f62-47a4-bd84-c346d7e4414d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.0571 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAP_PLL2"
-		(shape output)
-		(at 148.59 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "61b9d482-4c88-45f8-8e4b-3813119c83c1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.7071 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDIN"
-		(shape output)
-		(at 46.99 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c486522-4706-4da2-a002-5a3f8c19dea3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.5391 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_IN"
-		(shape input)
-		(at 111.76 88.9 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6dd05bd6-9303-4c00-bdbf-087d1a9ab93f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2433 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDO2_3"
-		(shape input)
-		(at 217.17 77.47 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "707f0ad0-3167-430f-b435-68cc847028af")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CAP_DIG"
-		(shape input)
-		(at 111.76 83.82 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "78cbdbf7-b33a-49dd-89ba-3a34eed10c77")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.0338 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LF1"
-		(shape output)
+	(label "LF1"
 		(at 170.18 22.86 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "7cbb135c-eaaf-4545-a52d-160c9b9955ab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.4914 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "e60a718d-44c1-4138-ac13-1c18431b4546")
 	)
-	(global_label "VDDO_3"
-		(shape input)
-		(at 139.7 64.77 90)
-		(fields_autoplaced yes)
+	(label "LMK_OUT2_VDD"
+		(at 147.32 59.69 90)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "8544f0bc-d5b8-4cf1-97df-e16a81f807ec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 54.6486 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "eef988ea-75e6-4cb8-9597-de716ab28b88")
 	)
-	(global_label "CAP_PLL1"
-		(shape input)
-		(at 167.64 99.06 0)
-		(fields_autoplaced yes)
+	(label "O2_P"
+		(at 142.24 59.69 90)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "90297eec-4de5-4061-be41-4387c9284138")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7571 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "f1c76ebe-8191-4bae-ae93-4027f767aab9")
 	)
-	(global_label "CAP_PLL2"
-		(shape input)
-		(at 167.64 81.28 0)
-		(fields_autoplaced yes)
+	(label "LF2"
+		(at 185.42 22.86 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "9055b1de-c9fd-4cb9-bc3a-f45459b4e4d3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7571 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "f3a15f3c-c20b-4769-bf65-8217b57d9156")
 	)
-	(global_label "VDDO_2"
-		(shape output)
-		(at 222.25 101.6 0)
-		(fields_autoplaced yes)
+	(label "LMK_CORE"
+		(at 187.96 151.13 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "92b13184-b088-4b5f-9487-f1cf5c05e2e5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "f68aa178-3ab2-46e1-896e-b03a18ca7e7f")
 	)
-	(global_label "VDDPLL2"
-		(shape input)
-		(at 182.88 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bd70c2a3-0b29-4b9a-96d4-5e03c33d1d7e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.7305 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDIN"
-		(shape input)
-		(at 116.84 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c4689d3b-3ebb-4c0e-b1e5-eac7d2ab46ee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.2909 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDO_1"
-		(shape output)
-		(at 222.25 53.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c9329c47-0e76-4b40-bfa8-59d6ce3e1ba5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO2_3"
-		(shape output)
-		(at 46.99 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cda45bfd-2ba7-40b4-b530-5d07d099c853")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3209 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LF1"
-		(shape input)
-		(at 167.64 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ce2c7844-6961-4e1c-9251-2ad2b6b949fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.9514 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_3"
-		(shape input)
-		(at 132.08 64.77 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d2ff4a16-7861-44ef-b09d-651cb665140a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 54.6486 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO0_1"
-		(shape input)
-		(at 217.17 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "da869adb-b46e-4089-b762-39a3e59839b3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDO2_3"
-		(shape input)
-		(at 217.17 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "db61050e-b8e2-4923-b02d-24d8cf770b4a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDDIG"
-		(shape output)
-		(at 46.99 106.68 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dedbae89-5cb0-42ad-bdfc-df41cbd57af3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.7486 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_XO"
-		(shape output)
-		(at 77.47 22.86 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e24e8651-4cd4-40ed-a58c-3a415016ebf8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.5914 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDXO"
-		(shape output)
-		(at 46.99 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2797b16-9f6c-4d9e-a5b0-b77fae9b9c9b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.1438 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO_2"
-		(shape output)
-		(at 222.25 77.47 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2db1c51-2d3c-432a-b68d-e6a0a2187983")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.3714 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO2_3"
-		(shape input)
-		(at 217.17 127 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e41b175f-bb85-48b2-b116-c0551af8198b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDD_PLL1"
-		(shape input)
-		(at 167.64 101.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e771c16f-4016-4e07-8659-0e296cfc6a5a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7571 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO0_1"
-		(shape output)
-		(at 46.99 128.27 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ebf4b453-8c0b-4f39-b324-a40eb5f70744")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3209 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_DIG"
-		(shape output)
+	(label "LMK_CORE"
 		(at 91.44 151.13 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "ef203cb7-56d3-4e89-b5c2-0c766bb170c5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.1662 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDD_PLL2"
-		(shape input)
-		(at 167.64 78.74 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f353a283-2dbc-4283-85e4-1549eb87e39d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7571 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VDDO0_1"
-		(shape input)
-		(at 217.17 27.94 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f6efaf2e-7f4d-401c-b78a-6ad368e55a05")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.8391 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDDPLL1"
-		(shape output)
-		(at 46.99 62.23 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "febbc795-77b7-4245-ab37-38723978b67d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.1395 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "f82a9535-829b-46b8-af0a-bde15e70138f")
 	)
 	(hierarchical_label "PLL_RSTn"
 		(shape input)
@@ -6284,6 +5409,17 @@
 			(justify left)
 		)
 		(uuid "1406d7c3-b945-4738-833d-d84b70d33b70")
+	)
+	(hierarchical_label "CLK1_P"
+		(shape output)
+		(at 266.7 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22db4f98-b4a7-4463-8a17-4da3cbc569a0")
 	)
 	(hierarchical_label "PLL_SCL"
 		(shape output)
@@ -6298,7 +5434,7 @@
 	)
 	(hierarchical_label "CLK_P"
 		(shape output)
-		(at 142.24 64.77 90)
+		(at 266.7 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6309,7 +5445,7 @@
 	)
 	(hierarchical_label "STATUS1"
 		(shape output)
-		(at 95.25 81.28 180)
+		(at 99.06 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6318,9 +5454,20 @@
 		)
 		(uuid "816a4a68-32f8-41ec-9f07-ff5ee59c62ab")
 	)
+	(hierarchical_label "CLK1_N"
+		(shape output)
+		(at 266.7 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96ae9e70-a549-4d92-ae4b-5065e499382d")
+	)
 	(hierarchical_label "CLK_N"
 		(shape output)
-		(at 144.78 64.77 90)
+		(at 266.7 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6353,7 +5500,7 @@
 	)
 	(hierarchical_label "STATUS0"
 		(shape output)
-		(at 95.25 78.74 180)
+		(at 99.06 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6361,131 +5508,6 @@
 			(justify right)
 		)
 		(uuid "e517995a-35ca-457a-b0f5-2e74dc70130e")
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:R")
-		(at 87.63 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "003694e0-73fe-4cb9-80ac-08ef8edaa8f9")
-		(property "Reference" "R15"
-			(at 83.82 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 82.55 103.632 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:R_0603_1608Metric"
-			(at 85.852 101.6 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25804.pdf"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10K ohm; +/-1%; 100mW; 0603"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF1002T5E"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C25804.html"
-			(at 87.63 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4c912f0f-9b59-45dc-8f95-37eb68f960f0")
-		)
-		(pin "1"
-			(uuid "f805eccf-8e40-4e7a-93e1-ac033690f471")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "ThunderCounter:OSC 10MHz ECS-TXO-3225MV")
@@ -6661,222 +5683,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "Y3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 25.4 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "047c37a1-ff6a-4a00-a840-7c69476d1324")
-		(property "Reference" "#PWR0568"
-			(at 25.4 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.4 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 25.4 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4fc74142-33a1-47bb-85e9-47742cb2b44c")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0568")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:LED")
-		(at 99.06 63.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "092d70c4-531b-4220-99cc-e3a590532057")
-		(property "Reference" "D6"
-			(at 101.6 60.6424 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LED"
-			(at 101.6 63.1824 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:LED_0603_1608Metric"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2289.pdf"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Yellow green LED; Vf 2.0-2.2V; 20mA; 0603"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2289"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "KT-0603YG"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2289.html"
-			(at 99.06 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d3cf122-a77f-460d-8b8c-9d6e2286c7b6")
-		)
-		(pin "2"
-			(uuid "c07a7830-c061-4311-b91e-36548db9fa47")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -7141,8 +5947,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 219.71 63.5 0)
+		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(at 251.46 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7150,110 +5956,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10ed990c-8bd0-4663-929e-9450b7cdd35d")
-		(property "Reference" "#PWR0623"
-			(at 219.71 69.85 0)
-			(hide yes)
+		(uuid "1c74b29b-7620-46fd-81ba-41349947a06b")
+		(property "Reference" "C205"
+			(at 250.19 107.696 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 219.71 68.58 0)
-			(hide yes)
+		(property "Value" "100nF"
+			(at 258.318 107.696 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16b0ab2e-f263-4040-85d4-42a24858088b")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0623")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
-		(at 39.37 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1670f374-4006-4025-ae1c-80ec37d15cba")
-		(property "Reference" "C24"
-			(at 41.624 67.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "10uF"
-			(at 41.624 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
+				(justify left)
 			)
 		)
 		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 39.37 67.31 0)
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7264,7 +5991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 67.31 0)
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7274,8 +6001,8 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 39.37 67.31 0)
+		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,7 +6013,7 @@
 			)
 		)
 		(property "PACKAGE" "0402"
-			(at 37.116 61.722 0)
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7294,23 +6021,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "25V"
-			(at 37.116 61.722 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(property "SUPPLIER 1" "Mouser"
-			(at 37.116 61.722 0)
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7318,11 +6032,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
-			(at 37.116 61.722 0)
+		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,23 +6043,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 37.116 61.722 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 37.116 61.722 0)
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7354,11 +6054,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
-			(at 37.116 61.722 0)
+		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7366,11 +6065,32 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+			(at 251.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "ALTIUM_VALUE" ""
-			(at 39.37 67.31 0)
+			(at 251.46 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE RATING" "16V"
+			(at 251.46 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7380,132 +6100,7 @@
 			)
 		)
 		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 39.37 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a218fd4-c136-4af4-bf17-f3609ba53833")
-		)
-		(pin "2"
-			(uuid "9a744dcc-5024-4f63-89d6-b73e4ec174d7")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:R")
-		(at 107.95 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1990b8d5-b98c-4f5f-8f4e-099c485b5c0d")
-		(property "Reference" "R18"
-			(at 107.442 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0"
-			(at 110.998 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:R_0402_1005Metric"
-			(at 107.95 100.838 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17168.pdf"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm; +/-1%; 62.5mW; 0402"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17168"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0402WGF0000TCE"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C17168.html"
-			(at 107.95 99.06 0)
+			(at 251.46 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,15 +6111,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "fc903bce-82b5-47e6-b2a7-27875a2dfdd1")
+			(uuid "244e2f60-7997-48a5-8272-e414892083eb")
 		)
 		(pin "1"
-			(uuid "72ce8dd6-6b06-4898-a532-81448829d1ac")
+			(uuid "0ffbc932-042a-4612-86ed-a34fcf3daf4b")
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "R18")
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -7774,431 +6369,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 39.37 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "21729174-a3cc-441b-a731-4f79c06ee276")
-		(property "Reference" "#PWR0598"
-			(at 39.37 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 39.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a62784a-ff55-43ec-ba0b-40a105b50622")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0598")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:FERRITE BEAD 120 OHM 0402")
-		(at 33.02 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2270cf4d-0d3e-4782-9de4-1437dfc52199")
-		(property "Reference" "FB2"
-			(at 31.242 38.354 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "120@100MHZ"
-			(at 27.178 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 33.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "120 Ohms @ 100 MHz 1 Power Line Ferrite Bead 0402 (1005 Metric) 2A 55mOhm"
-			(at 33.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 31.75 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-BLM15PX121SN1D"
-			(at 31.75 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 39.116 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 26.67 39.116 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 39.116 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 33.02 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 33.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "No Substitutions"
-			(at 33.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1a544ed-e593-43cc-9d10-695d057a607b")
-		)
-		(pin "2"
-			(uuid "b1f1e60d-9761-4272-9bf9-fddbeb926d34")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "FB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:FERRITE BEAD 120 OHM 0402")
-		(at 33.02 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "24a3eed6-fb46-47f2-8afa-2565570fe21e")
-		(property "Reference" "FB5"
-			(at 31.242 78.994 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "120@100MHZ"
-			(at 27.178 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 33.02 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "120 Ohms @ 100 MHz 1 Power Line Ferrite Bead 0402 (1005 Metric) 2A 55mOhm"
-			(at 33.02 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 31.75 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-BLM15PX121SN1D"
-			(at 31.75 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 79.756 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 26.67 79.756 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 79.756 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 33.02 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 33.02 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "No Substitutions"
-			(at 33.02 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb9031a6-2adb-4e7b-8caf-ca4299ce7688")
-		)
-		(pin "2"
-			(uuid "c95cd808-112c-4fd0-8262-fd37b816e6c0")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "FB5")
 					(unit 1)
 				)
 			)
@@ -8564,8 +6734,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 219.71 38.1 0)
+		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(at 251.46 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8573,32 +6743,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25bab710-bfb0-4219-ab9f-f0d9561871c5")
-		(property "Reference" "#PWR0624"
-			(at 219.71 44.45 0)
-			(hide yes)
+		(uuid "2a752c23-b0f8-4335-8338-8fd131395170")
+		(property "Reference" "C206"
+			(at 250.19 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 219.71 43.18 0)
-			(hide yes)
+		(property "Value" "100nF"
+			(at 258.318 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 219.71 38.1 0)
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
+			(at 251.46 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8609,7 +6778,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 38.1 0)
+			(at 251.46 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,8 +6788,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 38.1 0)
+		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+			(at 251.46 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8629,93 +6798,115 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "PACKAGE" "0402"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 251.46 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE RATING" "16V"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" "Any Parametric Equivalent"
+			(at 251.46 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "acd6a22c-e10e-4560-bce3-7302f05c4a11")
 		)
 		(pin "1"
-			(uuid "9eb4d81a-ee20-489a-b8cd-5677e985ef48")
+			(uuid "d3f7ce4d-6724-4d9c-b577-80816f410848")
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0624")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 39.37 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "288c5ab5-b0d4-4ac8-a2ab-7f3605354650")
-		(property "Reference" "#PWR0597"
-			(at 39.37 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 39.37 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "612cd768-462e-4dba-a961-fa6b6d0f352f")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0597")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -8795,348 +6986,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "#PWR0596")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:LED")
-		(at 107.95 63.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "377bb2d1-05d5-4797-a1c5-e50d38f3ef8b")
-		(property "Reference" "D7"
-			(at 110.49 60.6424 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LED"
-			(at 110.49 63.1824 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:LED_0603_1608Metric"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2289.pdf"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Yellow green LED; Vf 2.0-2.2V; 20mA; 0603"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2289"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "KT-0603YG"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2289.html"
-			(at 107.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f8220853-ad33-4b7c-8113-f6cb65491182")
-		)
-		(pin "2"
-			(uuid "ccf8f3a9-a79f-46dd-85e3-6b0cdc1baea2")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 25.4 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a0d50ca-70de-4d9f-aad1-1a5880faa2e8")
-		(property "Reference" "#PWR0566"
-			(at 25.4 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.4 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 25.4 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ffbfa0db-5035-444b-b238-0fb5396120ba")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0566")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:C")
-		(at 167.64 29.21 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a58d71d-2772-482f-93d0-fcca582977a0")
-		(property "Reference" "C136"
-			(at 171.45 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "470nF"
-			(at 171.45 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:C_0402_1005Metric"
-			(at 166.6748 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C92361.pdf"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "470nF; 25V; X5R; +/-10%; 0402"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C92361"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "CL05A474KA5NNNC"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C92361.html"
-			(at 167.64 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8aee01f1-39e2-4235-9125-701ddd2972dd")
-		)
-		(pin "2"
-			(uuid "914938b3-8960-4c7b-8a60-9b312b1f5d08")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C136")
 					(unit 1)
 				)
 			)
@@ -9472,6 +7321,185 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(at 251.46 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "446e4870-8fe7-47ed-aae9-1cfba91c2621")
+		(property "Reference" "C204"
+			(at 250.19 82.296 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 258.318 82.296 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" "0402"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 251.46 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE RATING" "16V"
+			(at 251.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" "Any Parametric Equivalent"
+			(at 251.46 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8bdba7c6-5419-4c02-bf58-01a5ca1d23cd")
+		)
+		(pin "1"
+			(uuid "50248684-ded1-41a6-b393-48b944a67733")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -9936,7 +7964,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "1uF"
 			(at 41.624 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10074,7 +8102,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 39.37 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10095,163 +8123,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 102.87 54.61 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "48f739c7-a590-4127-ab56-fbe06519ec00")
-		(property "Reference" "#PWR0583"
-			(at 102.87 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6c9a4c8-3819-4fe2-ac23-f33fbd4153a3")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0583")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4a95694d-f2cb-4925-b5e9-9ca5227930e9")
-		(property "Reference" "#PWR0560"
-			(at 20.32 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 20.32 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6e545f3-de5c-47c9-b809-4d6568734cdb")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0560")
 					(unit 1)
 				)
 			)
@@ -10617,7 +8488,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 185.42 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -10638,7 +8509,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 185.928 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10649,7 +8520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10671,7 +8542,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10704,7 +8575,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10726,7 +8597,7 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+		(property "HOUSE PART NUMBER" ""
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10737,7 +8608,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10758,7 +8629,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
+		(property "VOLTAGE RATING" "25V"
 			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10769,7 +8640,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 185.42 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -10796,8 +8667,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
-		(at 25.4 88.9 0)
+		(lib_id "ThunderCounter:+3V3_BAR")
+		(at 20.32 22.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10805,196 +8676,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5344a0e7-0870-4087-8b4d-953f85fcef81")
-		(property "Reference" "C17"
-			(at 27.654 88.646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "1uF"
-			(at 27.654 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 25.4 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 25.4 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "25V"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
-			(at 23.146 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 25.4 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 25.4 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29bf5132-9901-448c-81d2-c03a82f98798")
-		)
-		(pin "2"
-			(uuid "f8a30425-4276-4423-a707-47fb755ff481")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "57ef676e-f631-4574-9d4e-d33f94a838ed")
 		(property "Reference" "#PWR0541"
-			(at 20.32 26.67 0)
+			(at 20.32 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11004,8 +8688,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 20.32 17.78 0)
+		(property "Value" "+3V3"
+			(at 20.32 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11036,7 +8720,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name '+3V3'"
 			(at 20.32 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -11047,7 +8731,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin ""
 			(uuid "597e1358-1dd0-4490-b74f-197a59119aca")
 		)
 		(instances
@@ -11139,7 +8823,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
 		(at 88.9 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -11160,7 +8844,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1uF"
 			(at 89.408 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11193,7 +8877,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
 			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11226,7 +8910,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
 			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11248,7 +8932,7 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+		(property "HOUSE PART NUMBER" ""
 			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11259,7 +8943,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
 			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11280,7 +8964,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
+		(property "VOLTAGE RATING" "25V"
 			(at 88.9 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11291,7 +8975,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 88.9 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -11318,7 +9002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 119.38 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -11339,7 +9023,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 119.888 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11350,7 +9034,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11372,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +9089,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11427,7 +9111,7 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+		(property "HOUSE PART NUMBER" ""
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11438,7 +9122,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11459,7 +9143,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
+		(property "VOLTAGE RATING" "25V"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11470,7 +9154,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 119.38 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -12004,8 +9688,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 128.27 0)
+		(lib_id "ThunderCounter:+3V3_BAR")
+		(at 20.32 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12013,10 +9697,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6cadca04-e85a-44a2-bd27-c91566180a1b")
 		(property "Reference" "#PWR0562"
-			(at 20.32 132.08 0)
+			(at 20.32 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12026,8 +9709,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 20.32 123.19 0)
+		(property "Value" "+3V3"
+			(at 20.32 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12058,7 +9741,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name '+3V3'"
 			(at 20.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12069,92 +9752,13 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin ""
 			(uuid "fb4df4e3-a281-49af-b359-68ee245c1414")
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "#PWR0562")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 25.4 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6d1ab426-188b-4f46-bdf7-fd618093ab41")
-		(property "Reference" "#PWR0567"
-			(at 25.4 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.4 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 25.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1a273b8-907e-4648-93ac-1c9d8b4d3ea0")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0567")
 					(unit 1)
 				)
 			)
@@ -12398,8 +10002,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 151.13 0)
+		(lib_id "ThunderCounter:+3V3_BAR")
+		(at 20.32 151.13 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12407,10 +10011,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "725fd09b-58a2-4767-9792-93a5e82d9e78")
 		(property "Reference" "#PWR0563"
-			(at 20.32 154.94 0)
+			(at 20.32 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12420,8 +10023,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 20.32 146.05 0)
+		(property "Value" "+3V3"
+			(at 20.32 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12452,7 +10055,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name '+3V3'"
 			(at 20.32 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -12463,7 +10066,7 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin ""
 			(uuid "9dbb306c-700f-432b-9f1b-056914330d78")
 		)
 		(instances
@@ -12655,432 +10258,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:FERRITE BEAD 120 OHM 0402")
-		(at 33.02 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "78693e31-a6c7-414b-a5f0-40822e14b0b5")
-		(property "Reference" "FB4"
-			(at 31.242 57.404 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "120@100MHZ"
-			(at 27.178 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 33.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "120 Ohms @ 100 MHz 1 Power Line Ferrite Bead 0402 (1005 Metric) 2A 55mOhm"
-			(at 33.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 31.75 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-BLM15PX121SN1D"
-			(at 31.75 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 58.166 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 26.67 58.166 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 58.166 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 33.02 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 33.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "No Substitutions"
-			(at 33.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e63ecaef-30c2-4e80-85d0-d226b671e9b9")
-		)
-		(pin "2"
-			(uuid "42481f41-13f0-4fd2-8723-cc6f7af7e8c0")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "FB4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 39.37 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7c1777d2-69f8-460c-b666-c1030215eedc")
-		(property "Reference" "#PWR0595"
-			(at 39.37 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 39.37 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7f7dd6a-d73a-4f18-b488-7cb4992d92e1")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0595")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:FERRITE BEAD 120 OHM 0402")
-		(at 33.02 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7c3984e3-c5d7-4cf3-9e19-9993e2b521b6")
-		(property "Reference" "FB6"
-			(at 31.242 101.854 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "120@100MHZ"
-			(at 27.178 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "120 Ohms @ 100 MHz 1 Power Line Ferrite Bead 0402 (1005 Metric) 2A 55mOhm"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 31.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-BLM15PX121SN1D"
-			(at 31.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 102.616 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 26.67 102.616 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "BLM15PX121SN1D"
-			(at 26.67 102.616 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 33.02 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "No Substitutions"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8611ef96-2834-426f-9243-0c9ab9346b5e")
-		)
-		(pin "2"
-			(uuid "2a23b589-e1b2-4ef7-828a-c9943c83647c")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "FB6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 123.19 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -13112,7 +10290,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13134,7 +10312,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13181,7 +10359,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13217,7 +10395,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 120.936 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -13239,7 +10417,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13366,7 +10544,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "1uF"
 			(at 41.624 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13504,7 +10682,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 39.37 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13687,8 +10865,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
-		(at 25.4 48.26 0)
+		(lib_id "ThunderCounter:CAP 470nF 6.3V X5R 0201")
+		(at 167.64 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13696,9 +10874,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8f52c851-ba67-41ed-941f-2f2f18ca28fd")
-		(property "Reference" "C15"
-			(at 26.162 45.72 0)
+		(uuid "932e360a-ff0c-47da-9d44-4719d400befc")
+		(property "Reference" "C202"
+			(at 168.402 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13708,8 +10886,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 25.908 50.546 0)
+		(property "Value" "470nF"
+			(at 168.148 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13719,8 +10897,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 25.4 48.26 0)
+		(property "Footprint" "ThunderCounter:GEN_C_0201"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13731,7 +10909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 48.26 0)
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13741,8 +10919,8 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 25.4 48.26 0)
+		(property "Description" "0.47 µF ±10% 6.3V Ceramic Capacitor X5R 0201 (0603 Metric)"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13752,8 +10930,8 @@
 				)
 			)
 		)
-		(property "PACKAGE" "0402"
-			(at 25.4 48.26 0)
+		(property "PACKAGE" "0201"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13764,7 +10942,7 @@
 			)
 		)
 		(property "SUPPLIER 1" "Mouser"
-			(at 25.4 48.26 0)
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13774,8 +10952,8 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
-			(at 25.4 48.26 0)
+		(property "SUPPLIER PART NUMBER 1" "81-GRM33R60J474KE90D"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13786,7 +10964,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 25.4 48.26 0)
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13796,8 +10974,8 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
-			(at 25.4 48.26 0)
+		(property "HOUSE PART NUMBER" "C-470nF-0201-002"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13807,8 +10985,8 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
-			(at 25.4 48.26 0)
+		(property "MANUFACTURER PART NUMBER" "GRM033R60J474KE90D"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13819,7 +10997,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" ""
-			(at 25.4 48.26 0)
+			(at 167.64 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13828,8 +11006,8 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
-			(at 25.4 48.26 0)
+		(property "VOLTAGE RATING" "6.3V"
+			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13839,8 +11017,8 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 25.4 48.26 90)
+		(property "Substitutions Policy" ""
+			(at 167.64 29.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13851,22 +11029,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "b9f26b59-edbc-48ab-9ce9-002253e0a47d")
+			(uuid "db1d5d41-cd5f-4209-9017-357c3dad2b04")
 		)
 		(pin "1"
-			(uuid "44083482-51fe-4e1f-9aff-c012394ae309")
+			(uuid "08d654c8-00eb-4250-8ec8-acbb5997a8ff")
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C15")
+					(reference "C202")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 97.79 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -13898,7 +11076,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13920,7 +11098,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13967,7 +11145,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -14003,7 +11181,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 95.536 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -14025,7 +11203,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 97.79 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -14310,263 +11488,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
-		(at 219.71 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97e407a8-40e2-464b-88a1-5a897c15571f")
-		(property "Reference" "C195"
-			(at 220.472 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 220.218 35.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 219.71 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VOLTAGE RATING" "16V"
-			(at 219.71 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 219.71 33.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e8702596-d5b5-4277-b6aa-493b3f3a6d61")
-		)
-		(pin "1"
-			(uuid "99b3d8ae-47b0-4275-977c-25d472b92817")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C195")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 78.74 97.79 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ab08cf8-fdb3-4935-bf6f-0b6c0d0b1530")
-		(property "Reference" "#PWR0578"
-			(at 78.74 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 78.74 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 78.74 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da154bfc-aa1a-4174-88ff-ca82209b4904")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0578")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ThunderCounter:+3V3_ACQ_BAR")
 		(at 189.23 123.19 180)
 		(unit 1)
@@ -14665,7 +11586,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "1uF"
 			(at 41.624 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14803,7 +11724,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 39.37 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -14903,85 +11824,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "#PWR0588")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 25.4 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d0ee2ee-4765-44bc-9fce-8ed6e66567b5")
-		(property "Reference" "#PWR0565"
-			(at 25.4 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.4 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 25.4 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc0c137e-484a-4d03-bb1d-db59906bb768")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0565")
 					(unit 1)
 				)
 			)
@@ -15161,84 +12003,6 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3904f18-09d7-42b7-95a9-52162b5d968c")
-		(property "Reference" "#PWR0547"
-			(at 20.32 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 20.32 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4629363-ee97-41c6-be4e-b80caa7418ae")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0547")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "CLOCK_CORE:GND")
 		(at 106.68 125.73 270)
 		(unit 1)
@@ -15312,125 +12076,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "#PWR0585")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER")
-		(at 74.93 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a472ecd2-b14c-48cc-8e17-a9f72bcd3ca3")
-		(property "Reference" "H1"
-			(at 70.104 107.696 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER"
-			(at 100.584 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:HX_PH254-01-03-Z-L11_5_PCB_PIN_HEADER"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/50265.html"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-40℃~+105℃ 1 1kV 1x3P 2.54mm 2.5mm 3A 3P 3mm 6mm Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52016391"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hanxia"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "HX PH254-01-03-Z-L11.5 pcb pin header"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "82ae6a3f-a5b1-48e1-8c91-17a2a0f7b10c")
-		)
-		(pin "1"
-			(uuid "5fabbaa5-d226-437b-ac5e-663d5c730001")
-		)
-		(pin "3"
-			(uuid "a872a691-9736-42e2-9dfd-8ce0238dd99c")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -15774,185 +12419,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
-		(at 219.71 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b3df2853-b777-45d9-b8b0-7b15bbacd2bf")
-		(property "Reference" "C196"
-			(at 220.472 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 220.218 60.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 219.71 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VOLTAGE RATING" "16V"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 219.71 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b61da84f-7ed7-4aa4-835b-0d0158c7e624")
-		)
-		(pin "1"
-			(uuid "30da6db8-7c33-4e8e-b6cf-f0a08ecb211b")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C196")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "CLOCK_CORE:GND")
 		(at 219.71 137.16 0)
 		(unit 1)
@@ -16032,132 +12498,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:R")
-		(at 107.95 72.39 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c27f1aba-6a88-48e4-982c-15342825977c")
-		(property "Reference" "R17"
-			(at 106.426 70.612 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "499"
-			(at 106.172 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:R_0402_1005Metric"
-			(at 109.728 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C4125.pdf"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "499 ohm; +/-1%; 62.5mW; 50V; +/-100ppm/C; 0402"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C4125"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0402WGF4990TCE"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://item.szlcsc.com/4532.html"
-			(at 107.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a2d40675-a071-4b70-906a-01288d336994")
-		)
-		(pin "1"
-			(uuid "51924a62-f321-4ba8-9e9c-0c18d4ba2646")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 152.4 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -16178,7 +12519,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 152.908 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16189,7 +12530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16211,7 +12552,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16244,7 +12585,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16266,7 +12607,7 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+		(property "HOUSE PART NUMBER" ""
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16277,7 +12618,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16298,7 +12639,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
+		(property "VOLTAGE RATING" "25V"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16309,7 +12650,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 152.4 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -16336,318 +12677,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:R")
-		(at 99.06 72.39 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6cccfab-dfa8-4be8-a3d6-99c1ac7822db")
-		(property "Reference" "R16"
-			(at 97.536 70.612 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "499"
-			(at 97.282 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CLOCK_CORE:R_0402_1005Metric"
-			(at 100.838 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C4125.pdf"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "499 ohm; +/-1%; 62.5mW; 50V; +/-100ppm/C; 0402"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C4125"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0402WGF4990TCE"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://item.szlcsc.com/4532.html"
-			(at 99.06 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2a5db60c-4c8a-4055-b4a9-4655c74540cf")
-		)
-		(pin "1"
-			(uuid "f3580953-dcae-45c4-974e-66baec8e9132")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
-		(at 39.37 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c95f4e2e-2d50-4696-8b9d-fb1300849e4d")
-		(property "Reference" "C23"
-			(at 41.624 48.006 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "10uF"
-			(at 41.624 50.546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 39.37 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 39.37 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "25V"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
-			(at 37.116 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 39.37 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 39.37 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a54d8e0-3e69-4a03-a5e8-ee738458e4f3")
-		)
-		(pin "2"
-			(uuid "b1fd0658-68d2-46e9-b934-2ab6f2a0f478")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 74.93 29.21 0)
 		(unit 1)
 		(body_style 1)
@@ -16668,7 +12698,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 75.438 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16679,7 +12709,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16701,7 +12731,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16734,7 +12764,7 @@
 				)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16756,7 +12786,7 @@
 				)
 			)
 		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+		(property "HOUSE PART NUMBER" ""
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16767,7 +12797,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16788,7 +12818,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "16V"
+		(property "VOLTAGE RATING" "25V"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16799,7 +12829,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 74.93 29.21 90)
 			(hide yes)
 			(show_name no)
@@ -16820,185 +12850,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "C69")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
-		(at 25.4 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7146f3f-d9e0-4ccc-8390-1941914f4eba")
-		(property "Reference" "C16"
-			(at 26.162 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 25.908 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 25.4 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VOLTAGE RATING" "16V"
-			(at 25.4 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 25.4 67.31 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "50111b17-13a5-4485-af51-d580554acb2c")
-		)
-		(pin "1"
-			(uuid "c9f97e49-4062-4838-94f2-ad5fccdd4334")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -17084,8 +12935,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 83.82 0)
+		(lib_id "ThunderCounter:CAP 100nF 16V X7R 0402")
+		(at 251.46 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17093,31 +12944,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dc452cdc-cf06-4e6c-aa71-a7f9689ee0a1")
-		(property "Reference" "#PWR0557"
-			(at 20.32 87.63 0)
-			(hide yes)
+		(uuid "d91b0d6d-ba0f-43b5-8ac6-fc07957e8256")
+		(property "Reference" "C203"
+			(at 250.19 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 20.32 78.74 0)
+		(property "Value" "100nF"
+			(at 258.318 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 20.32 83.82 0)
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
+			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17128,7 +12979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 83.82 0)
+			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17138,8 +12989,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 83.82 0)
+		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17148,14 +12999,115 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "PACKAGE" "0402"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER 1" "Mouser"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "81-GCM155R71C104KA5D"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" "C-100nF-0402-002"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" "GCM155R71C104KA55D"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 251.46 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE RATING" "16V"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" "Any Parametric Equivalent"
+			(at 251.46 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ac1d40af-fe40-4703-bb77-ec42b9171e75")
 		)
 		(pin "1"
-			(uuid "2bb33822-ab6d-4f06-8b4f-a29459f97d00")
+			(uuid "5c4c04fd-e885-406e-8e62-428aa8d3e9b8")
 		)
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0557")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -17241,7 +13193,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
+		(lib_id "ThunderCounter:CAP 10uF 25V X5R 0603")
 		(at 146.05 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -17273,7 +13225,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -17295,7 +13247,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -17342,7 +13294,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
+		(property "SUPPLIER PART NUMBER 1" "81-GRM188R61E106MA3D"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -17378,7 +13330,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
+		(property "MANUFACTURER PART NUMBER" "GRM188R61E106MA73D"
 			(at 143.796 22.352 0)
 			(hide yes)
 			(show_name no)
@@ -17400,7 +13352,7 @@
 				)
 			)
 		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
+		(property "Substitutions Policy" ""
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -17421,350 +13373,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "C134")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:+3.3V")
-		(at 20.32 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df63a49d-2d13-4cdf-b437-0f89af710ee7")
-		(property "Reference" "#PWR0555"
-			(at 20.32 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 20.32 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a3993d64-e7c5-4be4-9e81-bad248f6d297")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0555")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
-		(at 39.37 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e33f39c7-bccb-4f16-a54c-80aa0f9a654f")
-		(property "Reference" "C25"
-			(at 41.624 88.646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "10uF"
-			(at 41.624 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 39.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 39.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "25V"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
-			(at 37.116 83.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 39.37 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 39.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f91c5409-87fe-4f12-8f3a-426c30ceb9d8")
-		)
-		(pin "2"
-			(uuid "4427ea7b-350a-4d68-9f0f-2fb7ca902586")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CLOCK_CORE:GND")
-		(at 78.74 109.22 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e45e17d0-101c-47f7-8f82-199145d3329d")
-		(property "Reference" "#PWR0579"
-			(at 78.74 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 112.268 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b726e34f-77bb-47f8-8263-5d27ee5e79a1")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "#PWR0579")
 					(unit 1)
 				)
 			)
@@ -18179,192 +13787,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
 					(reference "#PWR0592")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:CAP 1uF 25V X5R 0402")
-		(at 25.4 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eae9f687-f442-4832-860a-ac2789800baa")
-		(property "Reference" "C18"
-			(at 27.654 111.506 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "1uF"
-			(at 27.654 114.046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
-			(at 25.4 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 25.4 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "25V"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "81-GRM155R61E105KA2D"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "GRM155R61E105KA12D"
-			(at 23.146 106.172 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" ""
-			(at 25.4 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitutions Policy" "Any Parametric Equivalent"
-			(at 25.4 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f244770-1f36-4be3-a016-b545622111a7")
-		)
-		(pin "2"
-			(uuid "0c51100c-7c9b-4e53-b7db-450bd5d6745f")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C18")
 					(unit 1)
 				)
 			)

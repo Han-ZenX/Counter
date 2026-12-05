@@ -2018,6 +2018,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 73.66) (xy 163.83 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "187a8462-ffb6-47e3-ac3c-90684eafe6a3")
+	)
+	(wire
+		(pts
 			(xy 121.92 185.42) (xy 134.62 185.42)
 		)
 		(stroke
@@ -2268,6 +2278,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 76.2) (xy 163.83 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729c7ee5-e6fd-4066-9d76-8be3dd96a91b")
+	)
+	(wire
+		(pts
 			(xy 97.79 185.42) (xy 105.41 185.42)
 		)
 		(stroke
@@ -2438,16 +2458,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 73.66) (xy 151.13 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6c06fc8-c038-44ba-a0c6-2639031283d6")
-	)
-	(wire
-		(pts
 			(xy 54.61 165.1) (xy 59.69 165.1)
 		)
 		(stroke
@@ -2485,16 +2495,6 @@
 			(type default)
 		)
 		(uuid "bee26f28-6774-4d7d-b4b5-152f4f667fa8")
-	)
-	(wire
-		(pts
-			(xy 151.13 76.2) (xy 163.83 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2557dc5-7dba-45f4-899b-16585fd3d638")
 	)
 	(wire
 		(pts
@@ -2826,6 +2826,17 @@
 		)
 		(uuid "de2cdda8-07a6-4d4c-a7b2-99405e4c5bf1")
 	)
+	(hierarchical_label "STATUS0"
+		(shape input)
+		(at 130.81 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "102901cc-7421-46a4-a326-3eca465cd4b5")
+	)
 	(hierarchical_label "{ADC_LVDS}"
 		(shape output)
 		(at 186.69 25.4 0)
@@ -2836,6 +2847,17 @@
 			(justify left)
 		)
 		(uuid "15bd5752-e677-4c77-bca8-d855bbdeec41")
+	)
+	(hierarchical_label "CLK_P"
+		(shape input)
+		(at 130.81 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1da4ffa6-1334-414c-8535-bea533b557c7")
 	)
 	(hierarchical_label "IN2_N"
 		(shape input)
@@ -2946,6 +2968,28 @@
 			(justify right)
 		)
 		(uuid "e3fb9f48-cb61-49de-ae64-dfa75d2248fe")
+	)
+	(hierarchical_label "STATUS1"
+		(shape input)
+		(at 130.81 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f255872c-cf58-456e-a01a-2ce940bac449")
+	)
+	(hierarchical_label "CLK_N"
+		(shape input)
+		(at 130.81 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f45f6d8d-0b1d-44c0-85c9-87341b058116")
 	)
 	(symbol
 		(lib_id "ThunderCounter:RES 20K OHM 1% 1/16W 0402")
