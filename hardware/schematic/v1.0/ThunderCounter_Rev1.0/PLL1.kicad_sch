@@ -7684,8 +7684,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cfd88da-84ab-4d87-9561-bb60c6a48e22")
-		(property "Reference" "C67"
-			(at 184.404 87.63 90)
+		(property "Reference" "C210"
+			(at 183.134 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7853,7 +7853,7 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C67")
+					(reference "C210")
 					(unit 1)
 				)
 			)
@@ -7870,7 +7870,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32f5daae-5077-4aa1-8767-5a4ca11ba63e")
-		(property "Reference" "C66"
+		(property "Reference" "C213"
 			(at 178.816 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,7 +8039,7 @@
 		(instances
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/840770b7-7b6c-433c-bc10-57c31b17e892"
-					(reference "C66")
+					(reference "C213")
 					(unit 1)
 				)
 			)
