@@ -2826,6 +2826,17 @@
 		)
 		(uuid "de2cdda8-07a6-4d4c-a7b2-99405e4c5bf1")
 	)
+	(hierarchical_label "STATUS0"
+		(shape input)
+		(at 130.81 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b34e414-f742-48f0-920a-bdb7a3e2fd4f")
+	)
 	(hierarchical_label "{ADC_LVDS}"
 		(shape output)
 		(at 186.69 25.4 0)
@@ -2847,6 +2858,17 @@
 			(justify right)
 		)
 		(uuid "1da4ffa6-1334-414c-8535-bea533b557c7")
+	)
+	(hierarchical_label "STATUS1"
+		(shape input)
+		(at 130.81 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25028903-686c-4062-8808-d02f605b6a69")
 	)
 	(hierarchical_label "IN2_N"
 		(shape input)
@@ -2947,17 +2969,6 @@
 		)
 		(uuid "e17d6f4f-c977-4d9d-99bb-c5f707bb2183")
 	)
-	(hierarchical_label "STATUS0"
-		(shape input)
-		(at 130.81 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e39eae03-fd8c-4cbf-9444-b5ad72e6b96b")
-	)
 	(hierarchical_label "IN1_N"
 		(shape input)
 		(at 130.81 106.68 180)
@@ -2968,17 +2979,6 @@
 			(justify right)
 		)
 		(uuid "e3fb9f48-cb61-49de-ae64-dfa75d2248fe")
-	)
-	(hierarchical_label "STATUS1"
-		(shape input)
-		(at 130.81 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f255872c-cf58-456e-a01a-2ce940bac449")
 	)
 	(hierarchical_label "CLK_N"
 		(shape input)

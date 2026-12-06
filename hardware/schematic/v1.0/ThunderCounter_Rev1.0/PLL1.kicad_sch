@@ -12395,7 +12395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0201"
+		(property "Footprint" "ThunderCounter:GEN_C_0402"
 			(at 167.64 29.21 0)
 			(hide yes)
 			(show_name no)
