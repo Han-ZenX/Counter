@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 8,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [
@@ -12,7 +12,6 @@
       "/CH4/+VPGA",
       "+5V",
       "GND",
-      "+1V8APLL",
       "-VBIAS",
       "/ACQ and FE Voltage Regs/+5V3_R_LDO",
       "+1V2_MGT",
@@ -35,6 +34,7 @@
       "+VUSB",
       "/ACQ and FE Voltage Regs/+VUSB_R_ACQ",
       "+VBIAS",
+      "+1V8APLL",
       "/FPGA/FPGA Voltage Regs/+3V3_R",
       "/FPGA/FPGA Voltage Regs/+1V0_R",
       "+1V0",

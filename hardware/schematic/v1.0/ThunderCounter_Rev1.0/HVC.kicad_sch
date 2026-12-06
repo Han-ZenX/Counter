@@ -1976,16 +1976,6 @@
 		)
 		(uuid "09b8d124-1a19-4685-be1a-f9586893b30f")
 	)
-	(wire
-		(pts
-			(xy 151.13 38.1) (xy 163.83 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d63988b-6dab-42da-af97-b82ba7842a83")
-	)
 	(bus
 		(pts
 			(xy 166.37 86.36) (xy 166.37 88.9)
@@ -2165,6 +2155,16 @@
 			(type default)
 		)
 		(uuid "4a72cbc8-2b38-494b-ba28-697fec4f8bdb")
+	)
+	(wire
+		(pts
+			(xy 130.81 35.56) (xy 163.83 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bfe6e5c-7055-4dfd-911a-6cf73196e220")
 	)
 	(wire
 		(pts
@@ -2498,16 +2498,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 35.56) (xy 151.13 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c262bc5b-88fe-4fe0-b701-133df72c2215")
-	)
-	(wire
-		(pts
 			(xy 54.61 152.4) (xy 59.69 152.4)
 		)
 		(stroke
@@ -2595,6 +2585,16 @@
 			(type default)
 		)
 		(uuid "f0491280-2b6c-4701-91ee-a74b423fb62f")
+	)
+	(wire
+		(pts
+			(xy 130.81 38.1) (xy 163.83 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0b6db79-b10e-4749-8ce4-cf220dcb3e3c")
 	)
 	(wire
 		(pts
@@ -2826,17 +2826,6 @@
 		)
 		(uuid "de2cdda8-07a6-4d4c-a7b2-99405e4c5bf1")
 	)
-	(hierarchical_label "STATUS0"
-		(shape input)
-		(at 130.81 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "102901cc-7421-46a4-a326-3eca465cd4b5")
-	)
 	(hierarchical_label "{ADC_LVDS}"
 		(shape output)
 		(at 186.69 25.4 0)
@@ -2958,6 +2947,17 @@
 		)
 		(uuid "e17d6f4f-c977-4d9d-99bb-c5f707bb2183")
 	)
+	(hierarchical_label "STATUS0"
+		(shape input)
+		(at 130.81 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e39eae03-fd8c-4cbf-9444-b5ad72e6b96b")
+	)
 	(hierarchical_label "IN1_N"
 		(shape input)
 		(at 130.81 106.68 180)
@@ -2971,7 +2971,7 @@
 	)
 	(hierarchical_label "STATUS1"
 		(shape input)
-		(at 130.81 120.65 180)
+		(at 130.81 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)

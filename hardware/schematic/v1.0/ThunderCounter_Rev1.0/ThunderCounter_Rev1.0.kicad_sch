@@ -842,6 +842,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 148.59) (xy 177.8 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "141d3fc4-ca69-499b-93bd-199a534055c7")
+	)
+	(wire
+		(pts
 			(xy 93.98 27.94) (xy 116.84 27.94)
 		)
 		(stroke
@@ -929,6 +939,16 @@
 			(type default)
 		)
 		(uuid "2d9d956a-fc0c-4583-a392-7cf9e24772e8")
+	)
+	(wire
+		(pts
+			(xy 165.1 123.19) (xy 177.8 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8e70f3-3d9a-4e7b-8b73-6897da5f3c17")
 	)
 	(wire
 		(pts
@@ -1262,6 +1282,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 120.65) (xy 177.8 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6afa9a4c-2675-4387-bb87-02511e73b27f")
+	)
+	(wire
+		(pts
 			(xy 45.72 78.74) (xy 58.42 78.74)
 		)
 		(stroke
@@ -1479,6 +1509,16 @@
 			(type default)
 		)
 		(uuid "9fb2a3da-509c-457b-a9e8-38566cc32b2c")
+	)
+	(wire
+		(pts
+			(xy 165.1 151.13) (xy 177.8 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a431accd-1408-419d-98b7-6d696dc6420c")
 	)
 	(bus
 		(pts
@@ -1970,6 +2010,16 @@
 		)
 		(uuid "306f8f16-7cd1-4d84-a07b-11bcd938c83e")
 	)
+	(label "STATUS1"
+		(at 177.8 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3790f33b-1c75-45a7-bd4b-724d35111186")
+	)
 	(label "VCM"
 		(at 58.42 116.84 180)
 		(effects
@@ -2049,6 +2099,26 @@
 			(justify left bottom)
 		)
 		(uuid "5873aade-7790-4050-90f9-9c874ead2963")
+	)
+	(label "STATUS0"
+		(at 177.8 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59d9d395-e342-483d-a2ac-7650f88a5bd0")
+	)
+	(label "STATUS0"
+		(at 177.8 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5feb72cf-3853-454b-8852-8fdf978bd00f")
 	)
 	(label "TERM_3"
 		(at 58.42 88.9 180)
@@ -2279,6 +2349,16 @@
 			(justify right bottom)
 		)
 		(uuid "b0f783c9-1d82-40bb-ad9f-08f81b96d741")
+	)
+	(label "STATUS1"
+		(at 177.8 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1ad3f67-ca23-41c3-b2e3-2cc485679f98")
 	)
 	(label "PGA_CSn_3"
 		(at 58.42 83.82 180)
