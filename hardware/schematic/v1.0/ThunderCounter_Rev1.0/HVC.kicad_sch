@@ -1684,17 +1684,22 @@
 		)
 		(uuid "c316df79-d65b-4868-8e81-a93f36a1a035")
 	)
+	(text "-1V5 LDO"
+		(exclude_from_sim no)
+		(at 30.988 123.444 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d76bae8c-3ce0-48d7-a432-ef17bcf10033")
+	)
 	(junction
 		(at 176.53 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "313ae945-e92a-417f-8758-cbd514ec2769")
-	)
-	(junction
-		(at 54.61 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35584433-2b2d-4f4a-8f2e-104519596d0c")
 	)
 	(junction
 		(at 26.67 139.7)
@@ -1749,12 +1754,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edb65a3c-a367-4f38-b46d-fced30eb1adb")
-	)
-	(junction
-		(at 54.61 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8520846-f743-4765-8519-c57b787b502c")
 	)
 	(bus_entry
 		(at 163.83 104.14)
@@ -2026,26 +2025,6 @@
 		)
 		(uuid "1a9b876b-332f-45d0-a833-24c2f4fe6d47")
 	)
-	(wire
-		(pts
-			(xy 54.61 151.13) (xy 54.61 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c41a809-24e8-49e5-b6fa-e6db1f71198f")
-	)
-	(wire
-		(pts
-			(xy 48.26 152.4) (xy 54.61 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "211e25db-9bd8-4f5f-83d2-43673a02678d")
-	)
 	(bus
 		(pts
 			(xy 166.37 50.8) (xy 166.37 55.88)
@@ -2085,16 +2064,6 @@
 			(type default)
 		)
 		(uuid "2c9e5737-9aca-4c32-abfe-b730c36f7ce3")
-	)
-	(wire
-		(pts
-			(xy 54.61 139.7) (xy 54.61 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "304f3ce3-3197-4626-80ca-e58e5eb5ee6d")
 	)
 	(wire
 		(pts
@@ -2258,7 +2227,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 139.7) (xy 54.61 139.7)
+			(xy 35.56 139.7) (xy 59.69 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2378,13 +2347,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 139.7) (xy 59.69 139.7)
+			(xy 44.45 152.4) (xy 59.69 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93293f44-254a-40a3-86a2-9215af260037")
+		(uuid "9113dcd1-efca-4a10-bcf9-23a0c9827d7f")
 	)
 	(bus
 		(pts
@@ -2495,16 +2464,6 @@
 			(type default)
 		)
 		(uuid "bee26f28-6774-4d7d-b4b5-152f4f667fa8")
-	)
-	(wire
-		(pts
-			(xy 54.61 152.4) (xy 59.69 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c28476b8-5a92-4af8-8968-58d0756ca2f7")
 	)
 	(wire
 		(pts
@@ -2935,17 +2894,6 @@
 			(justify right)
 		)
 		(uuid "7d4f8d8e-7daf-4ae0-8360-d512c2e36309")
-	)
-	(hierarchical_label "PGOOD"
-		(shape output)
-		(at 48.26 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a32b08f4-2c9a-41b3-b43e-6a4a3f692217")
 	)
 	(hierarchical_label "VCM"
 		(shape output)
@@ -4354,6 +4302,83 @@
 		)
 	)
 	(symbol
+		(lib_id "ThunderCounter:GND")
+		(at 44.45 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d0e0202-60fd-493d-b95d-b0dd7df2593d")
+		(property "Reference" "#PWR0683"
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99809241-e8a4-49dd-be06-0d41a1edc8ce")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/e45b9419-6788-44f3-9ce7-148dfd6ca6d6"
+					(reference "#PWR0683")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ThunderCounter:RES 20K OHM 1% 1/16W 0402")
 		(at 105.41 170.18 0)
 		(unit 1)
@@ -4852,7 +4877,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ThunderCounter:GEN_C_0402"
+		(property "Footprint" "ThunderCounter:GEN_C_0603"
 			(at 35.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5243,162 +5268,6 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/e45b9419-6788-44f3-9ce7-148dfd6ca6d6"
 					(reference "#PWR0680")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ThunderCounter:RES 20K OHM 1% 1/16W 0402")
-		(at 54.61 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dd38e613-0f13-4605-afad-1a13fa8bc5d5")
-		(property "Reference" "R302"
-			(at 50.165 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 50.165 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ThunderCounter:GEN_R_0402"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "20 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TOLERANCE" "1%"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE" "0402"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER 1" "Mouser"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" "603-RC0402FR-0720KL"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HOUSE PART NUMBER" ""
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "RC0402FR-0720KL"
-			(at 54.61 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d59c8957-b18f-407e-94e0-c7a1c80eb5f3")
-		)
-		(pin "2"
-			(uuid "f2c71890-c335-4e8f-be9e-4712288a2be8")
-		)
-		(instances
-			(project "ThunderCounter_Rev1.0"
-				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/e45b9419-6788-44f3-9ce7-148dfd6ca6d6"
-					(reference "R302")
 					(unit 1)
 				)
 			)
