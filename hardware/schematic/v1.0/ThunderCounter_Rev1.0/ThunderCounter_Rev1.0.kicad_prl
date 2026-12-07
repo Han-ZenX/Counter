@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [
@@ -18,12 +18,12 @@
       "/FPGA/FPGA Voltage Regs/+1V8_R_LDO",
       "/CH2/+VPGA",
       "-5V",
+      "+3V3_ACQ",
       "/CH3/+VPGA",
       "/FPGA/FPGA Voltage Regs/+1V8_R",
       "+1V8",
       "/ACQ and FE Voltage Regs/+5V3_R_CP",
       "+3V3",
-      "+3V3_ACQ",
       "/FPGA/FPGA Voltage Regs/+2V5_R",
       "/CH1/+VPGA",
       "+1V8_ACQ",
@@ -87,7 +87,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00000008_820022a7",
+    "visible_layers": "00000000_00000000_00000008_820023a7",
     "zone_display_mode": 0
   },
   "git": {
