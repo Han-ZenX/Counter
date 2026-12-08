@@ -56054,9 +56054,9 @@
 			(at -3.40741 2.75 90)
 			(size 0.790245 0.28)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U12-GPIO0{slash}SYNCN-Pad12)")
+			(net "Net-(U12-GPIO0{slash}SYNCN)")
 			(pinfunction "GPIO0/SYNCN_12")
-			(pintype "input+no_connect")
+			(pintype "input")
 			(uuid "b696eac3-4666-42aa-8575-709fb40a9d06")
 		)
 		(pad "13" smd oval
@@ -213321,6 +213321,247 @@
 			)
 		)
 		(model "kicad-embed://GEN_C_0805.step"
+			(offset
+				(xyz -0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 0)
+			)
+		)
+	)
+	(footprint "ThunderCounter:GEN_R_0402"
+		(layer "B.Cu")
+		(uuid "3e34e221-5b6b-476e-b714-3c459a4bf0c2")
+		(at 177.681105 98.5636 180)
+		(property "Reference" "R48"
+			(at -0.809002 0.825305 90)
+			(unlocked yes)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "66abb6c0-f769-4ab0-b4f6-ae962f9a7879")
+			(effects
+				(font
+					(size 1.524 1.524)
+					(thickness 0.254)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "4.7K"
+			(at -4.949202 0.190515 90)
+			(unlocked yes)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d396c235-2764-4cb1-8484-7d432e654061")
+			(effects
+				(font
+					(size 1.524 1.524)
+					(thickness 0.254)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59a65839-1a60-4a5c-b956-b84b6782bc63")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abf6922b-3ea2-4f4d-85f5-9014311752f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/840770b7-7b6c-433c-bc10-57c31b17e892/7a13a7c6-8d1d-46e6-a616-b29d06c497dc")
+		(sheetname "/Clock Generator 1/")
+		(sheetfile "PLL1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.925 0.475)
+			(end -0.925 0.475)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "b2cb919d-5cf9-4a5c-b9a5-d6da51693d34")
+		)
+		(fp_line
+			(start 0.925 -0.475)
+			(end 0.925 0.475)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "bdc63838-df3a-4a9e-beb0-a1a28094ea6a")
+		)
+		(fp_line
+			(start 0.925 -0.475)
+			(end -0.925 -0.475)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "1bd5ef4c-7688-4c62-9e72-df4e9ba0cb7e")
+		)
+		(fp_line
+			(start -0.925 -0.475)
+			(end -0.925 0.475)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "796d0cc0-373f-4eda-960a-b331d3db24fa")
+		)
+		(fp_line
+			(start 0.925 0.475)
+			(end -0.925 0.475)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "77bd3cc9-7aae-48a7-9827-a391a74bf202")
+		)
+		(fp_line
+			(start 0.925 -0.475)
+			(end 0.925 0.475)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "21ec0a43-7591-42d5-a316-c23de5ec88ea")
+		)
+		(fp_line
+			(start 0.925 -0.475)
+			(end -0.925 -0.475)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "3f7181f2-55db-4cfe-a318-6129f8fd99fe")
+		)
+		(fp_line
+			(start -0.925 -0.475)
+			(end -0.925 0.475)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "45b3bec2-4e42-4308-a210-bb71eba1f0cc")
+		)
+		(fp_line
+			(start 0.55001 0.29999)
+			(end -0.54999 0.29999)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6ee2337e-d9cd-42fb-a03b-316447b8b97f")
+		)
+		(fp_line
+			(start 0.55001 -0.3)
+			(end 0.55001 0.29999)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b83b43fe-5444-4305-ad7f-2a1cd7ff30d5")
+		)
+		(fp_line
+			(start 0.55001 -0.3)
+			(end -0.54999 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "41a14f18-fbb9-4dba-be25-7af8b9c9102b")
+		)
+		(fp_line
+			(start -0.54999 -0.3)
+			(end -0.54999 0.29999)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "df9ce040-e43d-44a8-b553-480bbd40d914")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(uuid "dc1aa146-bdaa-4aa9-a9d0-8bfcdcd12f6b")
+			(effects
+				(font
+					(size 0.2 0.2)
+					(thickness 0.04)
+					(bold yes)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.44999 0 90)
+			(size 0.6 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U12-GPIO0{slash}SYNCN)")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "316772ba-4f86-49a4-9c48-26f6db8bc3dd")
+		)
+		(pad "2" smd roundrect
+			(at 0.45001 0 90)
+			(size 0.6 0.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
+			(net "+3V3_ACQ")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "50de2bf0-96a1-4400-972e-bdce6e46d375")
+		)
+		(embedded_fonts no)
+		(embedded_files
+			(file
+				(name "GEN_R_0402.step")
+				(type other)
+				(checksum "5CFFF912FC666A440B78A8082F7F02B2")
+			)
+		)
+		(model "kicad-embed://GEN_R_0402.step"
 			(offset
 				(xyz -0 -0 0)
 			)
@@ -418663,6 +418904,14 @@
 		(uuid "22593256-00ea-47a4-bb5f-533cec609ff0")
 	)
 	(segment
+		(start 177.231095 98.5636)
+		(end 175.571326 98.5636)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "+3V3_ACQ")
+		(uuid "22fafefb-9310-4bf5-b14f-1e1255c53387")
+	)
+	(segment
 		(start 151.288595 88.4911)
 		(end 149.251095 90.5286)
 		(width 0.254)
@@ -418725,6 +418974,14 @@
 		(layer "B.Cu")
 		(net "+3V3_ACQ")
 		(uuid "8f5f992f-df60-40a6-992f-42b2c2946589")
+	)
+	(segment
+		(start 175.571326 98.5636)
+		(end 175.351155 98.343429)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "+3V3_ACQ")
+		(uuid "95787fc5-153c-414e-baf4-18f6cae595a7")
 	)
 	(segment
 		(start 175.351155 98.343429)
@@ -485427,6 +485684,46 @@
 		(layer "B.Cu")
 		(net "Net-(U11-EN{slash}SYNC)")
 		(uuid "c7dd7db4-f1a7-44f6-9970-bcb72fd62e01")
+	)
+	(segment
+		(start 178.851155 97.93366)
+		(end 178.851155 97.61842)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(U12-GPIO0{slash}SYNCN)")
+		(uuid "9a8ef645-8378-4386-b765-412ac86df0f1")
+	)
+	(segment
+		(start 179.181095 98.2636)
+		(end 178.851155 97.93366)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(U12-GPIO0{slash}SYNCN)")
+		(uuid "a50ff37a-8385-4ab8-aa28-a08058784fa8")
+	)
+	(via
+		(at 179.181095 98.2636)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U12-GPIO0{slash}SYNCN)")
+		(uuid "04ddc5fa-13b4-476b-b098-4bd233f3e66f")
+	)
+	(segment
+		(start 178.881095 98.5636)
+		(end 179.181095 98.2636)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "Net-(U12-GPIO0{slash}SYNCN)")
+		(uuid "2f4910c3-f1a8-48f5-9158-1d93a2146525")
+	)
+	(segment
+		(start 178.131095 98.5636)
+		(end 178.881095 98.5636)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "Net-(U12-GPIO0{slash}SYNCN)")
+		(uuid "39c66235-da11-4465-adf9-c39cf1127912")
 	)
 	(zone
 		(net "+VUSB")
