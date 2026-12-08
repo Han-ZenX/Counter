@@ -1792,6 +1792,19 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "-1V5 LDO"
+		(exclude_from_sim no)
+		(at 23.876 123.952 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5177b733-bd80-4e53-b42e-97c3e17e76c8")
+	)
 	(text "VCM = 3.3V x 20k / (20k + 35.7k) = 1.19V\n(LMH6518 VCM_AUX nominal 1.2V)"
 		(exclude_from_sim no)
 		(at 163.068 169.926 0)
@@ -1803,17 +1816,6 @@
 		)
 		(uuid "c316df79-d65b-4868-8e81-a93f36a1a035")
 	)
-	(text "-1V5 LDO"
-		(exclude_from_sim no)
-		(at 30.988 123.444 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d76bae8c-3ce0-48d7-a432-ef17bcf10033")
-	)
 	(junction
 		(at 176.53 147.32)
 		(diameter 0)
@@ -1821,16 +1823,16 @@
 		(uuid "313ae945-e92a-417f-8758-cbd514ec2769")
 	)
 	(junction
-		(at 26.67 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "578a2f48-dfca-4534-b376-458a88e0b1b0")
-	)
-	(junction
 		(at 35.56 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "657501c7-bf16-4f9a-bf9c-11c1e9b21c0d")
+	)
+	(junction
+		(at 26.67 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73898f34-4d08-4577-a7f3-d635dc0bc17b")
 	)
 	(junction
 		(at 105.41 185.42)
@@ -2673,16 +2675,6 @@
 			(type default)
 		)
 		(uuid "f0b6db79-b10e-4749-8ce4-cf220dcb3e3c")
-	)
-	(wire
-		(pts
-			(xy 25.4 139.7) (xy 26.67 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0f37e10-81a5-4d6c-80ff-f39aaa4e0053")
 	)
 	(wire
 		(pts
@@ -4833,7 +4825,7 @@
 	)
 	(symbol
 		(lib_id "ThunderCounter:+3V3_PGA_BAR")
-		(at 25.4 139.7 180)
+		(at 26.67 139.7 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4843,7 +4835,7 @@
 		(dnp no)
 		(uuid "b12c0fe9-9079-4007-991e-7affa242ac71")
 		(property "Reference" "#PWR0204"
-			(at 25.4 139.7 0)
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,7 +4846,7 @@
 			)
 		)
 		(property "Value" "+3V3_PGA"
-			(at 25.4 135.89 0)
+			(at 26.67 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4864,7 +4856,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 139.7 0)
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4875,7 +4867,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 139.7 0)
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4886,7 +4878,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name '+3V3_PGA'"
-			(at 25.4 139.7 0)
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
