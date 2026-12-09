@@ -34,7 +34,6 @@
       "+VUSB",
       "/ACQ and FE Voltage Regs/+VUSB_R_ACQ",
       "+VBIAS",
-      "+1V8APLL",
       "/FPGA/FPGA Voltage Regs/+3V3_R",
       "/FPGA/FPGA Voltage Regs/+1V0_R",
       "+1V0",
