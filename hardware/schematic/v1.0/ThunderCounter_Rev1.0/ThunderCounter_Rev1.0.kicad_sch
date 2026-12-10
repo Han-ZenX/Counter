@@ -1992,16 +1992,6 @@
 		)
 		(uuid "ffa63b97-3491-4899-969f-48262817c0a5")
 	)
-	(label "D4A_P"
-		(at 129.54 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "04d497fd-c459-4d1e-97a0-0fb0452d7679")
-	)
 	(label "PGA_SCLK"
 		(at 58.42 35.56 180)
 		(effects
@@ -2091,6 +2081,16 @@
 			(justify right bottom)
 		)
 		(uuid "1d180918-ef40-410a-967f-23578bbbf100")
+	)
+	(label "D4A_N"
+		(at 129.54 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e2780d5-dd73-440d-be8f-68bdcb3363eb")
 	)
 	(label "PGA_SDIO"
 		(at 58.42 167.64 180)
@@ -2281,16 +2281,6 @@
 			(justify left bottom)
 		)
 		(uuid "72b39cd2-4936-4ede-9935-73a6fa1c18c3")
-	)
-	(label "D4A_N"
-		(at 129.54 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "75d4e3cb-fd50-4bab-af7f-b99e426a811c")
 	)
 	(label "PGA_SDIO"
 		(at 58.42 38.1 180)
@@ -2502,26 +2492,6 @@
 		)
 		(uuid "b55f86c0-1269-4f2b-b543-e987095f9c79")
 	)
-	(label "D4A_N"
-		(at 129.54 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6793085-1172-4b92-b6ac-fbe4c91ca980")
-	)
-	(label "D4A_P"
-		(at 129.54 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b733893b-4f60-4b2c-98fb-4b2d18a77de8")
-	)
 	(label "ATTEN_4"
 		(at 58.42 48.26 180)
 		(effects
@@ -2552,6 +2522,16 @@
 		)
 		(uuid "bfe8dcaa-bcc2-497c-b4de-7c71c835cc31")
 	)
+	(label "D4A_P"
+		(at 129.54 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c01fc643-7ae2-4578-8d9e-efae1c7684f5")
+	)
 	(label "DC_CPL_[4..1]"
 		(at 167.64 53.34 0)
 		(effects
@@ -2571,6 +2551,16 @@
 			(justify left bottom)
 		)
 		(uuid "c10f510b-e652-4506-97b5-0ddd40d07ca0")
+	)
+	(label "D4A_N"
+		(at 129.54 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4367448-6658-47d6-aa81-772cd1b3a6da")
 	)
 	(label "LCLK_N"
 		(at 129.54 109.22 0)
@@ -2731,6 +2721,16 @@
 			(justify left bottom)
 		)
 		(uuid "f2952a7b-e8dc-4add-b901-2a0ae4e0f098")
+	)
+	(label "D4A_P"
+		(at 129.54 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5ae7edb-a5ed-4672-abed-09e322eca2ad")
 	)
 	(label "PGA_CSn_[4..1]"
 		(at 167.64 43.18 0)

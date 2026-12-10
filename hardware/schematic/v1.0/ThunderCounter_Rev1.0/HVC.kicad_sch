@@ -3080,6 +3080,17 @@
 		)
 		(uuid "0b34e414-f742-48f0-920a-bdb7a3e2fd4f")
 	)
+	(hierarchical_label "CLK1_P"
+		(shape input)
+		(at 130.81 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "143c4413-6991-447f-adab-8149631f76bf")
+	)
 	(hierarchical_label "{ADC_LVDS}"
 		(shape output)
 		(at 186.69 25.4 0)
@@ -3135,6 +3146,17 @@
 		)
 		(uuid "2ef2ca7a-5ed2-433b-a416-d4f0f6383e5f")
 	)
+	(hierarchical_label "CLK1_N"
+		(shape input)
+		(at 130.81 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35d831ce-a785-4773-a837-ba79bcd4b195")
+	)
 	(hierarchical_label "IN4_N"
 		(shape input)
 		(at 130.81 83.82 180)
@@ -3157,17 +3179,6 @@
 		)
 		(uuid "730fc1b2-81a2-4e6c-b49a-1fee77528c1e")
 	)
-	(hierarchical_label "CLK1_P"
-		(shape input)
-		(at 130.81 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "76400bab-9c02-4035-ae32-285bee1eebc4")
-	)
 	(hierarchical_label "IN1_P"
 		(shape input)
 		(at 130.81 104.14 180)
@@ -3178,17 +3189,6 @@
 			(justify right)
 		)
 		(uuid "7a6a978d-f96f-4841-93cf-624140575261")
-	)
-	(hierarchical_label "CLK1_N"
-		(shape input)
-		(at 130.81 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "92dfab15-e4ee-4fec-866a-132b9090cb31")
 	)
 	(hierarchical_label "IN3_N"
 		(shape input)
