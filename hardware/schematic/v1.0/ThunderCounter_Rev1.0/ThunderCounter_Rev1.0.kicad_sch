@@ -1232,7 +1232,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 139.7) (xy 137.16 139.7)
+			(xy 129.54 140.97) (xy 137.16 140.97)
 		)
 		(stroke
 			(width 0)
@@ -1602,7 +1602,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 137.16) (xy 137.16 137.16)
+			(xy 129.54 138.43) (xy 137.16 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1950,6 +1950,16 @@
 		)
 		(uuid "ffa63b97-3491-4899-969f-48262817c0a5")
 	)
+	(label "D4A_P"
+		(at 129.54 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04d497fd-c459-4d1e-97a0-0fb0452d7679")
+	)
 	(label "PGA_SCLK"
 		(at 58.42 35.56 180)
 		(effects
@@ -1989,6 +1999,16 @@
 			(justify right bottom)
 		)
 		(uuid "0c4174ae-d145-4076-8ba9-84f60e5db566")
+	)
+	(label "D4B_N"
+		(at 177.8 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e7559fd-6c50-4edc-9b9d-92d9139b7162")
 	)
 	(label "ATTEN_[4..1]"
 		(at 167.64 50.8 0)
@@ -2030,16 +2050,6 @@
 		)
 		(uuid "1d180918-ef40-410a-967f-23578bbbf100")
 	)
-	(label "CLK1_P"
-		(at 129.54 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "25f9b076-5669-4c48-a7ed-0c3aed55591c")
-	)
 	(label "PGA_SDIO"
 		(at 58.42 167.64 180)
 		(effects
@@ -2070,15 +2080,25 @@
 		)
 		(uuid "306f8f16-7cd1-4d84-a07b-11bcd938c83e")
 	)
-	(label "STATUS1"
-		(at 177.8 123.19 180)
+	(label "LCLK_N"
+		(at 129.54 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "343bc547-42cd-4b39-85f0-e26e9fec8a48")
+	)
+	(label "D4B_P"
+		(at 177.8 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "3790f33b-1c75-45a7-bd4b-724d35111186")
+		(uuid "358705bf-e688-4ea9-b948-0ce3ffb07b91")
 	)
 	(label "VCM"
 		(at 58.42 116.84 180)
@@ -2099,16 +2119,6 @@
 			(justify right bottom)
 		)
 		(uuid "38e5dcc2-4dcf-4051-80bc-381cfdcc1d6f")
-	)
-	(label "CLK1_N"
-		(at 129.54 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3a7db4a4-6373-4630-8280-f03647a17c95")
 	)
 	(label "SYNC"
 		(at 231.14 76.2 0)
@@ -2140,15 +2150,15 @@
 		)
 		(uuid "489ed4cb-8517-4ab9-83a4-9ec9be3d5f0f")
 	)
-	(label "CLK_N"
-		(at 129.54 139.7 0)
+	(label "LCLK_P"
+		(at 129.54 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "48b5df89-65de-4e55-8586-b52cf362c1a9")
+		(uuid "4d48902e-18a0-4d02-97ce-2955350d3d24")
 	)
 	(label "PGA_CSn_4"
 		(at 58.42 40.64 180)
@@ -2180,26 +2190,6 @@
 		)
 		(uuid "5873aade-7790-4050-90f9-9c874ead2963")
 	)
-	(label "STATUS0"
-		(at 177.8 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "59d9d395-e342-483d-a2ac-7650f88a5bd0")
-	)
-	(label "STATUS0"
-		(at 177.8 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5feb72cf-3853-454b-8852-8fdf978bd00f")
-	)
 	(label "TERM_3"
 		(at 58.42 88.9 180)
 		(effects
@@ -2210,15 +2200,15 @@
 		)
 		(uuid "62456554-2a9d-43ab-8ca5-a3518f02c169")
 	)
-	(label "CLK1_N"
-		(at 129.54 119.38 0)
+	(label "D4B_P"
+		(at 177.8 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "649f004b-78b3-4011-929a-6bce26f7a8ca")
+		(uuid "624ecf0f-7772-4871-8ea0-b0a2e2c9da7b")
 	)
 	(label "ATTEN_1"
 		(at 58.42 177.8 180)
@@ -2239,6 +2229,26 @@
 			(justify right bottom)
 		)
 		(uuid "70d2c451-cb8c-4e4c-a337-ab9851db87be")
+	)
+	(label "LCLK_P"
+		(at 129.54 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72b39cd2-4936-4ede-9935-73a6fa1c18c3")
+	)
+	(label "D4A_N"
+		(at 129.54 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75d4e3cb-fd50-4bab-af7f-b99e426a811c")
 	)
 	(label "PGA_SDIO"
 		(at 58.42 38.1 180)
@@ -2420,16 +2430,6 @@
 		)
 		(uuid "aaa9f3f1-a2d0-444c-a2dc-478b84e8b75a")
 	)
-	(label "CLK1_P"
-		(at 129.54 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae613a0e-6f3e-4726-8e83-1cecff640159")
-	)
 	(label "PGA_CSn_2"
 		(at 58.42 127 180)
 		(effects
@@ -2439,16 +2439,6 @@
 			(justify right bottom)
 		)
 		(uuid "af4a20f8-55e1-4547-a853-fdd8239d6f56")
-	)
-	(label "CLK_P"
-		(at 129.54 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b070865e-b2f4-4379-91d8-6c5cd641e8d4")
 	)
 	(label "ATTEN_2"
 		(at 58.42 134.62 180)
@@ -2460,16 +2450,6 @@
 		)
 		(uuid "b0f783c9-1d82-40bb-ad9f-08f81b96d741")
 	)
-	(label "STATUS1"
-		(at 177.8 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b1ad3f67-ca23-41c3-b2e3-2cc485679f98")
-	)
 	(label "PGA_CSn_3"
 		(at 58.42 83.82 180)
 		(effects
@@ -2479,6 +2459,26 @@
 			(justify right bottom)
 		)
 		(uuid "b55f86c0-1269-4f2b-b543-e987095f9c79")
+	)
+	(label "D4A_N"
+		(at 129.54 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6793085-1172-4b92-b6ac-fbe4c91ca980")
+	)
+	(label "D4A_P"
+		(at 129.54 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b733893b-4f60-4b2c-98fb-4b2d18a77de8")
 	)
 	(label "ATTEN_4"
 		(at 58.42 48.26 180)
@@ -2529,6 +2529,16 @@
 			(justify left bottom)
 		)
 		(uuid "c10f510b-e652-4506-97b5-0ddd40d07ca0")
+	)
+	(label "LCLK_N"
+		(at 129.54 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c52770cc-4cab-4548-a3d3-f825bad87971")
 	)
 	(label "SYNC"
 		(at 231.14 134.62 0)
@@ -2660,16 +2670,6 @@
 		)
 		(uuid "eb184fdd-e6cf-4399-bf67-1518f6b52c53")
 	)
-	(label "CLK_P"
-		(at 129.54 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edb5b608-e928-4ed6-9a7f-4952eb77b847")
-	)
 	(label "VCM"
 		(at 58.42 73.66 180)
 		(effects
@@ -2700,15 +2700,15 @@
 		)
 		(uuid "f661e320-02c1-41c7-bb1f-eac26194d79c")
 	)
-	(label "CLK_N"
-		(at 129.54 111.76 0)
+	(label "D4B_N"
+		(at 177.8 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "f897cfee-ede8-442b-bd25-e2d152b66a26")
+		(uuid "fa852b13-9b51-44fc-af54-b9a7fcaf9f60")
 	)
 	(label "CH2_P"
 		(at 58.42 111.76 180)
@@ -6452,7 +6452,7 @@
 			)
 		)
 		(pin "CLK_N" output
-			(at 137.16 139.7 180)
+			(at 137.16 140.97 180)
 			(uuid "c3f2c7a7-e984-4bfc-b0e2-481329f82160")
 			(effects
 				(font
@@ -6472,7 +6472,7 @@
 			)
 		)
 		(pin "CLK_P" output
-			(at 137.16 137.16 180)
+			(at 137.16 138.43 180)
 			(uuid "6dc63dd7-39a5-4ca0-93b7-96e1eaea1da9")
 			(effects
 				(font
