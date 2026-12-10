@@ -9886,7 +9886,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Thunderscope_Rev5:GEN_R_0402"
+		(property "Footprint" "ThunderCounter:GEN_R_0402"
 			(at 95.25 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11861,7 +11861,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Thunderscope_Rev5:GEN_TP_PCB"
+		(property "Footprint" "ThunderCounter:GEN_TP_PCB"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11997,7 +11997,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Thunderscope_Rev5:GEN_TP_PCB"
+		(property "Footprint" "ThunderCounter:GEN_TP_PCB"
 			(at 184.15 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13388,7 +13388,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Thunderscope_Rev5:GEN_TP_PCB"
+		(property "Footprint" "ThunderCounter:GEN_TP_PCB"
 			(at 167.64 137.16 0)
 			(hide yes)
 			(show_name no)
