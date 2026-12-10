@@ -56437,7 +56437,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/STATUS0")
 			(pinfunction "STATUS0_1")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "9cb579a9-d31a-4731-b665-46a5d9cb7256")
 		)
 		(pad "2" smd oval
@@ -56446,7 +56446,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/STATUS1")
 			(pinfunction "STATUS1/_FDEC_2")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "50237819-b616-4473-8408-095211f97199")
 		)
 		(pad "3" smd oval
@@ -56455,7 +56455,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/CAP_DIG")
 			(pinfunction "CAP_DIG_3")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "a5f01a21-a7bb-4d87-91a9-d2f696819e97")
 		)
 		(pad "4" smd oval
@@ -56464,7 +56464,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_ACQ")
 			(pinfunction "VDD_DIG_4")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "ca4cd1db-b331-49dd-9819-6c3e673c90b1")
 		)
 		(pad "5" smd oval
@@ -56473,7 +56473,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_ACQ")
 			(pinfunction "VDD_IN_5")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "eced1eb4-840e-4f48-88fc-79035bc45863")
 		)
 		(pad "6" smd oval
@@ -56482,7 +56482,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U12-PRIREF_P)")
 			(pinfunction "PRIREF_P_6")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "0fc886be-ec18-47a8-9918-9c55ff45c7b7")
 		)
 		(pad "7" smd oval
@@ -56491,7 +56491,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "PRIREF_N_7")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "e7685d28-6d9e-4624-a175-b5633bca3af0")
 		)
 		(pad "8" smd oval
@@ -56500,7 +56500,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "REFSEL_8")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "0a62c8f7-5b8d-4f2e-908a-9f3caed75269")
 		)
 		(pad "9" smd oval
@@ -56509,7 +56509,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "HW_SW_CTRL_9")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "ecefec55-4e48-464a-9980-b9eb3a449b94")
 		)
 		(pad "10" smd oval
@@ -56518,7 +56518,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-SECREF_P-Pad10)")
 			(pinfunction "SECREF_P_10")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "981c22a5-3c65-427d-a83a-cdc8f88bbdce")
 		)
 		(pad "11" smd oval
@@ -56527,7 +56527,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-SECREF_N-Pad11)")
 			(pinfunction "SECREF_N_11")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "70598136-a5fe-46e8-b018-bbdbce0ced0e")
 		)
 		(pad "12" smd oval
@@ -56536,7 +56536,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U12-GPIO0{slash}SYNCN)")
 			(pinfunction "GPIO0/SYNCN_12")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "b696eac3-4666-42aa-8575-709fb40a9d06")
 		)
 		(pad "13" smd oval
@@ -56545,7 +56545,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FPGA/FPGA IO Banks/PLL_RSTn")
 			(pinfunction "PDN_13")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "08df791a-50c0-4fb5-a0bc-41e92daaeaed")
 		)
 		(pad "14" smd oval
@@ -56554,7 +56554,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad14)")
 			(pinfunction "NC_14")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "00e6a790-228c-4656-8100-4ebf0487fe69")
 		)
 		(pad "15" smd oval
@@ -56563,7 +56563,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad15)")
 			(pinfunction "NC_15")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "79308d46-ca3e-4b97-b335-b95b41e23284")
 		)
 		(pad "16" smd oval
@@ -56572,7 +56572,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-OUT0_N-Pad16)")
 			(pinfunction "OUT0_N_16")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "20d4a4e8-aaf3-4d39-b12d-552bb46b3233")
 		)
 		(pad "17" smd oval
@@ -56581,7 +56581,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-OUT0_P-Pad17)")
 			(pinfunction "OUT0_P_17")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "6ec98f7b-bd2e-4f82-a4a2-fe6a4d7d319d")
 		)
 		(pad "18" smd oval
@@ -56590,7 +56590,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-VDDO_0-Pad18)")
 			(pinfunction "VDDO_0_18")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "1035527a-dbb0-4ce3-a108-e49974759662")
 		)
 		(pad "19" smd oval
@@ -56599,7 +56599,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-VDDO_1-Pad19)")
 			(pinfunction "VDDO_1_19")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "183ed3e7-4217-4608-9b1e-5982f725a2c8")
 		)
 		(pad "20" smd oval
@@ -56608,7 +56608,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-OUT1_P-Pad20)")
 			(pinfunction "OUT1_P_20")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "ecb6f86b-83f7-48ec-af15-94d9cc9e09da")
 		)
 		(pad "21" smd oval
@@ -56617,7 +56617,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-OUT1_N-Pad21)")
 			(pinfunction "OUT1_N_21")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "2f0c11c6-da41-4f3f-9995-9fd76640822a")
 		)
 		(pad "22" smd oval
@@ -56626,7 +56626,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad22)")
 			(pinfunction "NC_22")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "9d53b707-ac72-4c56-9ca0-51001998d308")
 		)
 		(pad "23" smd oval
@@ -56635,7 +56635,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad23)")
 			(pinfunction "NC_23")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "2390c2cf-abab-448c-af56-830103b7fbcb")
 		)
 		(pad "24" smd oval
@@ -56644,7 +56644,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GPIO1/SCS_24")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "bc83c0bd-9e3d-44eb-861d-b4f72cb63ee2")
 		)
 		(pad "25" smd oval
@@ -56653,7 +56653,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FPGA/FPGA IO Banks/PLL_SDA")
 			(pinfunction "SDA/SDI_25")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "2a41a46e-41a6-412d-87a9-6b6fe0866994")
 		)
 		(pad "26" smd oval
@@ -56662,7 +56662,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FPGA/FPGA IO Banks/PLL_SCL")
 			(pinfunction "SCL/SCK_26")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "2a8dfd10-6d3b-4b8c-b954-56a818ff959e")
 		)
 		(pad "27" smd oval
@@ -56671,7 +56671,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_ACQ")
 			(pinfunction "VDD_PLL1_27")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "c89aee74-0668-447b-af17-0b90727ef403")
 		)
 		(pad "28" smd oval
@@ -56680,7 +56680,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/CAP_PLL1")
 			(pinfunction "CAP_PLL1_28")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "49890465-9b7c-4a3f-96c7-03c7a298757c")
 		)
 		(pad "29" smd oval
@@ -56689,7 +56689,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LF1")
 			(pinfunction "LF1_29")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "06519c2f-04a1-4d92-95bc-678005611f1a")
 		)
 		(pad "30" smd oval
@@ -56698,7 +56698,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-GPIO2{slash}SDO{slash}_FINC-Pad30)")
 			(pinfunction "GPIO2/SDO/_FINC_30")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "52d9782e-2e9d-4c21-ab7d-b6260a3957ef")
 		)
 		(pad "31" smd oval
@@ -56707,7 +56707,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U12-XO_P)")
 			(pinfunction "XO_P_31")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "b344d5f9-55a6-48b5-aa02-2a66e5fcfcd1")
 		)
 		(pad "32" smd oval
@@ -56716,7 +56716,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U12-XO_N)")
 			(pinfunction "XO_N_32")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "c7c516b2-5acf-40b4-a587-8c933ab1dd69")
 		)
 		(pad "33" smd oval
@@ -56725,7 +56725,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_ACQ")
 			(pinfunction "VDD_XO_33")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "988c73ac-beb6-41aa-b523-c1de7fb03c30")
 		)
 		(pad "34" smd oval
@@ -56734,7 +56734,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LF2")
 			(pinfunction "LF2_34")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "85b67197-0a0e-4f0e-b719-42e9fad443d5")
 		)
 		(pad "35" smd oval
@@ -56743,7 +56743,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/CAP_PLL2")
 			(pinfunction "CAP_PLL2_35")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "b58130b9-83fb-46ba-8d80-8a3eb2b638cc")
 		)
 		(pad "36" smd oval
@@ -56752,7 +56752,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_ACQ")
 			(pinfunction "VDD_PLL2_36")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "229b6c4a-ecc6-4bf3-bf1f-b7bde7554b60")
 		)
 		(pad "37" smd oval
@@ -56761,7 +56761,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LMK_OUT2_VDD")
 			(pinfunction "VDDO_2_37")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "cd714900-27c9-4793-a77b-a83bd857a973")
 		)
 		(pad "38" smd oval
@@ -56770,7 +56770,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad38)")
 			(pinfunction "NC_38")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "f03e9883-8050-4003-9cec-83d736f380d4")
 		)
 		(pad "39" smd oval
@@ -56779,7 +56779,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad39)")
 			(pinfunction "NC_39")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "a3ff57da-75d5-4344-82b0-4f10ee0056b6")
 		)
 		(pad "40" smd oval
@@ -56788,7 +56788,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LMK_OUT2_VDD")
 			(pinfunction "VDDO_2_40")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "fb2cc167-e642-4642-9e3e-60696609962d")
 		)
 		(pad "41" smd oval
@@ -56797,7 +56797,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/O2_N")
 			(pinfunction "OUT2_N_41")
-			(pintype "output")
+			(pintype "passive")
 			(uuid "90c9c44b-b712-4d06-9551-b17ae4bd3626")
 		)
 		(pad "42" smd oval
@@ -56806,7 +56806,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/O2_P")
 			(pinfunction "OUT2_P_42")
-			(pintype "output")
+			(pintype "passive")
 			(uuid "f568034f-86cd-44c2-9bf5-81b87d340dee")
 		)
 		(pad "43" smd oval
@@ -56815,7 +56815,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LMK_OUT3_VDD")
 			(pinfunction "VDDO_3_43")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "d84b6e64-41cb-4ab5-a007-fb2d62e47a6b")
 		)
 		(pad "44" smd oval
@@ -56824,7 +56824,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/O3_N")
 			(pinfunction "OUT3_N_44")
-			(pintype "output")
+			(pintype "passive")
 			(uuid "fb96b4ff-de75-4e60-bd10-f284126562e1")
 		)
 		(pad "45" smd oval
@@ -56833,7 +56833,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/O3_P")
 			(pinfunction "OUT3_P_45")
-			(pintype "output")
+			(pintype "passive")
 			(uuid "35a89aed-02a7-4024-b8f1-8c5bee14791d")
 		)
 		(pad "46" smd oval
@@ -56842,7 +56842,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Clock Generator 1/LMK_OUT3_VDD")
 			(pinfunction "VDDO_3_46")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "59f72e35-f6d0-4f04-b13f-8db8498c1441")
 		)
 		(pad "47" smd oval
@@ -56851,7 +56851,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad47)")
 			(pinfunction "NC_47")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "0df58e6c-44a8-4709-b8b0-ee8eab6d3530")
 		)
 		(pad "48" smd oval
@@ -56860,7 +56860,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U12-NC-Pad48)")
 			(pinfunction "NC_48")
-			(pintype "input+no_connect")
+			(pintype "passive+no_connect")
 			(uuid "086a4c5f-2e98-4d8d-bc93-ede4df77a149")
 		)
 		(pad "49" smd rect
@@ -56869,7 +56869,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "EPAD_49")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "a4ee0b52-c4c7-4f3c-8266-58cdb9dbddb7")
 		)
 		(embedded_fonts no)
@@ -123645,7 +123645,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "-1V5")
 			(pinfunction "OUT–_6")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "d0d18072-78c0-4621-9984-c859fc01679e")
 		)
 		(pad "7" smd rect
@@ -123690,7 +123690,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U6-FB+)")
 			(pinfunction "OUT+_11")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "cf115517-201a-463d-8af5-87b81ebd4e2a")
 		)
 		(pad "12" smd rect
@@ -214052,6 +214052,97 @@
 				(xyz -0 -0 0)
 			)
 		)
+	)
+	(footprint "ThunderCounter:GEN_TP_PCB"
+		(layer "B.Cu")
+		(uuid "3e442b95-5f0f-42be-be71-eaf4e388efc4")
+		(at 148.921095 68.6236 180)
+		(property "Reference" "TP87"
+			(at 3.935902 9.118755 270)
+			(unlocked yes)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3201c2c5-dc4c-42fe-9090-3862f476a4ab")
+			(effects
+				(font
+					(size 1.524 1.524)
+					(thickness 0.254)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "PCB"
+			(at 8.422032 8.495485 270)
+			(unlocked yes)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b55ef3ea-480b-4ebe-92e7-326c26f232bc")
+			(effects
+				(font
+					(size 1.524 1.524)
+					(thickness 0.254)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5dc0819-db6c-4e3a-a3de-a870e3cd647f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fedfa74d-29ea-4572-96dd-c6166010db4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/e45b9419-6788-44f3-9ce7-148dfd6ca6d6/246e1bf4-45a2-4ec8-861d-fb60d207e7d4")
+		(sheetname "/HVC/")
+		(sheetfile "HVC.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end -0.7 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "60599e71-cf95-4e19-987e-92de27be6a5f")
+		)
+		(pad "1" smd circle
+			(at 0 0 180)
+			(size 1 1)
+			(property pad_prop_testpoint)
+			(layers "B.Cu" "B.Mask")
+			(net "-1V5")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(thermal_bridge_angle 90)
+			(uuid "648639c7-3741-4a4d-ac81-8dc2dcb565ff")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "ThunderCounter:GEN_C_0402"
 		(layer "B.Cu")
@@ -418643,36 +418734,12 @@
 		(uuid "f2046529-07c6-46de-b923-a67f47c5e479")
 	)
 	(segment
-		(start 182.077595 89.0701)
-		(end 181.101095 89.0701)
+		(start 177.837595 89.0701)
+		(end 180.201095 89.0701)
 		(width 0.2032)
 		(layer "F.Cu")
-		(net "/Clock Generator 1/INTREF")
-		(uuid "2286cd40-4204-4661-80dc-8f701dee0666")
-	)
-	(segment
-		(start 184.241095 92.6736)
-		(end 184.241095 91.2336)
-		(width 0.2032)
-		(layer "F.Cu")
-		(net "/Clock Generator 1/INTREF")
-		(uuid "6b8f4352-5492-4a98-959d-86f10be6bd01")
-	)
-	(segment
-		(start 184.241095 91.2336)
-		(end 182.077595 89.0701)
-		(width 0.2032)
-		(layer "F.Cu")
-		(net "/Clock Generator 1/INTREF")
-		(uuid "9ab316e0-0fa9-4117-8e16-53489166a0c8")
-	)
-	(segment
-		(start 181.101095 89.0701)
-		(end 181.101095 90.0336)
-		(width 0.2032)
-		(layer "F.Cu")
-		(net "/Clock Generator 1/INTREF")
-		(uuid "e9217f7b-c115-49ec-b238-112c046d8db9")
+		(net "Net-(C207-Pad1)")
+		(uuid "7ff97123-eaad-4def-bae0-3f03e2dcc459")
 	)
 	(segment
 		(start 175.851155 89.42354)
@@ -425346,6 +425413,14 @@
 		(uuid "1982e0e7-c6e9-4e2f-b28a-465d0a7ca514")
 	)
 	(segment
+		(start 148.421095 69.6836)
+		(end 148.421095 69.1236)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "-1V5")
+		(uuid "1cf89fd0-64bb-43ac-a030-ab48cf73808d")
+	)
+	(segment
 		(start 161.931095 82.053668)
 		(end 162.231163 81.7536)
 		(width 0.254)
@@ -425376,6 +425451,14 @@
 		(layer "B.Cu")
 		(net "-1V5")
 		(uuid "77cf696c-5d67-4353-ad51-b4c2eaba6e05")
+	)
+	(segment
+		(start 148.421095 69.1236)
+		(end 148.921095 68.6236)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "-1V5")
+		(uuid "7eaf2a5b-739c-4d69-b430-8243121fbce6")
 	)
 	(segment
 		(start 173.091095 82.9236)
@@ -431586,6 +431669,38 @@
 		(layer "B.Cu")
 		(net "/ACQ and FE Voltage Regs/+5V_R_PGA")
 		(uuid "3970d025-3371-4321-b986-1d0c7829f40e")
+	)
+	(segment
+		(start 182.077595 89.0701)
+		(end 181.101095 89.0701)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/Clock Generator 1/INTREF")
+		(uuid "2286cd40-4204-4661-80dc-8f701dee0666")
+	)
+	(segment
+		(start 184.241095 92.6736)
+		(end 184.241095 91.2336)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/Clock Generator 1/INTREF")
+		(uuid "6b8f4352-5492-4a98-959d-86f10be6bd01")
+	)
+	(segment
+		(start 184.241095 91.2336)
+		(end 182.077595 89.0701)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/Clock Generator 1/INTREF")
+		(uuid "9ab316e0-0fa9-4117-8e16-53489166a0c8")
+	)
+	(segment
+		(start 181.101095 89.0701)
+		(end 181.101095 90.0336)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/Clock Generator 1/INTREF")
+		(uuid "e9217f7b-c115-49ec-b238-112c046d8db9")
 	)
 	(segment
 		(start 189.476095 69.7036)
@@ -487026,14 +487141,6 @@
 		(layer "B.Cu")
 		(net "Net-(U11-EN{slash}SYNC)")
 		(uuid "c7dd7db4-f1a7-44f6-9970-bcb72fd62e01")
-	)
-	(segment
-		(start 177.837595 89.0701)
-		(end 180.201095 89.0701)
-		(width 0.2032)
-		(layer "F.Cu")
-		(net "Net-(C207-Pad1)")
-		(uuid "7ff97123-eaad-4def-bae0-3f03e2dcc459")
 	)
 	(zone
 		(net "-1V5")

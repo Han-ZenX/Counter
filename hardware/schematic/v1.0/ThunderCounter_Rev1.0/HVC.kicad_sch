@@ -1258,7 +1258,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 19.05 -31.75 180)
 					(length 2.54)
 					(name "OUT–"
@@ -1348,7 +1348,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 19.05 8.89 180)
 					(length 2.54)
 					(name "OUT+"
@@ -1791,6 +1791,139 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ThunderCounter:TP PCB 1mm"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "T"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PCB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ThunderCounter:GEN_TP_PCB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "HOUSE PART NUMBER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER PART NUMBER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP PCB 1mm_1_0"
+				(circle
+					(center 3.81 0)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "-1V5 LDO"
 		(exclude_from_sim no)
@@ -1845,6 +1978,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88155820-1fe4-49ac-a9e8-b68d0e57b5ef")
+	)
+	(junction
+		(at 132.08 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9836d346-823a-4164-bd51-7f1a44556ca6")
 	)
 	(junction
 		(at 121.92 165.1)
@@ -2138,7 +2277,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 185.42) (xy 134.62 185.42)
+			(xy 121.92 185.42) (xy 132.08 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2405,6 +2544,16 @@
 			(type default)
 		)
 		(uuid "7be08c2d-0f5b-497e-9620-adf0a00440dc")
+	)
+	(wire
+		(pts
+			(xy 132.08 185.42) (xy 137.16 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee4ce9e-23a2-41cd-b309-3507f8d8675f")
 	)
 	(bus
 		(pts
@@ -3369,6 +3518,142 @@
 			(project "ThunderCounter_Rev1.0"
 				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/e45b9419-6788-44f3-9ce7-148dfd6ca6d6"
 					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ThunderCounter:TP PCB 1mm")
+		(at 132.08 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "246e1bf4-45a2-4ec8-861d-fb60d207e7d4")
+		(property "Reference" "TP87"
+			(at 134.3255 177.8668 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PCB"
+			(at 131.572 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "ThunderCounter:GEN_TP_PCB"
+			(at 132.08 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HOUSE PART NUMBER" ""
+			(at 131.572 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 131.572 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MANUFACTURER PART NUMBER" ""
+			(at 131.572 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" ""
+			(at 132.08 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitutions Policy" ""
+			(at 132.08 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc36ad72-4be3-4f52-b4c1-36b4cd5f8311")
+		)
+		(instances
+			(project "ThunderCounter_Rev1.0"
+				(path "/031d3e2c-42e0-4016-8c32-579d45c83e09/e45b9419-6788-44f3-9ce7-148dfd6ca6d6"
+					(reference "TP87")
 					(unit 1)
 				)
 			)
@@ -4902,7 +5187,7 @@
 	)
 	(symbol
 		(lib_id "ThunderCounter:+3V3_ACQ_BAR")
-		(at 134.62 185.42 180)
+		(at 137.16 185.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4912,7 +5197,7 @@
 		(dnp no)
 		(uuid "b849f4f9-6194-4a1c-8513-4dd496a0ab05")
 		(property "Reference" "#PWR0397"
-			(at 134.62 185.42 0)
+			(at 137.16 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4923,7 +5208,7 @@
 			)
 		)
 		(property "Value" "-1V5"
-			(at 134.62 181.61 0)
+			(at 137.16 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4933,7 +5218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 185.42 0)
+			(at 137.16 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4944,7 +5229,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 185.42 0)
+			(at 137.16 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +5240,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name '+3V3_ACQ'"
-			(at 134.62 185.42 0)
+			(at 137.16 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

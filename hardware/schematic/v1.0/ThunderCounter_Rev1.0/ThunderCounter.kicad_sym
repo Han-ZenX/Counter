@@ -36302,7 +36302,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 19.05 -31.75 180)
 				(length 2.54)
 				(name "OUT–"
@@ -36392,7 +36392,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 19.05 8.89 180)
 				(length 2.54)
 				(name "OUT+"
@@ -36582,7 +36582,7 @@
 			)
 		)
 		(symbol "LMK5B12204_1_1"
-			(pin input line
+			(pin passive line
 				(at -27.94 12.7 0)
 				(length 2.54)
 				(name "STATUS0"
@@ -36600,7 +36600,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 10.16 0)
 				(length 2.54)
 				(name "STATUS1/_FDEC"
@@ -36618,7 +36618,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 7.62 0)
 				(length 2.54)
 				(name "CAP_DIG"
@@ -36636,7 +36636,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 5.08 0)
 				(length 2.54)
 				(name "VDD_DIG"
@@ -36654,7 +36654,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 2.54 0)
 				(length 2.54)
 				(name "VDD_IN"
@@ -36672,7 +36672,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 0 0)
 				(length 2.54)
 				(name "PRIREF_P"
@@ -36690,7 +36690,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -2.54 0)
 				(length 2.54)
 				(name "PRIREF_N"
@@ -36708,7 +36708,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -5.08 0)
 				(length 2.54)
 				(name "REFSEL"
@@ -36726,7 +36726,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -7.62 0)
 				(length 2.54)
 				(name "HW_SW_CTRL"
@@ -36744,7 +36744,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -10.16 0)
 				(length 2.54)
 				(name "SECREF_P"
@@ -36762,7 +36762,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -12.7 0)
 				(length 2.54)
 				(name "SECREF_N"
@@ -36780,7 +36780,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -27.94 -15.24 0)
 				(length 2.54)
 				(name "GPIO0/SYNCN"
@@ -36798,7 +36798,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -13.97 -29.21 90)
 				(length 2.54)
 				(name "PDN"
@@ -36816,7 +36816,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -11.43 -29.21 90)
 				(length 2.54)
 				(name "NC"
@@ -36834,7 +36834,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -8.89 -29.21 90)
 				(length 2.54)
 				(name "NC"
@@ -36852,7 +36852,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -6.35 -29.21 90)
 				(length 2.54)
 				(name "OUT0_N"
@@ -36870,7 +36870,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -3.81 -29.21 90)
 				(length 2.54)
 				(name "OUT0_P"
@@ -36888,7 +36888,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -1.27 -29.21 90)
 				(length 2.54)
 				(name "VDDO_0"
@@ -36906,7 +36906,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 1.27 -29.21 90)
 				(length 2.54)
 				(name "VDDO_1"
@@ -36924,7 +36924,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 3.81 -29.21 90)
 				(length 2.54)
 				(name "OUT1_P"
@@ -36942,7 +36942,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 6.35 -29.21 90)
 				(length 2.54)
 				(name "OUT1_N"
@@ -36960,7 +36960,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 8.89 -29.21 90)
 				(length 2.54)
 				(name "NC"
@@ -36978,7 +36978,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 11.43 -29.21 90)
 				(length 2.54)
 				(name "NC"
@@ -36996,7 +36996,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 13.97 -29.21 90)
 				(length 2.54)
 				(name "GPIO1/SCS"
@@ -37014,7 +37014,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -15.24 180)
 				(length 2.54)
 				(name "SDA/SDI"
@@ -37032,7 +37032,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -12.7 180)
 				(length 2.54)
 				(name "SCL/SCK"
@@ -37050,7 +37050,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -10.16 180)
 				(length 2.54)
 				(name "VDD_PLL1"
@@ -37068,7 +37068,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -7.62 180)
 				(length 2.54)
 				(name "CAP_PLL1"
@@ -37086,7 +37086,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -5.08 180)
 				(length 2.54)
 				(name "LF1"
@@ -37104,7 +37104,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 -2.54 180)
 				(length 2.54)
 				(name "GPIO2/SDO/_FINC"
@@ -37122,7 +37122,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 0 180)
 				(length 2.54)
 				(name "XO_P"
@@ -37140,7 +37140,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 2.54 180)
 				(length 2.54)
 				(name "XO_N"
@@ -37158,7 +37158,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 5.08 180)
 				(length 2.54)
 				(name "VDD_XO"
@@ -37176,7 +37176,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 7.62 180)
 				(length 2.54)
 				(name "LF2"
@@ -37194,7 +37194,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 10.16 180)
 				(length 2.54)
 				(name "CAP_PLL2"
@@ -37212,7 +37212,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 27.94 12.7 180)
 				(length 2.54)
 				(name "VDD_PLL2"
@@ -37230,7 +37230,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 15.24 26.67 270)
 				(length 2.54)
 				(name "VDDO_2"
@@ -37248,7 +37248,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 26.67 270)
 				(length 2.54)
 				(name "NC"
@@ -37266,7 +37266,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 10.16 26.67 270)
 				(length 2.54)
 				(name "NC"
@@ -37284,7 +37284,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 7.62 26.67 270)
 				(length 2.54)
 				(name "VDDO_2"
@@ -37302,7 +37302,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin passive line
 				(at 5.08 26.67 270)
 				(length 2.54)
 				(name "OUT2_N"
@@ -37320,7 +37320,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin passive line
 				(at 2.54 26.67 270)
 				(length 2.54)
 				(name "OUT2_P"
@@ -37338,7 +37338,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 0 26.67 270)
 				(length 2.54)
 				(name "VDDO_3"
@@ -37356,7 +37356,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin passive line
 				(at -2.54 26.67 270)
 				(length 2.54)
 				(name "OUT3_N"
@@ -37374,7 +37374,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin passive line
 				(at -5.08 26.67 270)
 				(length 2.54)
 				(name "OUT3_P"
@@ -37392,7 +37392,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -7.62 26.67 270)
 				(length 2.54)
 				(name "VDDO_3"
@@ -37410,7 +37410,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -10.16 26.67 270)
 				(length 2.54)
 				(name "NC"
@@ -37428,7 +37428,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -12.7 26.67 270)
 				(length 2.54)
 				(name "NC"
@@ -37446,7 +37446,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -15.24 26.67 270)
 				(length 2.54)
 				(name "EPAD"
